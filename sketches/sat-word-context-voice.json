@@ -1,0 +1,227 @@
+{
+  "id": "sat-word-context-voice",
+  "seconds": 24,
+  "chips": {
+    "tag": "SAT English",
+    "sub": "Vocabulary"
+  },
+  "items": [
+    {
+      "kind": "text",
+      "at": 0.3,
+      "dur": 0.8,
+      "text": "Try solving this",
+      "y": 300,
+      "size": 100
+    },
+    {
+      "kind": "text",
+      "at": 1.1,
+      "dur": 0.8,
+      "text": "in {red|30 seconds}.",
+      "y": 405,
+      "size": 100
+    },
+    {
+      "kind": "text",
+      "at": 2.4,
+      "dur": 1.0,
+      "text": "\"The new bridge was so ______",
+      "x": 70,
+      "y": 540,
+      "size": 50
+    },
+    {
+      "kind": "text",
+      "at": 3.5,
+      "dur": 1.0,
+      "text": "that it came through the storm",
+      "x": 70,
+      "y": 606,
+      "size": 50
+    },
+    {
+      "kind": "text",
+      "at": 4.6,
+      "dur": 1.0,
+      "text": "without any damage.\"",
+      "x": 70,
+      "y": 672,
+      "size": 50
+    },
+    {
+      "kind": "text",
+      "at": 5.7,
+      "dur": 1.0,
+      "text": "Which word fits best?",
+      "x": 70,
+      "y": 738,
+      "size": 50
+    },
+    {
+      "kind": "text",
+      "at": 6.69,
+      "dur": 0.8,
+      "text": "A) fragile    B) sturdy",
+      "y": 848,
+      "size": 50,
+      "out": 18.22
+    },
+    {
+      "kind": "text",
+      "at": 7.19,
+      "dur": 0.8,
+      "text": "C) narrow     D) costly",
+      "y": 913,
+      "size": 50,
+      "out": 18.22
+    },
+    {
+      "kind": "text",
+      "at": 8.34,
+      "dur": 0.9,
+      "out": 10.84,
+      "text": "Pause & comment your answer!",
+      "y": 1013,
+      "size": 56,
+      "color": "red"
+    },
+    {
+      "kind": "text",
+      "at": 11.08,
+      "dur": 1.55,
+      "text": "Clue: no damage in a storm.",
+      "x": 70,
+      "y": 1023,
+      "size": 52,
+      "out": 20.03
+    },
+    {
+      "kind": "text",
+      "at": 14.35,
+      "dur": 0.92,
+      "text": "So the word means strong.",
+      "x": 70,
+      "y": 1101,
+      "size": 52,
+      "out": 20.03
+    },
+    {
+      "kind": "text",
+      "at": 16.47,
+      "dur": 0.8,
+      "text": "strong = {box red 17.82|{hl 17.42|sturdy}}",
+      "x": 70,
+      "y": 1179,
+      "size": 52,
+      "out": 20.03
+    },
+    {
+      "kind": "text",
+      "at": 18.32,
+      "dur": 0.6,
+      "text": "Answer: {box ink 19.32|{hl 18.92|B) sturdy}}",
+      "y": 838,
+      "size": 68
+    },
+    {
+      "kind": "text",
+      "at": 20.23,
+      "dur": 0.4,
+      "text": "Follow",
+      "y": 958,
+      "size": 58
+    },
+    {
+      "kind": "image",
+      "at": 20.53,
+      "dur": 0.6,
+      "src": "brand/edulogo.png",
+      "y": 1038,
+      "height": 120
+    },
+    {
+      "kind": "text",
+      "at": 21.23,
+      "dur": 0.7,
+      "text": "for more SAT tricks",
+      "y": 1173,
+      "size": 48
+    }
+  ],
+  "sfx": [
+    {
+      "file": "audio/ding.wav",
+      "at": 17.42,
+      "volume": 0.4
+    },
+    {
+      "file": "audio/ding.wav",
+      "at": 18.92,
+      "volume": 0.5
+    }
+  ],
+  "youtube": {
+    "title": "SAT English: which word fits? Words in context (Digital SAT)",
+    "description": "A Digital SAT style words-in-context question.\n\n\"The new bridge was so ______ that it came through the storm without any damage.\"\nClue: no damage in a storm, so the word means strong.\n\nAnswer: B) sturdy\n\nMore DSAT practice on EduAbroad Study Materials 👉 https://app.goeduabroad.com/study-material\n\nEduAbroad: Run by Harvard-Cambridge Alumni.",
+    "tags": [
+      "SAT",
+      "Digital SAT",
+      "SAT English",
+      "words in context",
+      "SAT vocabulary",
+      "EduAbroad"
+    ]
+  },
+  "instagram": {
+    "caption": "Try solving this in 30 seconds ✏️\n\n\"The new bridge was so ______ that it came through the storm without any damage.\"\nA) fragile  B) sturdy  C) narrow  D) costly\n\nComment your answer before the solution 👇\n\nMore SAT practice on EduAbroad Study Materials 👉 app.goeduabroad.com/study-material (link in bio)\n\n#SAT #DigitalSAT #SATEnglish #SATPrep #EduAbroad"
+  },
+  "claims": [
+    {
+      "text": "The new bridge was so ______ that it came through the storm without any damage. A) fragile B) sturdy C) narrow D) costly",
+      "source": "original SAT-style question written for this Short (not copied from any test or book)"
+    },
+    {
+      "text": "Context clue (no storm damage) calls for a word meaning strong: sturdy (B)",
+      "source": "worked solution on screen, arithmetic checked"
+    }
+  ],
+  "voice": {
+    "name": "af_heart",
+    "speed": 1.08,
+    "lines": [
+      {
+        "at": 0.3,
+        "text": "Try solving this in thirty seconds."
+      },
+      {
+        "at": 2.4,
+        "text": "The new bridge was so, blank, that it came through the storm without any damage. Which word fits best?"
+      },
+      {
+        "at": 8.34,
+        "text": "Pause, and drop your answer in the comments."
+      },
+      {
+        "at": 10.98,
+        "text": "Find the clue. It came through a storm with no damage."
+      },
+      {
+        "at": 14.25,
+        "text": "So the missing word must mean strong."
+      },
+      {
+        "at": 16.37,
+        "text": "And strong means sturdy."
+      },
+      {
+        "at": 18.32,
+        "text": "So the answer is B."
+      },
+      {
+        "at": 20.23,
+        "text": "Follow EduAbroad for more SAT tricks."
+      }
+    ]
+  }
+}

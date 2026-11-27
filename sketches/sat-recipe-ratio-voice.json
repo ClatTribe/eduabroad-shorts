@@ -1,0 +1,218 @@
+{
+  "id": "sat-recipe-ratio-voice",
+  "seconds": 26,
+  "chips": {
+    "tag": "SAT Math",
+    "sub": "Ratios"
+  },
+  "items": [
+    {
+      "kind": "text",
+      "at": 0.3,
+      "dur": 0.8,
+      "text": "Try solving this",
+      "y": 300,
+      "size": 100
+    },
+    {
+      "kind": "text",
+      "at": 1.1,
+      "dur": 0.8,
+      "text": "in {red|30 seconds}.",
+      "y": 405,
+      "size": 100
+    },
+    {
+      "kind": "text",
+      "at": 2.4,
+      "dur": 1.1,
+      "text": "A recipe uses 3 cups of flour",
+      "x": 70,
+      "y": 540,
+      "size": 50
+    },
+    {
+      "kind": "text",
+      "at": 3.67,
+      "dur": 1.1,
+      "text": "for every 2 cups of milk. How",
+      "x": 70,
+      "y": 606,
+      "size": 50
+    },
+    {
+      "kind": "text",
+      "at": 4.94,
+      "dur": 1.1,
+      "text": "many cups of milk go with",
+      "x": 70,
+      "y": 672,
+      "size": 50
+    },
+    {
+      "kind": "text",
+      "at": 6.21,
+      "dur": 1.1,
+      "text": "12 cups of flour?",
+      "x": 70,
+      "y": 738,
+      "size": 50
+    },
+    {
+      "kind": "text",
+      "at": 7.35,
+      "dur": 0.8,
+      "text": "A) 6   B) 8   C) 9   D) 18",
+      "y": 848,
+      "size": 52,
+      "out": 19.56
+    },
+    {
+      "kind": "text",
+      "at": 9.19,
+      "dur": 0.9,
+      "out": 11.69,
+      "text": "Pause & comment your answer!",
+      "y": 948,
+      "size": 56,
+      "color": "red"
+    },
+    {
+      "kind": "text",
+      "at": 11.93,
+      "dur": 0.85,
+      "text": "flour : milk = 3 : 2",
+      "x": 70,
+      "y": 958,
+      "size": 58,
+      "out": 21.37
+    },
+    {
+      "kind": "text",
+      "at": 13.92,
+      "dur": 1.44,
+      "text": "12 / 3 = 4 times the recipe",
+      "x": 70,
+      "y": 1045,
+      "size": 58,
+      "out": 21.37
+    },
+    {
+      "kind": "text",
+      "at": 16.99,
+      "dur": 1.27,
+      "text": "milk = 2 × 4 = {box red 18.81|{hl 18.41|8}}",
+      "x": 70,
+      "y": 1132,
+      "size": 58,
+      "out": 21.37
+    },
+    {
+      "kind": "text",
+      "at": 19.66,
+      "dur": 0.6,
+      "text": "Answer: {box ink 20.66|{hl 20.26|B) 8}}",
+      "y": 838,
+      "size": 68
+    },
+    {
+      "kind": "text",
+      "at": 21.57,
+      "dur": 0.4,
+      "text": "Follow",
+      "y": 958,
+      "size": 58
+    },
+    {
+      "kind": "image",
+      "at": 21.87,
+      "dur": 0.6,
+      "src": "brand/edulogo.png",
+      "y": 1038,
+      "height": 120
+    },
+    {
+      "kind": "text",
+      "at": 22.57,
+      "dur": 0.7,
+      "text": "for more SAT tricks",
+      "y": 1173,
+      "size": 48
+    }
+  ],
+  "sfx": [
+    {
+      "file": "audio/ding.wav",
+      "at": 18.41,
+      "volume": 0.4
+    },
+    {
+      "file": "audio/ding.wav",
+      "at": 20.26,
+      "volume": 0.5
+    }
+  ],
+  "youtube": {
+    "title": "SAT Math: flour to milk ratio, find the milk (3 steps)",
+    "description": "A Digital SAT style ratio question.\n\n3 cups of flour for every 2 cups of milk. How much milk for 12 cups of flour?\n1. flour : milk = 3 : 2\n2. 12 / 3 = 4 times the recipe\n3. milk = 2 × 4 = 8\n\nAnswer: B) 8\n\nMore DSAT practice on EduAbroad Study Materials 👉 https://app.goeduabroad.com/study-material\n\nEduAbroad: Run by Harvard-Cambridge Alumni.",
+    "tags": [
+      "SAT",
+      "Digital SAT",
+      "SAT Math",
+      "ratios",
+      "DSAT",
+      "EduAbroad"
+    ]
+  },
+  "instagram": {
+    "caption": "Try solving this in 30 seconds ✏️\n\nA recipe uses 3 cups of flour for every 2 cups of milk. How many cups of milk go with 12 cups of flour?\nA) 6  B) 8  C) 9  D) 18\n\nComment your answer before the solution 👇\n\nMore SAT practice on EduAbroad Study Materials 👉 app.goeduabroad.com/study-material (link in bio)\n\n#SAT #DigitalSAT #SATMath #SATPrep #EduAbroad"
+  },
+  "claims": [
+    {
+      "text": "3 cups flour : 2 cups milk; milk for 12 cups flour? A) 6 B) 8 C) 9 D) 18",
+      "source": "original SAT-style question written for this Short (not copied from any test or book)"
+    },
+    {
+      "text": "12 / 3 = 4; 2 × 4 = 8 (B)",
+      "source": "worked solution on screen, arithmetic checked"
+    }
+  ],
+  "voice": {
+    "name": "af_heart",
+    "speed": 1.08,
+    "lines": [
+      {
+        "at": 0.3,
+        "text": "Try solving this in thirty seconds."
+      },
+      {
+        "at": 2.4,
+        "text": "A recipe uses three cups of flour for every two cups of milk. How many cups of milk go with twelve cups of flour?"
+      },
+      {
+        "at": 9.19,
+        "text": "Pause, and drop your answer in the comments."
+      },
+      {
+        "at": 11.83,
+        "text": "Flour to milk is three to two."
+      },
+      {
+        "at": 13.82,
+        "text": "Twelve cups of flour is four times the recipe."
+      },
+      {
+        "at": 16.89,
+        "text": "So the milk is two times four. Eight cups."
+      },
+      {
+        "at": 19.66,
+        "text": "So the answer is B."
+      },
+      {
+        "at": 21.57,
+        "text": "Follow EduAbroad for more SAT tricks."
+      }
+    ]
+  }
+}

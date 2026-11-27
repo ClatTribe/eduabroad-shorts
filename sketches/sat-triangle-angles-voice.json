@@ -1,0 +1,287 @@
+{
+  "id": "sat-triangle-angles-voice",
+  "seconds": 31,
+  "chips": {
+    "tag": "SAT Math",
+    "sub": "Geometry"
+  },
+  "items": [
+    {
+      "kind": "text",
+      "at": 0.3,
+      "dur": 0.8,
+      "text": "Try solving this",
+      "y": 300,
+      "size": 100
+    },
+    {
+      "kind": "text",
+      "at": 1.1,
+      "dur": 0.8,
+      "text": "in {red|30 seconds}.",
+      "y": 405,
+      "size": 100
+    },
+    {
+      "kind": "text",
+      "at": 2.4,
+      "dur": 1.1,
+      "text": "In triangle ABC, angle A is 40°.",
+      "x": 70,
+      "y": 540,
+      "size": 48
+    },
+    {
+      "kind": "text",
+      "at": 3.7,
+      "dur": 1.1,
+      "text": "Angle B is 3 times angle C.",
+      "x": 70,
+      "y": 600,
+      "size": 48
+    },
+    {
+      "kind": "text",
+      "at": 5.0,
+      "dur": 1.1,
+      "text": "What is angle C?",
+      "x": 70,
+      "y": 660,
+      "size": 48
+    },
+    {
+      "kind": "poly",
+      "at": 5.88,
+      "dur": 1.0,
+      "points": [
+        [
+          200,
+          1020
+        ],
+        [
+          820,
+          1020
+        ],
+        [
+          430,
+          800
+        ]
+      ],
+      "closed": true,
+      "width": 6
+    },
+    {
+      "kind": "text",
+      "at": 6.88,
+      "dur": 0.25,
+      "text": "A",
+      "x": 140,
+      "y": 995,
+      "size": 56
+    },
+    {
+      "kind": "text",
+      "at": 7.029999999999999,
+      "dur": 0.25,
+      "text": "B",
+      "x": 840,
+      "y": 995,
+      "size": 56
+    },
+    {
+      "kind": "text",
+      "at": 7.18,
+      "dur": 0.25,
+      "text": "C",
+      "x": 412,
+      "y": 735,
+      "size": 56
+    },
+    {
+      "kind": "text",
+      "at": 7.38,
+      "dur": 0.3,
+      "text": "40°",
+      "x": 250,
+      "y": 955,
+      "size": 44
+    },
+    {
+      "kind": "text",
+      "at": 7.58,
+      "dur": 0.2,
+      "text": "?",
+      "x": 420,
+      "y": 840,
+      "size": 50,
+      "color": "green",
+      "out": 23.77
+    },
+    {
+      "kind": "text",
+      "at": 7.33,
+      "dur": 0.8,
+      "text": "A) 30°   B) 35°   C) 40°   D) 105°",
+      "y": 1110,
+      "size": 52,
+      "out": 24.57
+    },
+    {
+      "kind": "text",
+      "at": 9.17,
+      "dur": 0.9,
+      "out": 11.67,
+      "text": "Pause & comment your answer!",
+      "y": 1210,
+      "size": 56,
+      "color": "red"
+    },
+    {
+      "kind": "text",
+      "at": 11.91,
+      "dur": 2.4,
+      "text": "B + C = 180 - 40 = 140",
+      "x": 70,
+      "y": 1220,
+      "size": 54,
+      "out": 26.38
+    },
+    {
+      "kind": "text",
+      "at": 16.82,
+      "dur": 2.17,
+      "text": "3C + C = 4C = 140",
+      "x": 70,
+      "y": 1301,
+      "size": 54,
+      "out": 26.38
+    },
+    {
+      "kind": "text",
+      "at": 21.21,
+      "dur": 1.71,
+      "text": "C = 140 / 4 = {box red 23.47|{hl 23.07|35°}}",
+      "x": 70,
+      "y": 1382,
+      "size": 54,
+      "out": 26.38
+    },
+    {
+      "kind": "text",
+      "at": 23.82,
+      "dur": 0.3,
+      "text": "35°",
+      "x": 395,
+      "y": 840,
+      "size": 50,
+      "color": "green"
+    },
+    {
+      "kind": "text",
+      "at": 24.67,
+      "dur": 0.6,
+      "text": "Answer: {box ink 25.67|{hl 25.27|B) 35°}}",
+      "y": 1100,
+      "size": 68
+    },
+    {
+      "kind": "text",
+      "at": 26.58,
+      "dur": 0.4,
+      "text": "Follow",
+      "y": 1220,
+      "size": 58
+    },
+    {
+      "kind": "image",
+      "at": 26.88,
+      "dur": 0.6,
+      "src": "brand/edulogo.png",
+      "y": 1300,
+      "height": 120
+    },
+    {
+      "kind": "text",
+      "at": 27.58,
+      "dur": 0.7,
+      "text": "for more SAT tricks",
+      "y": 1435,
+      "size": 48
+    }
+  ],
+  "sfx": [
+    {
+      "file": "audio/ding.wav",
+      "at": 23.07,
+      "volume": 0.4
+    },
+    {
+      "file": "audio/ding.wav",
+      "at": 25.27,
+      "volume": 0.5
+    }
+  ],
+  "youtube": {
+    "title": "SAT Geometry: angle B is 3 times angle C, find C (3 steps)",
+    "description": "A Digital SAT style geometry question.\n\nIn triangle ABC, angle A is 40°. Angle B is 3 times angle C.\n1. B + C = 180 - 40 = 140\n2. 3C + C = 4C = 140\n3. C = 140 / 4 = 35°\n\nAnswer: B) 35°\n\nMore DSAT practice on EduAbroad Study Materials 👉 https://app.goeduabroad.com/study-material\n\nEduAbroad: Run by Harvard-Cambridge Alumni.",
+    "tags": [
+      "SAT",
+      "Digital SAT",
+      "SAT Math",
+      "SAT geometry",
+      "angles",
+      "EduAbroad"
+    ]
+  },
+  "instagram": {
+    "caption": "Try solving this in 30 seconds ✏️\n\nIn triangle ABC, angle A is 40°. Angle B is 3 times angle C. What is angle C?\nA) 30°  B) 35°  C) 40°  D) 105°\n\nComment your answer before the solution 👇\n\nMore SAT practice on EduAbroad Study Materials 👉 app.goeduabroad.com/study-material (link in bio)\n\n#SAT #DigitalSAT #SATMath #SATPrep #EduAbroad"
+  },
+  "claims": [
+    {
+      "text": "Triangle ABC, A = 40°, B = 3C; C? A) 30° B) 35° C) 40° D) 105°",
+      "source": "original SAT-style question written for this Short (not copied from any test or book)"
+    },
+    {
+      "text": "B + C = 140, 4C = 140, C = 35° (B); check 40 + 105 + 35 = 180",
+      "source": "worked solution on screen, arithmetic checked"
+    }
+  ],
+  "voice": {
+    "name": "af_heart",
+    "speed": 1.08,
+    "lines": [
+      {
+        "at": 0.3,
+        "text": "Try solving this in thirty seconds."
+      },
+      {
+        "at": 2.4,
+        "text": "In triangle A B C, angle A is forty degrees. Angle B is three times angle C. What is angle C?"
+      },
+      {
+        "at": 9.17,
+        "text": "Pause, and drop your answer in the comments."
+      },
+      {
+        "at": 11.81,
+        "text": "The angles in a triangle add up to one eighty. So B plus C is one forty."
+      },
+      {
+        "at": 16.72,
+        "text": "B is three C. So three C plus C, that's four C, is one forty."
+      },
+      {
+        "at": 21.11,
+        "text": "So C is one forty over four. Thirty-five degrees."
+      },
+      {
+        "at": 24.67,
+        "text": "So the answer is B."
+      },
+      {
+        "at": 26.58,
+        "text": "Follow EduAbroad for more SAT tricks."
+      }
+    ]
+  }
+}

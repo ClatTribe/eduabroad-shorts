@@ -1,0 +1,227 @@
+{
+  "id": "sat-semicolon-voice",
+  "seconds": 27,
+  "chips": {
+    "tag": "SAT English",
+    "sub": "Grammar"
+  },
+  "items": [
+    {
+      "kind": "text",
+      "at": 0.3,
+      "dur": 0.8,
+      "text": "Try solving this",
+      "y": 300,
+      "size": 100
+    },
+    {
+      "kind": "text",
+      "at": 1.1,
+      "dur": 0.8,
+      "text": "in {red|30 seconds}.",
+      "y": 405,
+      "size": 100
+    },
+    {
+      "kind": "text",
+      "at": 2.4,
+      "dur": 0.97,
+      "text": "\"The museum closed early on",
+      "x": 70,
+      "y": 540,
+      "size": 50
+    },
+    {
+      "kind": "text",
+      "at": 3.47,
+      "dur": 0.97,
+      "text": "______ staff were setting up",
+      "x": 70,
+      "y": 606,
+      "size": 50
+    },
+    {
+      "kind": "text",
+      "at": 4.55,
+      "dur": 0.97,
+      "text": "a new exhibit.\"",
+      "x": 70,
+      "y": 672,
+      "size": 50
+    },
+    {
+      "kind": "text",
+      "at": 5.62,
+      "dur": 0.97,
+      "text": "Which choice is correct?",
+      "x": 70,
+      "y": 738,
+      "size": 50
+    },
+    {
+      "kind": "text",
+      "at": 6.59,
+      "dur": 0.8,
+      "text": "A) Monday, its      B) Monday; its",
+      "y": 848,
+      "size": 46,
+      "out": 20.59
+    },
+    {
+      "kind": "text",
+      "at": 7.09,
+      "dur": 0.8,
+      "text": "C) Monday its       D) Monday and, its",
+      "y": 908,
+      "size": 46,
+      "out": 20.59
+    },
+    {
+      "kind": "text",
+      "at": 8.22,
+      "dur": 0.9,
+      "out": 10.72,
+      "text": "Pause & comment your answer!",
+      "y": 1008,
+      "size": 56,
+      "color": "red"
+    },
+    {
+      "kind": "text",
+      "at": 10.96,
+      "dur": 1.68,
+      "text": "Both halves are full sentences.",
+      "x": 70,
+      "y": 1018,
+      "size": 50,
+      "out": 22.4
+    },
+    {
+      "kind": "text",
+      "at": 14.47,
+      "dur": 2.15,
+      "text": "A comma alone can't join them.",
+      "x": 70,
+      "y": 1093,
+      "size": 50,
+      "out": 22.4
+    },
+    {
+      "kind": "text",
+      "at": 18.84,
+      "dur": 0.8,
+      "text": "A semicolon can: {box red 20.19|{hl 19.79|Monday; its}}",
+      "x": 70,
+      "y": 1168,
+      "size": 50,
+      "out": 22.4
+    },
+    {
+      "kind": "text",
+      "at": 20.69,
+      "dur": 0.6,
+      "text": "Answer: {box ink 21.69|{hl 21.29|B) Monday; its}}",
+      "y": 838,
+      "size": 60
+    },
+    {
+      "kind": "text",
+      "at": 22.6,
+      "dur": 0.4,
+      "text": "Follow",
+      "y": 958,
+      "size": 58
+    },
+    {
+      "kind": "image",
+      "at": 22.9,
+      "dur": 0.6,
+      "src": "brand/edulogo.png",
+      "y": 1038,
+      "height": 120
+    },
+    {
+      "kind": "text",
+      "at": 23.6,
+      "dur": 0.7,
+      "text": "for more SAT tricks",
+      "y": 1173,
+      "size": 48
+    }
+  ],
+  "sfx": [
+    {
+      "file": "audio/ding.wav",
+      "at": 19.79,
+      "volume": 0.4
+    },
+    {
+      "file": "audio/ding.wav",
+      "at": 21.29,
+      "volume": 0.5
+    }
+  ],
+  "youtube": {
+    "title": "SAT English: comma or semicolon? (Digital SAT grammar)",
+    "description": "A Digital SAT style Standard English conventions question.\n\n\"The museum closed early on ______ staff were setting up a new exhibit.\"\nBoth halves are full sentences. A comma alone can't join them; a semicolon can.\n\nAnswer: B) Monday; its\n\nMore DSAT practice on EduAbroad Study Materials 👉 https://app.goeduabroad.com/study-material\n\nEduAbroad: Run by Harvard-Cambridge Alumni.",
+    "tags": [
+      "SAT",
+      "Digital SAT",
+      "SAT English",
+      "SAT grammar",
+      "semicolon",
+      "EduAbroad"
+    ]
+  },
+  "instagram": {
+    "caption": "Try solving this in 30 seconds ✏️\n\n\"The museum closed early on ______ staff were setting up a new exhibit.\"\nA) Monday, its  B) Monday; its  C) Monday its  D) Monday and, its\n\nComment your answer before the solution 👇\n\nMore SAT practice on EduAbroad Study Materials 👉 app.goeduabroad.com/study-material (link in bio)\n\n#SAT #DigitalSAT #SATEnglish #SATPrep #EduAbroad"
+  },
+  "claims": [
+    {
+      "text": "The museum closed early on ______ staff were setting up a new exhibit. A) Monday, its B) Monday; its C) Monday its D) Monday and, its",
+      "source": "original SAT-style question written for this Short (not copied from any test or book)"
+    },
+    {
+      "text": "Two independent clauses: a comma splice (A) and a run-on (C) are wrong, D is ungrammatical; a semicolon is correct (B)",
+      "source": "worked solution on screen, arithmetic checked"
+    }
+  ],
+  "voice": {
+    "name": "af_heart",
+    "speed": 1.08,
+    "lines": [
+      {
+        "at": 0.3,
+        "text": "Try solving this in thirty seconds."
+      },
+      {
+        "at": 2.4,
+        "text": "The museum closed early on, blank, staff were setting up a new exhibit. Which choice is correct?"
+      },
+      {
+        "at": 8.22,
+        "text": "Pause, and drop your answer in the comments."
+      },
+      {
+        "at": 10.86,
+        "text": "Look at both halves. Each one is a full sentence on its own."
+      },
+      {
+        "at": 14.37,
+        "text": "A comma alone can't join two full sentences. That's a comma splice."
+      },
+      {
+        "at": 18.74,
+        "text": "But a semicolon can."
+      },
+      {
+        "at": 20.69,
+        "text": "So the answer is B."
+      },
+      {
+        "at": 22.6,
+        "text": "Follow EduAbroad for more SAT tricks."
+      }
+    ]
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "id": "sat-function-difference-voice",
+  "seconds": 27,
+  "chips": {
+    "tag": "SAT Math",
+    "sub": "Functions"
+  },
+  "items": [
+    {
+      "kind": "text",
+      "at": 0.3,
+      "dur": 0.8,
+      "text": "Try solving this",
+      "y": 300,
+      "size": 100
+    },
+    {
+      "kind": "text",
+      "at": 1.1,
+      "dur": 0.8,
+      "text": "in {red|30 seconds}.",
+      "y": 405,
+      "size": 100
+    },
+    {
+      "kind": "text",
+      "at": 2.4,
+      "dur": 1.1,
+      "text": "If f(x) = 3x - 4,",
+      "x": 70,
+      "y": 540,
+      "size": 60
+    },
+    {
+      "kind": "text",
+      "at": 3.7,
+      "dur": 1.1,
+      "text": "what is the value of",
+      "x": 70,
+      "y": 619,
+      "size": 60
+    },
+    {
+      "kind": "text",
+      "at": 5.0,
+      "dur": 1.1,
+      "text": "f(5) - f(2)?",
+      "x": 70,
+      "y": 698,
+      "size": 60
+    },
+    {
+      "kind": "text",
+      "at": 6.21,
+      "dur": 0.8,
+      "text": "A) 3   B) 6   C) 9   D) 11",
+      "y": 818,
+      "size": 52,
+      "out": 20.89
+    },
+    {
+      "kind": "text",
+      "at": 7.74,
+      "dur": 0.9,
+      "out": 10.24,
+      "text": "Pause & comment your answer!",
+      "y": 918,
+      "size": 56,
+      "color": "red"
+    },
+    {
+      "kind": "text",
+      "at": 10.48,
+      "dur": 1.46,
+      "text": "f(5) = 3(5) - 4 = 11",
+      "x": 70,
+      "y": 928,
+      "size": 58,
+      "out": 22.69
+    },
+    {
+      "kind": "text",
+      "at": 13.58,
+      "dur": 1.19,
+      "text": "f(2) = 3(2) - 4 = 2",
+      "x": 70,
+      "y": 1015,
+      "size": 58,
+      "out": 22.69
+    },
+    {
+      "kind": "text",
+      "at": 16.19,
+      "dur": 2.4,
+      "text": "11 - 2 = {box red 19.14|{hl 18.74|9}}",
+      "x": 70,
+      "y": 1102,
+      "size": 58,
+      "out": 22.69
+    },
+    {
+      "kind": "text",
+      "at": 20.99,
+      "dur": 0.6,
+      "text": "Answer: {box ink 21.99|{hl 21.59|C) 9}}",
+      "y": 808,
+      "size": 68
+    },
+    {
+      "kind": "text",
+      "at": 22.89,
+      "dur": 0.4,
+      "text": "Follow",
+      "y": 928,
+      "size": 58
+    },
+    {
+      "kind": "image",
+      "at": 23.19,
+      "dur": 0.6,
+      "src": "brand/edulogo.png",
+      "y": 1008,
+      "height": 120
+    },
+    {
+      "kind": "text",
+      "at": 23.89,
+      "dur": 0.7,
+      "text": "for more SAT tricks",
+      "y": 1143,
+      "size": 48
+    }
+  ],
+  "sfx": [
+    {
+      "file": "audio/ding.wav",
+      "at": 18.74,
+      "volume": 0.4
+    },
+    {
+      "file": "audio/ding.wav",
+      "at": 21.59,
+      "volume": 0.5
+    }
+  ],
+  "youtube": {
+    "title": "SAT Math: f(x) = 3x - 4, find f(5) - f(2) (3 steps)",
+    "description": "A Digital SAT style linear functions question.\n\nf(x) = 3x - 4. What is f(5) - f(2)?\n1. f(5) = 11\n2. f(2) = 2\n3. 11 - 2 = 9 (or: slope 3 × 3 steps = 9)\n\nAnswer: C) 9\n\nMore DSAT practice on EduAbroad Study Materials 👉 https://app.goeduabroad.com/study-material\n\nEduAbroad: Run by Harvard-Cambridge Alumni.",
+    "tags": [
+      "SAT",
+      "Digital SAT",
+      "SAT Math",
+      "linear functions",
+      "DSAT",
+      "EduAbroad"
+    ]
+  },
+  "instagram": {
+    "caption": "Try solving this in 30 seconds ✏️\n\nIf f(x) = 3x - 4, what is the value of f(5) - f(2)?\nA) 3  B) 6  C) 9  D) 11\n\nComment your answer before the solution 👇\n\nMore SAT practice on EduAbroad Study Materials 👉 app.goeduabroad.com/study-material (link in bio)\n\n#SAT #DigitalSAT #SATMath #SATPrep #EduAbroad"
+  },
+  "claims": [
+    {
+      "text": "f(x) = 3x - 4; f(5) - f(2)? A) 3 B) 6 C) 9 D) 11",
+      "source": "original SAT-style question written for this Short (not copied from any test or book)"
+    },
+    {
+      "text": "f(5) = 11, f(2) = 2, 11 - 2 = 9 (C)",
+      "source": "worked solution on screen, arithmetic checked"
+    }
+  ],
+  "voice": {
+    "name": "af_heart",
+    "speed": 1.08,
+    "lines": [
+      {
+        "at": 0.3,
+        "text": "Try solving this in thirty seconds."
+      },
+      {
+        "at": 2.4,
+        "text": "If f of x equals three x minus four, what is f of five, minus f of two?"
+      },
+      {
+        "at": 7.74,
+        "text": "Pause, and drop your answer in the comments."
+      },
+      {
+        "at": 10.38,
+        "text": "f of five is fifteen minus four. Eleven."
+      },
+      {
+        "at": 13.48,
+        "text": "f of two is six minus four. Two."
+      },
+      {
+        "at": 16.09,
+        "text": "Eleven minus two is nine. Or, the slope is three, over three steps, so nine."
+      },
+      {
+        "at": 20.99,
+        "text": "So the answer is C."
+      },
+      {
+        "at": 22.89,
+        "text": "Follow EduAbroad for more SAT tricks."
+      }
+    ]
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "id": "sat-discount-tax-voice",
+  "seconds": 30,
+  "chips": {
+    "tag": "SAT Math",
+    "sub": "Percentages"
+  },
+  "items": [
+    {
+      "kind": "text",
+      "at": 0.3,
+      "dur": 0.8,
+      "text": "Try solving this",
+      "y": 300,
+      "size": 100
+    },
+    {
+      "kind": "text",
+      "at": 1.1,
+      "dur": 0.8,
+      "text": "in {red|30 seconds}.",
+      "y": 405,
+      "size": 100
+    },
+    {
+      "kind": "text",
+      "at": 2.4,
+      "dur": 1.1,
+      "text": "An $80 jacket is 25% off.",
+      "x": 70,
+      "y": 540,
+      "size": 50
+    },
+    {
+      "kind": "text",
+      "at": 3.7,
+      "dur": 1.1,
+      "text": "Then 10% sales tax is added.",
+      "x": 70,
+      "y": 606,
+      "size": 50
+    },
+    {
+      "kind": "text",
+      "at": 5.0,
+      "dur": 1.1,
+      "text": "What is the final price?",
+      "x": 70,
+      "y": 672,
+      "size": 50
+    },
+    {
+      "kind": "text",
+      "at": 7.73,
+      "dur": 0.8,
+      "text": "A) $60   B) $62   C) $66   D) $68",
+      "y": 782,
+      "size": 52,
+      "out": 23.62
+    },
+    {
+      "kind": "text",
+      "at": 9.68,
+      "dur": 0.9,
+      "out": 12.18,
+      "text": "Pause & comment your answer!",
+      "y": 882,
+      "size": 56,
+      "color": "red"
+    },
+    {
+      "kind": "text",
+      "at": 12.42,
+      "dur": 2.4,
+      "text": "80 × 0.75 = 60",
+      "x": 70,
+      "y": 892,
+      "size": 58,
+      "out": 25.42
+    },
+    {
+      "kind": "text",
+      "at": 18.84,
+      "dur": 2.4,
+      "text": "60 × 1.10 = {box red 21.79|{hl 21.39|66}}",
+      "x": 70,
+      "y": 979,
+      "size": 58,
+      "out": 25.42
+    },
+    {
+      "kind": "text",
+      "at": 23.72,
+      "dur": 0.6,
+      "text": "Answer: {box ink 24.72|{hl 24.32|C) $66}}",
+      "y": 772,
+      "size": 68
+    },
+    {
+      "kind": "text",
+      "at": 25.62,
+      "dur": 0.4,
+      "text": "Follow",
+      "y": 892,
+      "size": 58
+    },
+    {
+      "kind": "image",
+      "at": 25.92,
+      "dur": 0.6,
+      "src": "brand/edulogo.png",
+      "y": 972,
+      "height": 120
+    },
+    {
+      "kind": "text",
+      "at": 26.62,
+      "dur": 0.7,
+      "text": "for more SAT tricks",
+      "y": 1107,
+      "size": 48
+    }
+  ],
+  "sfx": [
+    {
+      "file": "audio/ding.wav",
+      "at": 21.39,
+      "volume": 0.4
+    },
+    {
+      "file": "audio/ding.wav",
+      "at": 24.32,
+      "volume": 0.5
+    }
+  ],
+  "youtube": {
+    "title": "SAT Math: 25% off, then 10% tax. Find the final price (2 steps)",
+    "description": "A Digital SAT style percentages question, solved in 2 steps.\n\nAn $80 jacket is 25% off, then 10% sales tax is added.\n1. 80 × 0.75 = 60\n2. 60 × 1.10 = 66\n\nAnswer: C) $66\n\nMore DSAT practice on EduAbroad Study Materials 👉 https://app.goeduabroad.com/study-material\n\nEduAbroad: Run by Harvard-Cambridge Alumni.",
+    "tags": [
+      "SAT",
+      "Digital SAT",
+      "SAT Math",
+      "SAT percentages",
+      "DSAT",
+      "EduAbroad"
+    ]
+  },
+  "instagram": {
+    "caption": "Try solving this in 30 seconds ✏️\n\nAn $80 jacket is 25% off. Then 10% sales tax is added. What is the final price?\nA) $60  B) $62  C) $66  D) $68\n\nComment your answer before the solution 👇\n\nMore SAT practice on EduAbroad Study Materials 👉 app.goeduabroad.com/study-material (link in bio)\n\n#SAT #DigitalSAT #SATMath #SATPrep #EduAbroad"
+  },
+  "claims": [
+    {
+      "text": "$80 jacket, 25% off, then 10% tax. Final price? A) $60 B) $62 C) $66 D) $68",
+      "source": "original SAT-style question written for this Short (not copied from any test or book)"
+    },
+    {
+      "text": "80 × 0.75 = 60; 60 × 1.10 = 66 (C)",
+      "source": "worked solution on screen, arithmetic checked"
+    }
+  ],
+  "voice": {
+    "name": "af_heart",
+    "speed": 1.08,
+    "lines": [
+      {
+        "at": 0.3,
+        "text": "Try solving this in thirty seconds."
+      },
+      {
+        "at": 2.4,
+        "text": "An eighty dollar jacket is twenty-five percent off. Then ten percent sales tax is added. What is the final price?"
+      },
+      {
+        "at": 9.68,
+        "text": "Pause, and drop your answer in the comments."
+      },
+      {
+        "at": 12.32,
+        "text": "Twenty-five percent off means you pay seventy-five percent. Eighty times point seven five is sixty."
+      },
+      {
+        "at": 18.74,
+        "text": "Now add ten percent tax. Sixty times one point one is sixty-six."
+      },
+      {
+        "at": 23.72,
+        "text": "So the answer is C."
+      },
+      {
+        "at": 25.62,
+        "text": "Follow EduAbroad for more SAT tricks."
+      }
+    ]
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "id": "sat-tickets-system-voice",
+  "seconds": 33,
+  "chips": {
+    "tag": "SAT Math",
+    "sub": "Algebra"
+  },
+  "items": [
+    {
+      "kind": "text",
+      "at": 0.3,
+      "dur": 0.8,
+      "text": "Try solving this",
+      "y": 300,
+      "size": 100
+    },
+    {
+      "kind": "text",
+      "at": 1.1,
+      "dur": 0.8,
+      "text": "in {red|30 seconds}.",
+      "y": 405,
+      "size": 100
+    },
+    {
+      "kind": "text",
+      "at": 2.4,
+      "dur": 1.1,
+      "text": "Kids' tickets cost $5 and adult",
+      "x": 70,
+      "y": 540,
+      "size": 48
+    },
+    {
+      "kind": "text",
+      "at": 3.7,
+      "dur": 1.1,
+      "text": "tickets cost $8. A school sold 20",
+      "x": 70,
+      "y": 603,
+      "size": 48
+    },
+    {
+      "kind": "text",
+      "at": 5.0,
+      "dur": 1.1,
+      "text": "tickets for $130 in total. How",
+      "x": 70,
+      "y": 666,
+      "size": 48
+    },
+    {
+      "kind": "text",
+      "at": 6.3,
+      "dur": 1.1,
+      "text": "many adult tickets were sold?",
+      "x": 70,
+      "y": 729,
+      "size": 48
+    },
+    {
+      "kind": "text",
+      "at": 9.21,
+      "dur": 0.8,
+      "text": "A) 6   B) 8   C) 10   D) 12",
+      "y": 837,
+      "size": 52,
+      "out": 26.87
+    },
+    {
+      "kind": "text",
+      "at": 11.58,
+      "dur": 0.9,
+      "out": 14.08,
+      "text": "Pause & comment your answer!",
+      "y": 937,
+      "size": 56,
+      "color": "red"
+    },
+    {
+      "kind": "text",
+      "at": 14.32,
+      "dur": 2.4,
+      "text": "k + a = 20,  5k + 8a = 130",
+      "x": 70,
+      "y": 947,
+      "size": 54,
+      "out": 28.67
+    },
+    {
+      "kind": "text",
+      "at": 20.65,
+      "dur": 1.12,
+      "text": "5(20 - a) + 8a = 130",
+      "x": 70,
+      "y": 1028,
+      "size": 54,
+      "out": 28.67
+    },
+    {
+      "kind": "text",
+      "at": 23.14,
+      "dur": 1.91,
+      "text": "100 + 3a = 130, so a = {box red 25.6|{hl 25.2|10}}",
+      "x": 70,
+      "y": 1109,
+      "size": 54,
+      "out": 28.67
+    },
+    {
+      "kind": "text",
+      "at": 26.97,
+      "dur": 0.6,
+      "text": "Answer: {box ink 27.97|{hl 27.57|C) 10}}",
+      "y": 827,
+      "size": 68
+    },
+    {
+      "kind": "text",
+      "at": 28.87,
+      "dur": 0.4,
+      "text": "Follow",
+      "y": 947,
+      "size": 58
+    },
+    {
+      "kind": "image",
+      "at": 29.17,
+      "dur": 0.6,
+      "src": "brand/edulogo.png",
+      "y": 1027,
+      "height": 120
+    },
+    {
+      "kind": "text",
+      "at": 29.87,
+      "dur": 0.7,
+      "text": "for more SAT tricks",
+      "y": 1162,
+      "size": 48
+    }
+  ],
+  "sfx": [
+    {
+      "file": "audio/ding.wav",
+      "at": 25.2,
+      "volume": 0.4
+    },
+    {
+      "file": "audio/ding.wav",
+      "at": 27.57,
+      "volume": 0.5
+    }
+  ],
+  "youtube": {
+    "title": "SAT Math: kids and adult tickets, a system of equations (3 steps)",
+    "description": "A Digital SAT style system of equations word problem.\n\nKids' tickets cost $5, adult tickets $8. 20 tickets sold for $130.\n1. k + a = 20 and 5k + 8a = 130\n2. 5(20 - a) + 8a = 130\n3. 100 + 3a = 130, so a = 10\n\nAnswer: C) 10\n\nMore DSAT practice on EduAbroad Study Materials 👉 https://app.goeduabroad.com/study-material\n\nEduAbroad: Run by Harvard-Cambridge Alumni.",
+    "tags": [
+      "SAT",
+      "Digital SAT",
+      "SAT Math",
+      "systems of equations",
+      "DSAT",
+      "EduAbroad"
+    ]
+  },
+  "instagram": {
+    "caption": "Try solving this in 30 seconds ✏️\n\nKids' tickets cost $5 and adult tickets cost $8. A school sold 20 tickets for $130 in total. How many adult tickets were sold?\nA) 6  B) 8  C) 10  D) 12\n\nComment your answer before the solution 👇\n\nMore SAT practice on EduAbroad Study Materials 👉 app.goeduabroad.com/study-material (link in bio)\n\n#SAT #DigitalSAT #SATMath #SATPrep #EduAbroad"
+  },
+  "claims": [
+    {
+      "text": "Kids $5, adults $8, 20 tickets for $130. Adult tickets? A) 6 B) 8 C) 10 D) 12",
+      "source": "original SAT-style question written for this Short (not copied from any test or book)"
+    },
+    {
+      "text": "10 adults + 10 kids: 10 + 10 = 20 and 5 × 10 + 8 × 10 = 130 (C)",
+      "source": "worked solution on screen, arithmetic checked"
+    }
+  ],
+  "voice": {
+    "name": "af_heart",
+    "speed": 1.08,
+    "lines": [
+      {
+        "at": 0.3,
+        "text": "Try solving this in thirty seconds."
+      },
+      {
+        "at": 2.4,
+        "text": "Kids' tickets cost five dollars, and adult tickets cost eight. A school sold twenty tickets for a hundred and thirty dollars. How many were adult tickets?"
+      },
+      {
+        "at": 11.58,
+        "text": "Pause, and drop your answer in the comments."
+      },
+      {
+        "at": 14.22,
+        "text": "Let k be kids and a be adults. k plus a is twenty, and five k plus eight a is one thirty."
+      },
+      {
+        "at": 20.55,
+        "text": "Swap in k equals twenty minus a."
+      },
+      {
+        "at": 23.04,
+        "text": "That gives a hundred plus three a equals one thirty. So a is ten."
+      },
+      {
+        "at": 26.97,
+        "text": "So the answer is C."
+      },
+      {
+        "at": 28.87,
+        "text": "Follow EduAbroad for more SAT tricks."
+      }
+    ]
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "id": "sat-transition-voice",
+  "seconds": 26,
+  "chips": {
+    "tag": "SAT English",
+    "sub": "Transitions"
+  },
+  "items": [
+    {
+      "kind": "text",
+      "at": 0.3,
+      "dur": 0.8,
+      "text": "Try solving this",
+      "y": 300,
+      "size": 100
+    },
+    {
+      "kind": "text",
+      "at": 1.1,
+      "dur": 0.8,
+      "text": "in {red|30 seconds}.",
+      "y": 405,
+      "size": 100
+    },
+    {
+      "kind": "text",
+      "at": 2.4,
+      "dur": 1.1,
+      "text": "\"Maya studied every evening for",
+      "x": 70,
+      "y": 540,
+      "size": 48
+    },
+    {
+      "kind": "text",
+      "at": 3.7,
+      "dur": 1.1,
+      "text": "six weeks. ______, she felt calm",
+      "x": 70,
+      "y": 603,
+      "size": 48
+    },
+    {
+      "kind": "text",
+      "at": 5.0,
+      "dur": 1.1,
+      "text": "and ready on the day of the exam.\"",
+      "x": 70,
+      "y": 666,
+      "size": 48
+    },
+    {
+      "kind": "text",
+      "at": 6.3,
+      "dur": 1.1,
+      "text": "Which transition fits best?",
+      "x": 70,
+      "y": 729,
+      "size": 48
+    },
+    {
+      "kind": "text",
+      "at": 8.08,
+      "dur": 0.8,
+      "text": "A) However      B) As a result",
+      "y": 837,
+      "size": 48,
+      "out": 19.8
+    },
+    {
+      "kind": "text",
+      "at": 8.58,
+      "dur": 0.8,
+      "text": "C) Instead        D) For example",
+      "y": 899,
+      "size": 48,
+      "out": 19.8
+    },
+    {
+      "kind": "text",
+      "at": 10.14,
+      "dur": 0.9,
+      "out": 12.64,
+      "text": "Pause & comment your answer!",
+      "y": 999,
+      "size": 56,
+      "color": "red"
+    },
+    {
+      "kind": "text",
+      "at": 12.88,
+      "dur": 0.9,
+      "text": "Sentence 1: what she did.",
+      "x": 70,
+      "y": 1009,
+      "size": 50,
+      "out": 21.61
+    },
+    {
+      "kind": "text",
+      "at": 14.96,
+      "dur": 1.09,
+      "text": "Sentence 2: the result of it.",
+      "x": 70,
+      "y": 1084,
+      "size": 50,
+      "out": 21.61
+    },
+    {
+      "kind": "text",
+      "at": 17.39,
+      "dur": 1.19,
+      "text": "Cause, then result: {box red 19.13|{hl 18.73|As a result}}",
+      "x": 70,
+      "y": 1159,
+      "size": 50,
+      "out": 21.61
+    },
+    {
+      "kind": "text",
+      "at": 19.9,
+      "dur": 0.6,
+      "text": "Answer: {box ink 20.9|{hl 20.5|B) As a result}}",
+      "y": 827,
+      "size": 60
+    },
+    {
+      "kind": "text",
+      "at": 21.81,
+      "dur": 0.4,
+      "text": "Follow",
+      "y": 947,
+      "size": 58
+    },
+    {
+      "kind": "image",
+      "at": 22.11,
+      "dur": 0.6,
+      "src": "brand/edulogo.png",
+      "y": 1027,
+      "height": 120
+    },
+    {
+      "kind": "text",
+      "at": 22.81,
+      "dur": 0.7,
+      "text": "for more SAT tricks",
+      "y": 1162,
+      "size": 48
+    }
+  ],
+  "sfx": [
+    {
+      "file": "audio/ding.wav",
+      "at": 18.73,
+      "volume": 0.4
+    },
+    {
+      "file": "audio/ding.wav",
+      "at": 20.5,
+      "volume": 0.5
+    }
+  ],
+  "youtube": {
+    "title": "SAT English: pick the right transition (Digital SAT)",
+    "description": "A Digital SAT style transitions question.\n\n\"Maya studied every evening for six weeks. ______, she felt calm and ready on the day of the exam.\"\nThe first sentence is the cause, the second is the result.\n\nAnswer: B) As a result\n\nMore DSAT practice on EduAbroad Study Materials 👉 https://app.goeduabroad.com/study-material\n\nEduAbroad: Run by Harvard-Cambridge Alumni.",
+    "tags": [
+      "SAT",
+      "Digital SAT",
+      "SAT English",
+      "transitions",
+      "SAT reading and writing",
+      "EduAbroad"
+    ]
+  },
+  "instagram": {
+    "caption": "Try solving this in 30 seconds ✏️\n\n\"Maya studied every evening for six weeks. ______, she felt calm and ready on the day of the exam.\"\nA) However  B) As a result  C) Instead  D) For example\n\nComment your answer before the solution 👇\n\nMore SAT practice on EduAbroad Study Materials 👉 app.goeduabroad.com/study-material (link in bio)\n\n#SAT #DigitalSAT #SATEnglish #SATPrep #EduAbroad"
+  },
+  "claims": [
+    {
+      "text": "Maya studied every evening for six weeks. ______, she felt calm and ready on the day of the exam. A) However B) As a result C) Instead D) For example",
+      "source": "original SAT-style question written for this Short (not copied from any test or book)"
+    },
+    {
+      "text": "Second sentence is a consequence of the first, so a cause-effect transition fits (B)",
+      "source": "worked solution on screen, arithmetic checked"
+    }
+  ],
+  "voice": {
+    "name": "af_heart",
+    "speed": 1.08,
+    "lines": [
+      {
+        "at": 0.3,
+        "text": "Try solving this in thirty seconds."
+      },
+      {
+        "at": 2.4,
+        "text": "Maya studied every evening for six weeks. Blank, she felt calm and ready on the day of the exam. Which transition fits best?"
+      },
+      {
+        "at": 10.14,
+        "text": "Pause, and drop your answer in the comments."
+      },
+      {
+        "at": 12.78,
+        "text": "The first sentence says what she did."
+      },
+      {
+        "at": 14.86,
+        "text": "The second says what happened because of it."
+      },
+      {
+        "at": 17.29,
+        "text": "Cause, then result. So, as a result."
+      },
+      {
+        "at": 19.9,
+        "text": "So the answer is B."
+      },
+      {
+        "at": 21.81,
+        "text": "Follow EduAbroad for more SAT tricks."
+      }
+    ]
+  }
+}

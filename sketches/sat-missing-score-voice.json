@@ -1,0 +1,218 @@
+{
+  "id": "sat-missing-score-voice",
+  "seconds": 30,
+  "chips": {
+    "tag": "SAT Math",
+    "sub": "Data"
+  },
+  "items": [
+    {
+      "kind": "text",
+      "at": 0.3,
+      "dur": 0.8,
+      "text": "Try solving this",
+      "y": 300,
+      "size": 100
+    },
+    {
+      "kind": "text",
+      "at": 1.1,
+      "dur": 0.8,
+      "text": "in {red|30 seconds}.",
+      "y": 405,
+      "size": 100
+    },
+    {
+      "kind": "text",
+      "at": 2.4,
+      "dur": 1.1,
+      "text": "Riya's first four test scores",
+      "x": 70,
+      "y": 540,
+      "size": 50
+    },
+    {
+      "kind": "text",
+      "at": 3.7,
+      "dur": 1.1,
+      "text": "are 78, 85, 90 and 83. What",
+      "x": 70,
+      "y": 606,
+      "size": 50
+    },
+    {
+      "kind": "text",
+      "at": 5.0,
+      "dur": 1.1,
+      "text": "must she score on the fifth",
+      "x": 70,
+      "y": 672,
+      "size": 50
+    },
+    {
+      "kind": "text",
+      "at": 6.3,
+      "dur": 1.1,
+      "text": "test to get a mean of 85?",
+      "x": 70,
+      "y": 738,
+      "size": 50
+    },
+    {
+      "kind": "text",
+      "at": 8.87,
+      "dur": 0.8,
+      "text": "A) 85   B) 87   C) 89   D) 92",
+      "y": 848,
+      "size": 52,
+      "out": 24.25
+    },
+    {
+      "kind": "text",
+      "at": 11.15,
+      "dur": 0.9,
+      "out": 13.65,
+      "text": "Pause & comment your answer!",
+      "y": 948,
+      "size": 56,
+      "color": "red"
+    },
+    {
+      "kind": "text",
+      "at": 13.89,
+      "dur": 2.32,
+      "text": "5 × 85 = 425",
+      "x": 70,
+      "y": 958,
+      "size": 58,
+      "out": 26.05
+    },
+    {
+      "kind": "text",
+      "at": 18.55,
+      "dur": 1.16,
+      "text": "78 + 85 + 90 + 83 = 336",
+      "x": 70,
+      "y": 1045,
+      "size": 58,
+      "out": 26.05
+    },
+    {
+      "kind": "text",
+      "at": 21.11,
+      "dur": 1.59,
+      "text": "425 - 336 = {box red 23.25|{hl 22.85|89}}",
+      "x": 70,
+      "y": 1132,
+      "size": 58,
+      "out": 26.05
+    },
+    {
+      "kind": "text",
+      "at": 24.35,
+      "dur": 0.6,
+      "text": "Answer: {box ink 25.35|{hl 24.95|C) 89}}",
+      "y": 838,
+      "size": 68
+    },
+    {
+      "kind": "text",
+      "at": 26.25,
+      "dur": 0.4,
+      "text": "Follow",
+      "y": 958,
+      "size": 58
+    },
+    {
+      "kind": "image",
+      "at": 26.55,
+      "dur": 0.6,
+      "src": "brand/edulogo.png",
+      "y": 1038,
+      "height": 120
+    },
+    {
+      "kind": "text",
+      "at": 27.25,
+      "dur": 0.7,
+      "text": "for more SAT tricks",
+      "y": 1173,
+      "size": 48
+    }
+  ],
+  "sfx": [
+    {
+      "file": "audio/ding.wav",
+      "at": 22.85,
+      "volume": 0.4
+    },
+    {
+      "file": "audio/ding.wav",
+      "at": 24.95,
+      "volume": 0.5
+    }
+  ],
+  "youtube": {
+    "title": "SAT Math: find the missing test score for a mean of 85 (3 steps)",
+    "description": "A Digital SAT style data question on the mean.\n\nScores 78, 85, 90, 83. What fifth score gives a mean of 85?\n1. 5 × 85 = 425\n2. 78 + 85 + 90 + 83 = 336\n3. 425 - 336 = 89\n\nAnswer: C) 89\n\nMore DSAT practice on EduAbroad Study Materials 👉 https://app.goeduabroad.com/study-material\n\nEduAbroad: Run by Harvard-Cambridge Alumni.",
+    "tags": [
+      "SAT",
+      "Digital SAT",
+      "SAT Math",
+      "mean",
+      "DSAT",
+      "EduAbroad"
+    ]
+  },
+  "instagram": {
+    "caption": "Try solving this in 30 seconds ✏️\n\nRiya's first four test scores are 78, 85, 90 and 83. What must she score on the fifth test to get a mean of 85?\nA) 85  B) 87  C) 89  D) 92\n\nComment your answer before the solution 👇\n\nMore SAT practice on EduAbroad Study Materials 👉 app.goeduabroad.com/study-material (link in bio)\n\n#SAT #DigitalSAT #SATMath #SATPrep #EduAbroad"
+  },
+  "claims": [
+    {
+      "text": "Scores 78, 85, 90, 83; fifth score for mean 85? A) 85 B) 87 C) 89 D) 92",
+      "source": "original SAT-style question written for this Short (not copied from any test or book)"
+    },
+    {
+      "text": "5 × 85 = 425; 425 - 336 = 89 (C)",
+      "source": "worked solution on screen, arithmetic checked"
+    }
+  ],
+  "voice": {
+    "name": "af_heart",
+    "speed": 1.08,
+    "lines": [
+      {
+        "at": 0.3,
+        "text": "Try solving this in thirty seconds."
+      },
+      {
+        "at": 2.4,
+        "text": "Riya's first four test scores are seventy-eight, eighty-five, ninety, and eighty-three. What must she score on the fifth test to average eighty-five?"
+      },
+      {
+        "at": 11.15,
+        "text": "Pause, and drop your answer in the comments."
+      },
+      {
+        "at": 13.79,
+        "text": "A mean of eighty-five over five tests needs a total of four twenty-five."
+      },
+      {
+        "at": 18.45,
+        "text": "Her first four add up to three thirty-six."
+      },
+      {
+        "at": 21.01,
+        "text": "Four twenty-five minus three thirty-six is eighty-nine."
+      },
+      {
+        "at": 24.35,
+        "text": "So the answer is C."
+      },
+      {
+        "at": 26.25,
+        "text": "Follow EduAbroad for more SAT tricks."
+      }
+    ]
+  }
+}
