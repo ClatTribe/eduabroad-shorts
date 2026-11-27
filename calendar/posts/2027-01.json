@@ -44,11 +44,8 @@
       "format": "admit-guess",
       "series": "Guess the Admit",
       "kind": "carousel",
-      "topic": "Real profile picked live from Admit Finder (prefer an Accepted one)",
-      "pick": {
-        "from": "admit-finder",
-        "prefer": "Accepted"
-      }
+      "topic": "Arizona State University, Computer Engineering (answer: Accepted)",
+      "post": "posts/2027-01-05.json"
     },
     {
       "date": "2027-01-06",
@@ -111,11 +108,8 @@
       "format": "admit-guess",
       "series": "Guess the Admit",
       "kind": "carousel",
-      "topic": "Real profile picked live from Admit Finder (prefer an Accepted one)",
-      "pick": {
-        "from": "admit-finder",
-        "prefer": "Accepted"
-      }
+      "topic": "Stevens Institute of Technology, Mechanical Engineering (answer: Rejected)",
+      "post": "posts/2027-01-12.json"
     },
     {
       "date": "2027-01-13",
@@ -177,11 +171,8 @@
       "format": "admit-guess",
       "series": "Guess the Admit",
       "kind": "carousel",
-      "topic": "Real profile picked live from Admit Finder (prefer an Accepted one)",
-      "pick": {
-        "from": "admit-finder",
-        "prefer": "Accepted"
-      }
+      "topic": "University of Illinois, Chicago, Mechanical Engineering (answer: Accepted)",
+      "post": "posts/2027-01-19.json"
     },
     {
       "date": "2027-01-20",
@@ -244,11 +235,8 @@
       "format": "admit-guess",
       "series": "Guess the Admit",
       "kind": "carousel",
-      "topic": "Real profile picked live from Admit Finder (prefer an Accepted one)",
-      "pick": {
-        "from": "admit-finder",
-        "prefer": "Accepted"
-      }
+      "topic": "Northeastern University, Mechanical Engineering (answer: Accepted)",
+      "post": "posts/2027-01-26.json"
     },
     {
       "date": "2027-01-27",

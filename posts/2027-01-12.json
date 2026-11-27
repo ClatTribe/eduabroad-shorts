@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-12",
+  "content": {
+    "type": "admit-guess",
+    "university": "Stevens Institute of Technology",
+    "course": "Mechanical Engineering",
+    "intake": "Fall 2025",
+    "stats": [
+      {
+        "label": "GPA",
+        "value": "3.9/4"
+      },
+      {
+        "label": "GRE",
+        "value": "337"
+      }
+    ],
+    "result": "Rejected",
+    "takeaway": "Rejected even with GRE 337. Scores are only one part."
+  },
+  "caption": "What's your guess: accept or reject? 🤔\n\nComment your answer, then swipe to see 👉\n\nThis is a real profile from EduAbroad Admit Finder (undergrad college hidden). See more profiles for free, no login needed.\n\n👉 app.goeduabroad.com/admit-finder\n\n#StudyAbroad #IndianStudents #StudyAbroadTips #EduAbroad #AdmitFinder",
+  "claims": [
+    {
+      "text": "Stevens Institute of Technology · Mechanical Engineering · Fall 2025 · GPA 3.9/4 · GRE 337 · Rejected",
+      "source": "Real card on Admit Finder, recorded 2026-11-27"
+    }
+  ]
+}
