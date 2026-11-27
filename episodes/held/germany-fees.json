@@ -1,0 +1,76 @@
+{
+  "date": "2026-11-30",
+  "series": "seedhi-baat",
+  "template": "tips",
+  "musicSeed": 1130,
+  "hook": {
+    "line1": [
+      "Free",
+      "study",
+      "in"
+    ],
+    "line2": [
+      "Germany?"
+    ],
+    "highlight": "Germany?",
+    "subline": "The full truth, made simple."
+  },
+  "tips": {
+    "seriesLabel": "Straight Talk",
+    "items": [
+      {
+        "title": "Most public unis charge no tuition",
+        "detail": "But you pay a semester contribution every semester."
+      },
+      {
+        "title": "Some places charge fees",
+        "detail": "Some states and universities charge non-EU students tuition. Check first."
+      },
+      {
+        "title": "Living costs are yours",
+        "detail": "Rent, food, insurance. For the visa you also show proof of funds."
+      },
+      {
+        "title": "Knowing German helps",
+        "detail": "Many courses are in English, but German makes daily life easier."
+      }
+    ]
+  },
+  "closing": {
+    "line1": "Free doesn't mean",
+    "line2": "zero cost."
+  },
+  "cta": {
+    "button": "Explore now",
+    "url": "app.goeduabroad.com"
+  },
+  "youtube": {
+    "title": "Free study in Germany? The full truth",
+    "description": "Most public universities in Germany charge no tuition fee, but the semester contribution, living costs and proof of funds for the visa are all on you. Some states and universities also charge non-EU students fees.\n\nFree doesn't mean zero cost.\n\n👉 https://app.goeduabroad.com\n\nEduAbroad: Run by Harvard-Cambridge Alumni. 100% private. You contact us, we never contact you first.",
+    "tags": [
+      "study abroad",
+      "Indian students",
+      "study abroad tips",
+      "EduAbroad",
+      "study in Germany",
+      "Germany free education"
+    ]
+  },
+  "instagram": {
+    "caption": "Free study in Germany? 🇩🇪\n\nNo tuition (at most public unis), but the semester contribution, rent, insurance and proof of funds are all on you. Some places charge non-EU fees too.\n\nFree ≠ zero cost.\n\n👉 app.goeduabroad.com (link in bio)\n\n#StudyAbroad #IndianStudents #StudyAbroadTips #EduAbroad #Reels"
+  },
+  "claims": [
+    {
+      "text": "Most public unis charge no tuition",
+      "source": "VERIFY before posting: general knowledge about German public universities; ideally link your magazine article"
+    },
+    {
+      "text": "Some places charge fees",
+      "source": "VERIFY before posting: some states/universities charge non-EU students"
+    },
+    {
+      "text": "Proof of funds for the visa",
+      "source": "VERIFY before posting: German student visa financial proof requirement"
+    }
+  ]
+}

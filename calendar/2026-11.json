@@ -107,8 +107,9 @@
       "day": "Mon",
       "series": "seedhi-baat",
       "template": "tips",
-      "topic": "Free study in Germany? The full truth (VERIFY facts)",
-      "episode": "episodes/2026-11-30.json"
+      "topic": "Your study abroad CV: 4 quick fixes",
+      "episode": "episodes/2026-11-30.json",
+      "note": "Germany fees Short moved to episodes/held/germany-fees.json until its facts are confirmed"
     }
   ]
 }

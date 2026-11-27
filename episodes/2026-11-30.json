@@ -5,72 +5,58 @@
   "musicSeed": 1130,
   "hook": {
     "line1": [
-      "Free",
+      "Your",
       "study",
-      "in"
+      "abroad"
     ],
     "line2": [
-      "Germany?"
+      "CV?"
     ],
-    "highlight": "Germany?",
-    "subline": "The full truth, made simple."
+    "highlight": "CV?",
+    "subline": "Four quick fixes before you apply."
   },
   "tips": {
     "seriesLabel": "Straight Talk",
     "items": [
       {
-        "title": "Most public unis charge no tuition",
-        "detail": "But you pay a semester contribution every semester."
+        "title": "Keep it short",
+        "detail": "One or two pages is enough. Cut anything that doesn't support your course."
       },
       {
-        "title": "Some places charge fees",
-        "detail": "Some states and universities charge non-EU students tuition. Check first."
+        "title": "Lead with what fits",
+        "detail": "Put education and relevant projects first, hobbies last."
       },
       {
-        "title": "Living costs are yours",
-        "detail": "Rent, food, insurance. For the visa you also show proof of funds."
+        "title": "Show results",
+        "detail": "Write what you did and what changed, not just your duties."
       },
       {
-        "title": "Knowing German helps",
-        "detail": "Many courses are in English, but German makes daily life easier."
+        "title": "Match your SOP",
+        "detail": "Same dates, names and titles everywhere. Mismatches raise questions."
       }
     ]
   },
   "closing": {
-    "line1": "Free doesn't mean",
-    "line2": "zero cost."
+    "line1": "Short, clear,",
+    "line2": "consistent."
   },
   "cta": {
     "button": "Explore now",
     "url": "app.goeduabroad.com"
   },
   "youtube": {
-    "title": "Free study in Germany? The full truth",
-    "description": "Most public universities in Germany charge no tuition fee, but the semester contribution, living costs and proof of funds for the visa are all on you. Some states and universities also charge non-EU students fees.\n\nFree doesn't mean zero cost.\n\n👉 https://app.goeduabroad.com\n\nEduAbroad: Run by Harvard-Cambridge Alumni. 100% private. You contact us, we never contact you first.",
+    "title": "Your study abroad CV: 4 quick fixes",
+    "description": "Before you send your CV with your application: keep it short, lead with education and relevant projects, show results instead of duties, and make sure it matches your SOP.\n\n👉 https://app.goeduabroad.com\n\nEduAbroad: Run by Harvard-Cambridge Alumni. 100% private. You contact us, we never contact you first.",
     "tags": [
       "study abroad",
       "Indian students",
-      "study abroad tips",
-      "EduAbroad",
-      "study in Germany",
-      "Germany free education"
+      "study abroad CV",
+      "resume tips",
+      "EduAbroad"
     ]
   },
   "instagram": {
-    "caption": "Free study in Germany? 🇩🇪\n\nNo tuition (at most public unis), but the semester contribution, rent, insurance and proof of funds are all on you. Some places charge non-EU fees too.\n\nFree ≠ zero cost.\n\n👉 app.goeduabroad.com (link in bio)\n\n#StudyAbroad #IndianStudents #StudyAbroadTips #EduAbroad #Reels"
+    "caption": "Sending your CV with your application? 📄\n\n✅ Keep it short\n✅ Education and relevant projects first\n✅ Results, not just duties\n✅ Same facts as your SOP\n\nSave this for when you update your CV.\n\n👉 app.goeduabroad.com (link in bio)\n\n#StudyAbroad #IndianStudents #StudyAbroadTips #EduAbroad #Reels"
   },
-  "claims": [
-    {
-      "text": "Most public unis charge no tuition",
-      "source": "VERIFY before posting: general knowledge about German public universities; ideally link your magazine article"
-    },
-    {
-      "text": "Some places charge fees",
-      "source": "VERIFY before posting: some states/universities charge non-EU students"
-    },
-    {
-      "text": "Proof of funds for the visa",
-      "source": "VERIFY before posting: German student visa financial proof requirement"
-    }
-  ]
+  "claims": []
 }
