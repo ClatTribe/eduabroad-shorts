@@ -1,0 +1,219 @@
+{
+  "id": "sat-gym-fee-voice",
+  "seconds": 29,
+  "chips": {
+    "tag": "SAT Math",
+    "sub": "Algebra"
+  },
+  "items": [
+    {
+      "kind": "text",
+      "at": 0.3,
+      "dur": 0.8,
+      "text": "Try solving this",
+      "y": 300,
+      "size": 100
+    },
+    {
+      "kind": "text",
+      "at": 1.1,
+      "dur": 0.8,
+      "text": "in {red|30 seconds}.",
+      "y": 405,
+      "size": 100
+    },
+    {
+      "kind": "text",
+      "at": 2.4,
+      "dur": 1.0,
+      "text": "A gym charges a $40 joining fee",
+      "x": 70,
+      "y": 540,
+      "size": 48
+    },
+    {
+      "kind": "text",
+      "at": 3.5,
+      "dur": 1.0,
+      "text": "plus $25 per month. Priya paid",
+      "x": 70,
+      "y": 605,
+      "size": 48
+    },
+    {
+      "kind": "text",
+      "at": 4.6,
+      "dur": 1.0,
+      "text": "$240 in total. How many months",
+      "x": 70,
+      "y": 670,
+      "size": 48
+    },
+    {
+      "kind": "text",
+      "at": 5.7,
+      "dur": 0.6,
+      "text": "did she pay for?",
+      "x": 70,
+      "y": 735,
+      "size": 48
+    },
+    {
+      "kind": "text",
+      "at": 8.6,
+      "dur": 0.8,
+      "out": 23.1,
+      "text": "A) 6   B) 8   C) 9   D) 10",
+      "y": 850,
+      "size": 52
+    },
+    {
+      "kind": "text",
+      "at": 11.0,
+      "dur": 0.9,
+      "out": 13.4,
+      "text": "Pause & comment your answer!",
+      "y": 950,
+      "size": 56,
+      "color": "red"
+    },
+    {
+      "kind": "text",
+      "at": 13.6,
+      "dur": 2.0,
+      "out": 25.0,
+      "text": "40 + 25{blue|m} = 240",
+      "x": 70,
+      "y": 960,
+      "size": 66
+    },
+    {
+      "kind": "text",
+      "at": 17.1,
+      "dur": 1.6,
+      "out": 25.0,
+      "text": "25{blue|m} = 200",
+      "x": 70,
+      "y": 1065,
+      "size": 66
+    },
+    {
+      "kind": "text",
+      "at": 20.5,
+      "dur": 1.6,
+      "out": 25.0,
+      "text": "{blue|m} = 200 / 25 = {box red 22.6|{hl 22.2|8}}",
+      "x": 70,
+      "y": 1170,
+      "size": 66
+    },
+    {
+      "kind": "text",
+      "at": 23.2,
+      "dur": 0.6,
+      "text": "Answer: {box ink 24.2|{hl 23.8|B) 8}}",
+      "y": 840,
+      "size": 68
+    },
+    {
+      "kind": "text",
+      "at": 25.2,
+      "dur": 0.4,
+      "text": "Follow",
+      "y": 990,
+      "size": 58
+    },
+    {
+      "kind": "image",
+      "at": 25.5,
+      "dur": 0.6,
+      "src": "brand/edulogo.png",
+      "y": 1070,
+      "height": 120
+    },
+    {
+      "kind": "text",
+      "at": 26.2,
+      "dur": 0.7,
+      "text": "for more SAT tricks",
+      "y": 1205,
+      "size": 48
+    }
+  ],
+  "sfx": [
+    {
+      "file": "audio/ding.wav",
+      "at": 22.2,
+      "volume": 0.4
+    },
+    {
+      "file": "audio/ding.wav",
+      "at": 23.8,
+      "volume": 0.5
+    }
+  ],
+  "youtube": {
+    "title": "SAT Math word problem: gym fee, find the months (3 steps)",
+    "description": "A Digital SAT style algebra word problem, solved in 3 steps.\n\nA gym charges a $40 joining fee plus $25 per month. Priya paid $240 in total.\n1. 40 + 25m = 240\n2. 25m = 200\n3. m = 200 / 25 = 8\n\nAnswer: B) 8\n\nMore DSAT practice on EduAbroad Study Materials 👉 https://app.goeduabroad.com/study-material\n\nEduAbroad: Run by Harvard-Cambridge Alumni.",
+    "tags": [
+      "SAT",
+      "Digital SAT",
+      "SAT Math",
+      "SAT algebra",
+      "DSAT",
+      "word problems",
+      "EduAbroad"
+    ]
+  },
+  "instagram": {
+    "caption": "Try solving this in 30 seconds ✏️\n\nA gym charges a $40 joining fee plus $25 per month. Priya paid $240 in total. How many months did she pay for?\nA) 6  B) 8  C) 9  D) 10\n\nComment your answer before the solution 👇\n\nMore DSAT practice on EduAbroad Study Materials 👉 app.goeduabroad.com/study-material (link in bio)\n\n#SAT #DigitalSAT #SATMath #SATPrep #EduAbroad"
+  },
+  "claims": [
+    {
+      "text": "Gym: $40 joining fee + $25/month, $240 total, months? A) 6 B) 8 C) 9 D) 10",
+      "source": "original SAT-style question written for this Short (not copied from any test or book)"
+    },
+    {
+      "text": "40 + 25 × 8 = 240 (B)",
+      "source": "worked solution on screen, arithmetic checked"
+    }
+  ],
+  "voice": {
+    "name": "af_heart",
+    "speed": 1.08,
+    "lines": [
+      {
+        "at": 0.3,
+        "text": "Try solving this in thirty seconds."
+      },
+      {
+        "at": 2.4,
+        "text": "A gym charges forty dollars to join, plus twenty-five dollars a month. Priya paid two hundred and forty dollars in all. How many months?"
+      },
+      {
+        "at": 11.0,
+        "text": "Pause, and drop your answer in the comments."
+      },
+      {
+        "at": 13.5,
+        "text": "The fee, plus twenty-five m, equals two forty."
+      },
+      {
+        "at": 17.0,
+        "text": "Take away the forty. Twenty-five m is two hundred."
+      },
+      {
+        "at": 20.4,
+        "text": "Divide by twenty-five. So m is eight."
+      },
+      {
+        "at": 23.2,
+        "text": "The answer is B."
+      },
+      {
+        "at": 25.2,
+        "text": "Follow EduAbroad for more SAT tricks."
+      }
+    ]
+  }
+}

@@ -12,6 +12,11 @@
       "date": "2026-10-31",
       "topic": "Geometry: rectangle with diagonal 13 and width 5, find the area",
       "sketch": "sketches/sat-rectangle-diagonal-voice.json"
+    },
+    {
+      "date": "2026-11-28",
+      "topic": "Algebra word problem: gym fee, find the number of months",
+      "sketch": "sketches/sat-gym-fee-voice.json"
     }
   ]
 }
