@@ -17,6 +17,51 @@
       "date": "2026-11-28",
       "topic": "Algebra word problem: gym fee, find the number of months",
       "sketch": "sketches/sat-gym-fee-voice.json"
+    },
+    {
+      "date": "2026-12-05",
+      "topic": "Percentages: $80 jacket, 25% off, then 10% tax",
+      "sketch": "sketches/sat-discount-tax-voice.json"
+    },
+    {
+      "date": "2026-12-12",
+      "topic": "System of equations: kids and adult tickets",
+      "sketch": "sketches/sat-tickets-system-voice.json"
+    },
+    {
+      "date": "2026-12-19",
+      "topic": "SAT English grammar: comma or semicolon",
+      "sketch": "sketches/sat-semicolon-voice.json"
+    },
+    {
+      "date": "2026-12-26",
+      "topic": "Data: find the missing score for a mean of 85",
+      "sketch": "sketches/sat-missing-score-voice.json"
+    },
+    {
+      "date": "2027-01-02",
+      "topic": "Ratios: flour to milk 3 : 2",
+      "sketch": "sketches/sat-recipe-ratio-voice.json"
+    },
+    {
+      "date": "2027-01-09",
+      "topic": "SAT English transitions: As a result",
+      "sketch": "sketches/sat-transition-voice.json"
+    },
+    {
+      "date": "2027-01-16",
+      "topic": "Functions: f(x) = 3x - 4, find f(5) - f(2)",
+      "sketch": "sketches/sat-function-difference-voice.json"
+    },
+    {
+      "date": "2027-01-23",
+      "topic": "Geometry: triangle angles, B is 3 times C",
+      "sketch": "sketches/sat-triangle-angles-voice.json"
+    },
+    {
+      "date": "2027-01-30",
+      "topic": "SAT English words in context: sturdy",
+      "sketch": "sketches/sat-word-context-voice.json"
     }
   ]
 }
