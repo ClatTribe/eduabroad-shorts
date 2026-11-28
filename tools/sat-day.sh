@@ -26,6 +26,7 @@ NAME=$(node -e "console.log(require('./$SPEC').id)")
 
 mkdir -p out
 bash tools/render-sketch.sh "$SPEC" || { log "FAIL: render failed"; exit 1; }
+node tools/render-cover.mjs "$SPEC" || log "WARN: cover failed, posting with the first frame instead"
 # review sheet: a frame every 3 seconds plus the last frame
 if command -v ffmpeg >/dev/null; then FF=ffmpeg; else FF="npx remotion ffmpeg"; fi
 rm -rf "out/$NAME-frames" && mkdir -p "out/$NAME-frames"

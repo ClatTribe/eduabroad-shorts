@@ -131,6 +131,17 @@ async function main() {
   const status = result.status ?? {};
   console.log(`OK   youtube https://youtube.com/shorts/${result.id}`);
   console.log(`     privacy=${status.privacyStatus}${status.publishAt ? ` publishAt=${status.publishAt}` : ""} uploadStatus=${status.uploadStatus}`);
+  // custom thumbnail (out/<name>-cover.jpg from tools/render-cover.mjs); YouTube shows it in search and on the channel page
+  const coverFile = isSketch ? `out/${ep.id}-cover.jpg` : `out/${date}-cover.jpg`;
+  if (existsSync(coverFile)) {
+    const th = await fetch(`https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=${result.id}&uploadType=media`, {
+      method: "POST",
+      headers: { Authorization: `Bearer ${access}`, "Content-Type": "image/jpeg" },
+      body: readFileSync(coverFile),
+    });
+    if (th.ok) console.log(`     thumbnail set from ${coverFile}`);
+    else console.log(`WARN thumbnail not set (${th.status}): ${(await th.text()).slice(0, 200)}`);
+  } else console.log(`WARN no cover image (${coverFile}); YouTube picks a frame`);
   if (!future && !PRIVATE && status.privacyStatus !== "public") {
     console.log("WARN video is not public. If your Google Cloud project is unverified, YouTube locks API uploads to private until it passes Google's audit.");
   }

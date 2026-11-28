@@ -13,6 +13,7 @@ import type { SketchSpec } from "./sketch/spec";
 import sampleStory from "../stories/samples/tip.json";
 import { StoryComposition, type StoryProps } from "./stories/StoryComposition";
 import type { Story } from "./stories/story";
+import { Cover, type CoverProps } from "./cover/Cover";
 
 const FPS = 30;
 
@@ -82,6 +83,16 @@ export const RemotionRoot: React.FC = () => (
       height={1920}
       defaultProps={{ story: sampleStory as Story } satisfies StoryProps}
       calculateMetadata={storyMetadata}
+    />
+    {/* Cover image for a Short / Reel. Render with tools/render-cover.mjs */}
+    <Composition
+      id="Cover"
+      component={Cover}
+      durationInFrames={1}
+      fps={30}
+      width={1080}
+      height={1920}
+      defaultProps={{ series: "Myth vs Fact", line1: "Scared of your", line2: "visa interview?" } satisfies CoverProps}
     />
   </>
 );

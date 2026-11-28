@@ -62,6 +62,9 @@ if ! bash tools/render.sh "$DATE"; then
   exit 1
 fi
 
+# cover image (crimson, with the hook) so the Reel/Short is not a blank first frame in the grid
+node tools/render-cover.mjs "$DATE" || log "WARN: cover failed, posting with the first frame instead"
+
 [ "$UPLOAD" = "0" ] && { log "rendered only (--no-upload)"; exit 0; }
 
 # 5. upload (YouTube is scheduled server-side; Instagram waits locally until 18:30 IST)

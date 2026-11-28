@@ -155,10 +155,25 @@ async function hostOnCloudinary() {
   return { url: data.secure_url, publicId: data.public_id };
 }
 
-async function removeFromCloudinary(publicId) {
+async function removeFromCloudinary(publicId, type = "video") {
   const params = { public_id: publicId, timestamp: Math.floor(Date.now() / 1000) };
   const form = new URLSearchParams({ ...params, api_key: CLD.key, signature: cldSign(params) });
-  await fetch(`https://api.cloudinary.com/v1_1/${CLD.cloud}/video/destroy`, { method: "POST", body: form }).catch(() => {});
+  await fetch(`https://api.cloudinary.com/v1_1/${CLD.cloud}/${type}/destroy`, { method: "POST", body: form }).catch(() => {});
+}
+
+// The Reel's cover (out/<name>-cover.jpg, made by tools/render-cover.mjs), so the grid shows the hook, not a blank first frame
+const coverFile = `out/${name}-cover.jpg`;
+async function hostCover() {
+  const params = { folder: "eduabroad-shorts", format: "jpg", timestamp: Math.floor(Date.now() / 1000) };
+  const form = new FormData();
+  form.append("file", new Blob([readFileSync(coverFile)], { type: "image/jpeg" }), `${name}-cover.jpg`);
+  for (const [k, v] of Object.entries(params)) form.append(k, String(v));
+  form.append("api_key", CLD.key);
+  form.append("signature", cldSign(params));
+  const res = await fetch(`https://api.cloudinary.com/v1_1/${CLD.cloud}/image/upload`, { method: "POST", body: form });
+  const data = await res.json();
+  if (!res.ok || !data.secure_url) throw new Error(`cover hosting failed (${res.status}): ${data.error?.message ?? JSON.stringify(data)}`);
+  return { url: data.secure_url, publicId: data.public_id };
 }
 
 async function main() {
@@ -183,10 +198,15 @@ async function main() {
   videoUrl = `${SUPABASE_URL}/storage/v1/object/public/${BUCKET}/${objectPath}`;
   }
   console.log(`     hosted at ${videoUrl}`);
+  let cover = null;
+  if (useCloudinary && existsSync(coverFile)) {
+    cover = await hostCover().catch((e) => (console.log(`WARN ${e.message}; posting without a cover`), null));
+    if (cover) console.log(`     cover ${coverFile}`);
+  } else console.log(`WARN no cover image (${coverFile}); Instagram will use the first frame`);
 
   // 2. Create the Reel container and wait for Instagram to process it
   const ig = process.env.INSTAGRAM_BUSINESS_ACCOUNT_ID;
-  const { id: creationId } = await graph(`${ig}/media`, { media_type: "REELS", video_url: videoUrl, caption, share_to_feed: "true" });
+  const { id: creationId } = await graph(`${ig}/media`, { media_type: "REELS", video_url: videoUrl, caption, share_to_feed: "true", ...(cover ? { cover_url: cover.url } : {}) });
   let status = "IN_PROGRESS";
   for (let i = 0; i < 60 && status !== "FINISHED"; i++) {
     await sleep(10000);
@@ -208,6 +228,7 @@ async function main() {
   console.log(`OK   instagram ${permalink ?? `media ${mediaId}`}`);
   // Instagram keeps its own copy once published, so the temporary hosted file can go
   if (cloudinaryId) await removeFromCloudinary(cloudinaryId);
+  if (cover) await removeFromCloudinary(cover.publicId, "image");
 }
 
 main().catch((e) => {
