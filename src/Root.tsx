@@ -15,6 +15,7 @@ import { StoryComposition, type StoryProps } from "./stories/StoryComposition";
 import type { Story } from "./stories/story";
 import { Cover, type CoverProps } from "./cover/Cover";
 import { VisaSuccess, type VisaSuccessProps } from "./celebrate/VisaSuccess";
+import { VisaDoctor, VisaNextStop, VisaStamps } from "./celebrate/VisaDesigns";
 
 const FPS = 30;
 
@@ -105,5 +106,8 @@ export const RemotionRoot: React.FC = () => (
       height={1350}
       defaultProps={{ name: "Student Name", country: "Country", course: "Course", flag: ["#00AFCA", "#F2B705"] } satisfies VisaSuccessProps}
     />
+    <Composition id="VisaStamps" component={VisaStamps} durationInFrames={1} fps={30} width={1080} height={1350} defaultProps={{ name: "Student Name", country: "Country", course: "Course", flag: ["#00AFCA", "#F2B705"] } satisfies VisaSuccessProps} />
+    <Composition id="VisaDoctor" component={VisaDoctor} durationInFrames={1} fps={30} width={1080} height={1350} defaultProps={{ name: "Student Name", country: "Country", course: "Course", flag: ["#00AFCA", "#F2B705"] } satisfies VisaSuccessProps} />
+    <Composition id="VisaNextStop" component={VisaNextStop} durationInFrames={1} fps={30} width={1080} height={1350} defaultProps={{ name: "Student Name", country: "Country", course: "Course", flag: ["#00AFCA", "#F2B705"] } satisfies VisaSuccessProps} />
   </>
 );
