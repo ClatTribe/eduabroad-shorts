@@ -64,3 +64,10 @@ Copy `sketches/sat-triangle-perimeter-voice.json` as the starting point.
 - Writing sounds are automatic and sit very low under the voice. The answer gets a `ding` in `sfx`.
 - Structure: "Try solving this in 30 seconds." → question (+ figure) → options → "Pause & comment your answer!"
   → 2 to 4 steps → "Answer: X" boxed → "Follow" + EduAbroad logo + "for more SAT tricks". About 30 to 35 s.
+
+## New kinds of posts get their own design
+The weekly formats (checklist, versus, myth, word, parents, admit-guess, feature) are only for those series.
+Any other kind of post (celebrations such as visa or admit successes, announcements, festivals, events) gets a
+new design made for that occasion, never one of the weekly templates. Example: `src/celebrate/VisaSuccess.tsx`
+(festive crimson and gold, boarding pass, "VISA APPROVED" stamp), rendered with `tools/render-visa-success.mjs`.
+Never show a visa, passport or offer letter itself: only the name, countries and course the student agreed to share.
