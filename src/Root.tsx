@@ -14,6 +14,7 @@ import sampleStory from "../stories/samples/tip.json";
 import { StoryComposition, type StoryProps } from "./stories/StoryComposition";
 import type { Story } from "./stories/story";
 import { Cover, type CoverProps } from "./cover/Cover";
+import { VisaSuccess, type VisaSuccessProps } from "./celebrate/VisaSuccess";
 
 const FPS = 30;
 
@@ -93,6 +94,16 @@ export const RemotionRoot: React.FC = () => (
       width={1080}
       height={1920}
       defaultProps={{ series: "Myth vs Fact", line1: "Scared of your", line2: "visa interview?" } satisfies CoverProps}
+    />
+    {/* Visa success congratulations post (1080 x 1350). Render with renderStill and the student's details as props */}
+    <Composition
+      id="VisaSuccess"
+      component={VisaSuccess}
+      durationInFrames={1}
+      fps={30}
+      width={1080}
+      height={1350}
+      defaultProps={{ name: "Student Name", country: "Country", course: "Course", flag: ["#00AFCA", "#F2B705"] } satisfies VisaSuccessProps}
     />
   </>
 );
