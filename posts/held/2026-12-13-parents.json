@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-13",
+  "content": {
+    "type": "parents",
+    "label": "Every parent asks",
+    "question": "Will you focus on studies so far away?",
+    "answers": [
+      {
+        "title": "Fixed routine",
+        "detail": "Set times for classes, study and rest. Start from the very first week."
+      },
+      {
+        "title": "Make a study group",
+        "detail": "Studying with classmates keeps the motivation going."
+      },
+      {
+        "title": "Weekly update",
+        "detail": "Tell family every week what you studied and what's going on. It builds trust."
+      }
+    ],
+    "closing": "send them this."
+  },
+  "caption": "\"Will you focus on studies so far away?\" 💛\n\nFreedom comes with responsibility. 3 simple answers to ease the tension.\n\nSend this post to Mum and Dad 👇\n\n👉 app.goeduabroad.com\n\n#StudyAbroad #IndianParents #StudyAbroadTips #EduAbroad",
+  "claims": [],
+  "_held": "Sundays are Parents' Corner MBBS since Dec 2026; reuse later"
+}

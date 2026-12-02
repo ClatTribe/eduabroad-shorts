@@ -1,25 +1,39 @@
 {
   "date": "2027-01-24",
   "content": {
-    "type": "parents",
-    "label": "Every parent's question",
-    "question": "How will you manage it all alone?",
-    "answers": [
+    "type": "mbbs",
+    "variant": "parents",
+    "kicker": "Parents ask",
+    "title": "\"How much will it\ncost, honestly?\"",
+    "subtitle": "Ask for the full picture, not just the first year's tuition.",
+    "points": [
       {
-        "title": "Go by a checklist",
-        "detail": "Put every task on one list. Tick them off one by one and it all feels manageable."
+        "title": "Ask for the full list",
+        "detail": "Tuition, hostel, food, insurance, visa and flights, for every single year."
       },
       {
-        "title": "Ask the university",
-        "detail": "Don't hesitate to ask the international student office for help."
+        "title": "Ask what can increase",
+        "detail": "Find out if fees or hostel charges can change in later years."
       },
       {
-        "title": "A network of seniors",
-        "detail": "Those who went before you have the most useful experience. Start talking to them now."
+        "title": "Plan for the return",
+        "detail": "Keep a budget for the internship period in India and exam preparation."
       }
     ],
-    "closing": "send them this."
+    "closing": "No surprises later.",
+    "checkedLine": "Based on NMC rules at nmc.org.in"
   },
-  "caption": "\"How will you manage it all alone?\" 💛\n\nDoing everything alone for the first time is a fear anyone can understand. 3 simple answers to ease the worry.\n\nSend this post to Mom and Dad 👇\n\n👉 app.goeduabroad.com\n\n#StudyAbroad #IndianParents #StudyAbroadTips #EduAbroad",
-  "claims": []
+  "caption": "\"How much will MBBS abroad cost, honestly?\" 💛\n\n1. Ask for every cost, for every year\n2. Ask what can increase later\n3. Budget for the internship and exam preparation in India too\n\nWe'll give you the full picture for any university.\n\nQuestions about MBBS abroad? DM us or tap the link in bio.\n👉 app.goeduabroad.com\n\n#MBBSAbroad #IndianParents #FutureDoctor #StudyAbroad #EduAbroad",
+  "claims": [
+    {
+      "fact": "internship-12-months-india",
+      "text": "A supervised internship in India of at least 12 months is required after applying to NMC (NMC FMGL 2021, 4(c)).",
+      "source": "NMC (Foreign Medical Graduate Licentiate) Regulations 2021, nmc.org.in, checked 2 Dec 2026"
+    },
+    {
+      "fact": "licensing-exam",
+      "text": "A foreign medical graduate must clear the licensing exam NMC mandates (NExT or other mandated test).",
+      "source": "NMC FMGL Regulations 2021 clause 4(d); NMC notice 13 July 2023 deferring NExT; checked 2 Dec 2026"
+    }
+  ]
 }

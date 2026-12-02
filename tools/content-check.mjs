@@ -89,6 +89,14 @@ for (let k = 0; k < DAYS; k++) {
   }
 }
 
+// MBBS rules: any new NMC notice about foreign medical graduates since our last review?
+try {
+  const out = execFileSync("node", ["tools/nmc-watch.mjs"], { stdio: "pipe" }).toString().trim();
+  notes.push(out);
+} catch (e) {
+  problems.push(`${String(e.stdout || e.message).trim()}\n  MBBS posts that state NMC rules are on hold until this is reviewed (reply to Claude with "review the NMC notice").`);
+}
+
 // logins
 const ig = await fetch(
   `https://graph.facebook.com/v21.0/${process.env.INSTAGRAM_BUSINESS_ACCOUNT_ID}?fields=username&access_token=${process.env.INSTAGRAM_ACCESS_TOKEN}`,

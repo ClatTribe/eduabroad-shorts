@@ -1,0 +1,36 @@
+{
+  "date": "2027-01-07",
+  "content": {
+    "type": "versus",
+    "title": "How long a course?",
+    "highlight": "Short vs Long course",
+    "left": "Short course",
+    "right": "Long course",
+    "rows": [
+      {
+        "label": "Cost",
+        "left": "Less time, less rent",
+        "right": "More time, more cost"
+      },
+      {
+        "label": "Pace",
+        "left": "Fast, packed schedule",
+        "right": "Relaxed, more subjects"
+      },
+      {
+        "label": "Internship",
+        "left": "Less time for one",
+        "right": "May get a chance in between"
+      },
+      {
+        "label": "Job",
+        "left": "Earlier entry",
+        "right": "With more preparation"
+      }
+    ],
+    "bottomLine": "Course length depends on the country and university. Look at the modules, not just the duration."
+  },
+  "caption": "Short course or long one? Cheaper is not always better, and longer is not always needed.\n\nWhat would you pick? Comment below 👇\n\n👉 app.goeduabroad.com\n\n#StudyAbroad #IndianStudents #StudyAbroadTips #EduAbroad #MastersAbroad",
+  "claims": [],
+  "_held": "Thursdays are MBBS Abroad since Dec 2026; reuse on a Friday later"
+}

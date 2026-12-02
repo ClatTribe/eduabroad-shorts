@@ -86,10 +86,10 @@
     {
       "date": "2026-12-10",
       "day": "Thu",
-      "format": "versus",
-      "series": "This vs That",
-      "kind": "single",
-      "topic": "MS vs MBA",
+      "format": "mbbs",
+      "series": "MBBS Abroad",
+      "kind": "carousel",
+      "topic": "5 rules to check before MBBS abroad",
       "post": "posts/2026-12-10.json"
     },
     {
@@ -104,19 +104,19 @@
     {
       "date": "2026-12-12",
       "day": "Sat",
-      "format": "word",
-      "series": "IELTS Word",
+      "format": "scholarship",
+      "series": "Scholarship of the Week",
       "kind": "single",
-      "topic": "Persuade (Convince, Influence, Sway)",
+      "topic": "Robert Young Scholarship (Durham University, United Kingdom)",
       "post": "posts/2026-12-12.json"
     },
     {
       "date": "2026-12-13",
       "day": "Sun",
-      "format": "parents",
-      "series": "Parents' Corner",
+      "format": "mbbs",
+      "series": "Parents' Corner MBBS",
       "kind": "carousel",
-      "topic": "\"Will you focus on studies so far away?\"",
+      "topic": "\"Will this degree work in India?\"",
       "post": "posts/2026-12-13.json"
     },
     {
@@ -149,37 +149,37 @@
     {
       "date": "2026-12-17",
       "day": "Thu",
-      "format": "versus",
-      "series": "This vs That",
-      "kind": "single",
-      "topic": "Meal plan vs Cooking",
+      "format": "mbbs",
+      "series": "MBBS Abroad",
+      "kind": "carousel",
+      "topic": "Finish MBBS abroad within 10 years",
       "post": "posts/2026-12-17.json"
     },
     {
       "date": "2026-12-18",
       "day": "Fri",
-      "format": "myth",
-      "series": "Myth vs Fact",
+      "format": "versus",
+      "series": "This vs That",
       "kind": "single",
-      "topic": "\"Copy an SOP template, it works\"",
+      "topic": "MS vs MBA",
       "post": "posts/2026-12-18.json"
     },
     {
       "date": "2026-12-19",
       "day": "Sat",
-      "format": "word",
-      "series": "IELTS Word",
+      "format": "scholarship",
+      "series": "Scholarship of the Week",
       "kind": "single",
-      "topic": "Resilient (Strong, Tough, Durable)",
+      "topic": "Talents 4 UniTo Scholarships (University of Turin, Italy)",
       "post": "posts/2026-12-19.json"
     },
     {
       "date": "2026-12-20",
       "day": "Sun",
-      "format": "parents",
-      "series": "Parents' Corner",
+      "format": "mbbs",
+      "series": "Parents' Corner MBBS",
       "kind": "carousel",
-      "topic": "\"What will the people there be like?\"",
+      "topic": "\"Will my child manage the language?\"",
       "post": "posts/2026-12-20.json"
     },
     {
@@ -213,10 +213,10 @@
     {
       "date": "2026-12-24",
       "day": "Thu",
-      "format": "versus",
-      "series": "This vs That",
-      "kind": "single",
-      "topic": "Job first vs Straight in",
+      "format": "mbbs",
+      "series": "MBBS Abroad",
+      "kind": "carousel",
+      "topic": "From MBBS abroad to practising in India",
       "post": "posts/2026-12-24.json"
     },
     {
@@ -231,19 +231,19 @@
     {
       "date": "2026-12-26",
       "day": "Sat",
-      "format": "word",
-      "series": "IELTS Word",
+      "format": "scholarship",
+      "series": "Scholarship of the Week",
       "kind": "single",
-      "topic": "Significant (Important, Notable, Considerable)",
+      "topic": "Global Leadership Award (Ontario Tech University, Canada)",
       "post": "posts/2026-12-26.json"
     },
     {
       "date": "2026-12-27",
       "day": "Sun",
-      "format": "parents",
-      "series": "Parents' Corner",
+      "format": "mbbs",
+      "series": "Parents' Corner MBBS",
       "kind": "carousel",
-      "topic": "\"How do we know the college is good?\"",
+      "topic": "\"How do we know the university is genuine?\"",
       "post": "posts/2026-12-27.json"
     },
     {
@@ -276,10 +276,10 @@
     {
       "date": "2026-12-31",
       "day": "Thu",
-      "format": "versus",
-      "series": "This vs That",
-      "kind": "single",
-      "topic": "Flatmates vs Alone",
+      "format": "mbbs",
+      "series": "MBBS Abroad",
+      "kind": "carousel",
+      "topic": "5 checks before you pay any fee",
       "post": "posts/2026-12-31.json"
     }
   ]

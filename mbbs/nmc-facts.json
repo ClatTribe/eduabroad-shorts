@@ -1,0 +1,98 @@
+{
+  "_help": "The only MBBS rules our posts may state. Each fact was read in the official NMC document on `checked`. A post cites a fact by putting its id in claims[].fact. check-post fails if a cited fact is not status ok, or if it was last checked more than 30 days before the post date, or if tools/nmc-watch.mjs has found a new NMC notice about foreign medical graduates that nobody has reviewed yet (mbbs/nmc-watch.json). Status: ok = safe to state; changing = NMC has proposed a change, only say that a change is proposed; never = do not state.",
+  "facts": [
+    {
+      "id": "course-54-months",
+      "text": "To get permanent registration in India, a foreign medical degree course must be at least 54 months long.",
+      "source": "NMC (Foreign Medical Graduate Licentiate) Regulations 2021, clause 4(a)(i), Gazette 18 Nov 2021",
+      "url": "https://nmc.org.in/rules-regulation-nmc/37/file",
+      "status": "ok",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "internship-12-months-abroad",
+      "text": "The student must do an internship of at least 12 months in the same foreign medical institution.",
+      "source": "NMC FMGL Regulations 2021, clause 4(a)(ii)",
+      "url": "https://nmc.org.in/rules-regulation-nmc/37/file",
+      "status": "ok",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "english-medium",
+      "text": "The foreign medical degree must be taught in English (medium of instruction English).",
+      "source": "NMC FMGL Regulations 2021, clause 4(a)(iii)",
+      "url": "https://nmc.org.in/rules-regulation-nmc/37/file",
+      "status": "ok",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "mandatory-subjects",
+      "text": "The course must cover the mandatory subjects listed in Schedule I of the FMGL Regulations.",
+      "source": "NMC FMGL Regulations 2021, clause 4(a)(iv) and Schedule I",
+      "url": "https://nmc.org.in/rules-regulation-nmc/37/file",
+      "status": "ok",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "ten-years",
+      "text": "The foreign medical course must be completed within 10 years from the date of joining.",
+      "source": "NMC FMGL Regulations 2021, Schedule I; NMC FAQ dated 08 June 2026 (Q12)",
+      "url": "https://nmc.org.in/rules-regulation-nmc/38/file",
+      "status": "ok",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "registration-in-country",
+      "text": "The student must be registered with the medical regulator of the country where the degree is awarded. NMC published a DRAFT amendment to this clause on 17 Nov 2026 (comments for 30 days). Until it is final, only say: check that you can register as a doctor in that country, and that NMC has proposed a change to this rule.",
+      "source": "NMC FMGL Regulations 2021, clause 4(b); Draft FMGL (Amendment) Regulations 2026, Gazette 17 Nov 2026, NMC notice 22 Nov 2026",
+      "url": "https://nmc.org.in/whats-new/download/1890",
+      "status": "changing",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "internship-12-months-india",
+      "text": "After returning, a foreign medical graduate must do a supervised internship in India of at least 12 months, after applying to NMC.",
+      "source": "NMC FMGL Regulations 2021, clause 4(c)",
+      "url": "https://nmc.org.in/rules-regulation-nmc/37/file",
+      "status": "ok",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "licensing-exam",
+      "text": "To practise in India, a foreign medical graduate must clear the National Exit Test or such other test NMC mandates. NExT has been deferred since 13 July 2023 until further directions, so say 'the licensing exam NMC requires' and do not name a date for NExT.",
+      "source": "NMC FMGL Regulations 2021, clause 4(d); NMC Public Notice 13 July 2023 deferring NExT",
+      "url": "https://nmc.org.in/rules-regulation-nmc/49/file",
+      "status": "ok",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "nmc-advisory-verify",
+      "text": "NMC advisory (5 Nov 2026): verify a medical college's authenticity and approval before admission or payment; do not rely only on brochures, websites or social media; do not pay unauthorised agents or personal bank accounts; be careful of extraordinary claims; report suspected fake colleges to NMC.",
+      "source": "NMC Advisory No. U-15024/10/2026-UGMEB dated 05 Nov 2026",
+      "url": "https://nmc.org.in/whats-new/download/1885",
+      "status": "ok",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "crmi-slots",
+      "text": "Internship (CRMI) slots for foreign medical graduates in India are allotted by State Medical Councils / DMEs, per the NMC circular of 1 Dec 2026 for 2026-27.",
+      "source": "NMC Circular U-15024/2/2026-UGMEB dated 01 Dec 2026",
+      "url": "https://nmc.org.in/whats-new/download/1892",
+      "status": "ok",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "neet",
+      "text": "NEET requirement for studying MBBS abroad: not yet confirmed from an NMC document in this file. Do not state it until a source is added.",
+      "source": "VERIFY: find the current NMC notice",
+      "url": "",
+      "status": "never",
+      "checked": "2026-12-02"
+    }
+  ],
+  "countries": {
+    "_help": "Countries EduAbroad offers MBBS in, as told by the owner on 2 Dec 2026. Only these may be promoted. Add more when the owner says so.",
+    "list": ["Kyrgyzstan", "Georgia", "Italy", "Uzbekistan", "Germany", "Kazakhstan"],
+    "source": "Owner, 2 Dec 2026"
+  }
+}

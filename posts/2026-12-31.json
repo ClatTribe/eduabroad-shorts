@@ -1,35 +1,46 @@
 {
   "date": "2026-12-31",
   "content": {
-    "type": "versus",
-    "title": "Who to live with?",
-    "highlight": "Flatmates vs Alone",
-    "left": "Flatmates",
-    "right": "Alone",
-    "rows": [
+    "type": "mbbs",
+    "variant": "students",
+    "kicker": "Before you pay",
+    "title": "5 checks before\nyou pay any fee",
+    "subtitle": "From NMC's November 2026 advisory to students and parents.",
+    "points": [
       {
-        "label": "Cost",
-        "left": "Rent is shared",
-        "right": "Full rent yourself"
+        "title": "Verify the college",
+        "detail": "Check the college's approval with the official regulator, not just its brochure."
       },
       {
-        "label": "Privacy",
-        "left": "Less",
-        "right": "Full"
+        "title": "Ads are not proof",
+        "detail": "Websites, social media posts and glossy brochures do not prove approval."
       },
       {
-        "label": "Company",
-        "left": "Less lonely",
-        "right": "Can feel lonely at first"
+        "title": "Pay the right account",
+        "detail": "Never pay admission fees into an agent's or anyone's personal bank account."
       },
       {
-        "label": "Rules",
-        "left": "Agree on cleaning, bills",
-        "right": "Your rules, your choice"
+        "title": "Too good to be true?",
+        "detail": "Be careful with extraordinary promises about seats, hospitals or training."
+      },
+      {
+        "title": "Report fakes",
+        "detail": "Report a suspected fake college or offer to NMC, and keep every receipt."
       }
     ],
-    "bottomLine": "Flatmates make the first year easier. Agree on bills and cleaning rules on day one."
+    "closing": "Verify first, pay later.",
+    "checkedLine": "Based on NMC rules at nmc.org.in"
   },
-  "caption": "With flatmates or alone? Each has its own fun and its own problems.\n\nWhat would you choose? Comment below 👇\n\n👉 app.goeduabroad.com\n\n#StudyAbroad #IndianStudents #StudyAbroadTips #EduAbroad #StudentLife",
-  "claims": []
+  "caption": "5 checks before you pay any MBBS admission fee 🔍\n\nNMC's November 2026 advisory asks students and parents to verify a college before admission or payment:\n\n1. Check approval with the official regulator\n2. Ads and brochures are not proof\n3. Never pay into personal bank accounts\n4. Be careful of promises that sound too good\n5. Report suspected fakes to NMC\n\nWe'll always show you official documents. Ask for them from anyone you deal with.\n\nQuestions about MBBS abroad? DM us or tap the link in bio.\n👉 app.goeduabroad.com\n\nSource: NMC rules at nmc.org.in. Rules can change, so always check the latest NMC notice before you apply.\n\n#MBBSAbroad #MedicalStudents #NEETAspirants #StudyAbroad #EduAbroad",
+  "claims": [
+    {
+      "fact": "nmc-advisory-verify",
+      "text": "NMC advisory, November 2026: verify approval before admission or payment, do not rely only on ads, do not pay agents or personal accounts, beware extraordinary claims, report fakes.",
+      "source": "NMC Advisory dated 05 Nov 2026 on verifying medical colleges, nmc.org.in, checked 2 Dec 2026"
+    },
+    {
+      "text": "NMC advisory dated November 2026 (05 Nov 2026)",
+      "source": "NMC Advisory dated 05 Nov 2026 on verifying medical colleges, nmc.org.in, checked 2 Dec 2026"
+    }
+  ]
 }

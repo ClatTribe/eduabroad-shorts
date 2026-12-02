@@ -1,35 +1,42 @@
 {
   "date": "2027-01-07",
   "content": {
-    "type": "versus",
-    "title": "How long a course?",
-    "highlight": "Short vs Long course",
-    "left": "Short course",
-    "right": "Long course",
-    "rows": [
+    "type": "mbbs",
+    "variant": "students",
+    "kicker": "Our MBBS countries",
+    "title": "6 countries,\none checklist",
+    "subtitle": "We help with MBBS in Kyrgyzstan, Georgia, Italy, Uzbekistan, Germany and Kazakhstan.",
+    "points": [
       {
-        "label": "Cost",
-        "left": "Less time, less rent",
-        "right": "More time, more cost"
+        "title": "NMC rules come first",
+        "detail": "Whatever the country, check the course meets NMC's conditions before you compare fees."
       },
       {
-        "label": "Pace",
-        "left": "Fast, packed schedule",
-        "right": "Relaxed, more subjects"
+        "title": "Compare the full cost",
+        "detail": "Add tuition, hostel, food, travel and insurance for every year, not just year one."
       },
       {
-        "label": "Internship",
-        "left": "Less time for one",
-        "right": "May get a chance in between"
+        "title": "Check the language",
+        "detail": "NMC needs teaching in English. Patients may speak the local language, so ask about support."
       },
       {
-        "label": "Job",
-        "left": "Earlier entry",
-        "right": "With more preparation"
+        "title": "Talk to students there",
+        "detail": "Ask Indian students already there about classes, hostel life and safety."
       }
     ],
-    "bottomLine": "Course length depends on the country and university. Look at the modules, not just the duration."
+    "closing": "Ask us about any of the 6.",
+    "checkedLine": "Based on NMC rules at nmc.org.in"
   },
-  "caption": "Short course or long one? Cheaper is not always better, and longer is not always needed.\n\nWhat would you pick? Comment below 👇\n\n👉 app.goeduabroad.com\n\n#StudyAbroad #IndianStudents #StudyAbroadTips #EduAbroad #MastersAbroad",
-  "claims": []
+  "caption": "Thinking about MBBS abroad? We help students with MBBS in 6 countries 🌍\n\nKyrgyzstan, Georgia, Italy, Uzbekistan, Germany and Kazakhstan.\n\nBefore you compare countries, use one checklist:\n1. Does the course meet NMC's rules?\n2. What is the full cost for every year?\n3. Is it taught in English, and is there local language support?\n4. What do Indian students there say?\n\nQuestions about MBBS abroad? DM us or tap the link in bio.\n👉 app.goeduabroad.com\n\nSource: NMC rules at nmc.org.in. Rules can change, so always check the latest NMC notice before you apply.\n\n#MBBSAbroad #MedicalStudents #NEETAspirants #StudyAbroad #EduAbroad",
+  "claims": [
+    {
+      "text": "EduAbroad offers MBBS in 6 countries: Kyrgyzstan, Georgia, Italy, Uzbekistan, Germany and Kazakhstan.",
+      "source": "Owner, 2 Dec 2026"
+    },
+    {
+      "fact": "english-medium",
+      "text": "The degree must be taught in English (NMC FMGL 2021, 4(a)(iii)).",
+      "source": "NMC (Foreign Medical Graduate Licentiate) Regulations 2021, nmc.org.in, checked 2 Dec 2026"
+    }
+  ]
 }

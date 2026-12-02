@@ -1,35 +1,36 @@
 {
   "date": "2027-01-28",
   "content": {
-    "type": "versus",
-    "title": "First semester?",
-    "highlight": "Part-time vs Full focus",
-    "left": "Part-time job",
-    "right": "Full focus",
-    "rows": [
+    "type": "mbbs",
+    "variant": "students",
+    "kicker": "Your first month",
+    "title": "Flying out for MBBS?\nPack these first",
+    "subtitle": "A simple list for your first month abroad.",
+    "points": [
       {
-        "label": "Money",
-        "left": "Some extra income",
-        "right": "Living on savings"
+        "title": "Document copies",
+        "detail": "Carry printed and digital copies of your passport, visa, admission letter and marksheets."
       },
       {
-        "label": "Studies",
-        "left": "Less time to study",
-        "right": "Full focus on grades"
+        "title": "Warm clothes",
+        "detail": "Winters can be very cold in many of these countries. Pack a proper jacket and layers."
       },
       {
-        "label": "Learning",
-        "left": "Local work culture",
-        "right": "Clubs and projects"
+        "title": "Medicines",
+        "detail": "Carry your regular medicines with the prescriptions. Check the rules for carrying them."
       },
       {
-        "label": "Rules",
-        "left": "Differ by country",
-        "right": "Nothing to worry about"
+        "title": "Money and SIM plan",
+        "detail": "Plan how you will pay fees and daily costs, and how you will get a local SIM."
+      },
+      {
+        "title": "Embassy contacts",
+        "detail": "Save the Indian embassy's address and phone number before you land."
       }
     ],
-    "bottomLine": "Settle in first, then look for a job. Check the work rules for your visa first."
+    "closing": "Pack smart, land calm.",
+    "checkedLine": "Based on NMC rules at nmc.org.in"
   },
-  "caption": "In your first semester: a part-time job or full focus on studies?\n\nWhat would you do? Comment below 👇\n\n👉 app.goeduabroad.com\n\n#StudyAbroad #IndianStudents #StudyAbroadTips #EduAbroad #StudentLife",
+  "caption": "Flying out for MBBS abroad? Pack these first 🧳\n\n1. Copies of all your documents\n2. Warm clothes and layers\n3. Regular medicines with prescriptions\n4. A plan for money and a local SIM\n5. The Indian embassy's contact details\n\nShare this with someone flying out this year.\n\nQuestions about MBBS abroad? DM us or tap the link in bio.\n👉 app.goeduabroad.com\n\n#MBBSAbroad #MedicalStudents #NEETAspirants #StudyAbroad #EduAbroad",
   "claims": []
 }

@@ -1,16 +1,35 @@
 {
   "date": "2027-01-01",
   "content": {
-    "type": "myth",
-    "myth": "It's too late to study in your late 20s",
-    "fact": "You're never too old to learn",
-    "detail": "Many Masters students come after a few years of work. Experience can make your profile stronger."
+    "type": "versus",
+    "title": "What about food?",
+    "highlight": "Meal plan vs Cooking",
+    "left": "Meal plan",
+    "right": "Cook yourself",
+    "rows": [
+      {
+        "label": "Time",
+        "left": "Saves time",
+        "right": "Takes a little daily"
+      },
+      {
+        "label": "Cost",
+        "left": "Often fixed",
+        "right": "Lower with planning"
+      },
+      {
+        "label": "Taste",
+        "left": "Whatever is served",
+        "right": "Like home, your choice"
+      },
+      {
+        "label": "Skill",
+        "left": "Nothing new",
+        "right": "Becomes a life skill"
+      }
+    ],
+    "bottomLine": "A meal plan is easier at first. But learn to make dal chawal before you go."
   },
-  "caption": "Myth: It's too late to study in your late 20s ❌\n\nFact: you're never too old to learn. Going with work experience is not a weakness.\n\nHeard more myths like this? Comment below 👇\n\n👉 app.goeduabroad.com\n\n#StudyAbroad #IndianStudents #StudyAbroadTips #EduAbroad #StudyAbroadMyths",
-  "claims": [
-    {
-      "text": "It's too late to study in your late 20s",
-      "source": "a common myth, shown as a myth"
-    }
-  ]
+  "caption": "Mess food or your own kitchen?\n\nWhat would you choose? Comment below 👇\n\n👉 app.goeduabroad.com\n\n#StudyAbroad #IndianStudents #StudyAbroadTips #EduAbroad #StudentLife",
+  "claims": []
 }

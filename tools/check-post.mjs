@@ -29,6 +29,8 @@ const L = {
   myth: 50, fact: 34, mythDetail: 120,
   word: 12, pos: 10, meaning: 34, synonym: 14, example: 80,
   label: 30, question: 44, closing: 18,
+  mbbsKicker: 26, mbbsTitle: 44, mbbsSubtitle: 90, mbbsClosing: 30, checkedLine: 48,
+  schName: 60, schProvider: 40, schCountry: 22, schValue: 24, schDeadline: 14, schOpenTo: 18, schField: 18, schLevel: 18,
   igCaption: 2200,
 };
 
@@ -134,8 +136,55 @@ switch (c.type) {
     steps("answers", c.answers, 3, 3);
     add("closing", c.closing, L.closing);
     break;
+  case "mbbs": {
+    if (!["students", "parents"].includes(c.variant)) fail("variant must be students or parents");
+    add("kicker", c.kicker, L.mbbsKicker);
+    add("title", c.title, L.mbbsTitle);
+    add("subtitle", c.subtitle, L.mbbsSubtitle);
+    steps("points", c.points, 3, 5);
+    add("closing", c.closing, L.mbbsClosing);
+    if (c.checkedLine !== undefined) add("checkedLine", c.checkedLine, L.checkedLine);
+    // only rules that are in mbbs/nmc-facts.json, read from the official NMC documents
+    const facts = JSON.parse(readFileSync("mbbs/nmc-facts.json", "utf8"));
+    const byId = Object.fromEntries(facts.facts.map((f) => [f.id, f]));
+    for (const [i, x] of (post.claims ?? []).entries()) {
+      if (!x.fact) continue;
+      const f = byId[x.fact];
+      if (!f) fail(`claims[${i}].fact "${x.fact}" is not in mbbs/nmc-facts.json`);
+      else if (f.status === "never") fail(`claims[${i}] uses fact "${x.fact}" which must not be stated yet (${f.source})`);
+      else if (f.status === "changing" && !/draft|propos/i.test(x.text))
+        fail(`claims[${i}]: NMC is changing "${x.fact}"; the post may only say a change is proposed (draft)`);
+    }
+    // only the countries the owner offers MBBS in
+    const OTHERS = ["Russia", "Ukraine", "Philippines", "China", "Bangladesh", "Nepal", "Armenia", "Belarus", "Egypt", "Serbia",
+      "Romania", "Poland", "Hungary", "Bulgaria", "Tajikistan", "Vietnam", "Moldova", "Latvia", "Lithuania", "Malaysia", "Iran"];
+    const texts = [c.kicker, c.title, c.subtitle, c.closing, c.countries ?? "", ...(c.points ?? []).flatMap((x) => [x.title, x.detail, x.tip ?? ""]), post.caption ?? ""];
+    for (const o of OTHERS) if (texts.some((t) => new RegExp(`\\b${o}\\b`, "i").test(t))) fail(`mentions ${o}, which is not one of our MBBS countries (${facts.countries.list.join(", ")})`);
+    const rule = /NMC|internship|licen[cs]|registration|NExT|FMGE|54|10 years|English/i;
+    if (texts.some((t) => rule.test(t)) && !(post.claims ?? []).some((x) => x.fact))
+      fail("talks about an NMC rule but no claim cites a fact from mbbs/nmc-facts.json");
+    break;
+  }
+  case "scholarship": {
+    add("name", c.name, L.schName);
+    add("provider", c.provider, L.schProvider);
+    add("country", c.country, L.schCountry);
+    add("value", c.value, L.schValue);
+    add("deadline", c.deadline, L.schDeadline);
+    add("openTo", c.openTo, L.schOpenTo);
+    add("field", c.field, L.schField);
+    add("level", c.level, L.schLevel);
+    if (!Number.isInteger(c.portalId)) fail("portalId: the Scholarship Finder id of this listing");
+    if (!post.claims?.some((x) => /Scholarship Finder/.test(x.source ?? "") && x.text.includes(c.name)))
+      fail("scholarship must cite its Scholarship Finder listing (claims[].text with the name, source mentioning Scholarship Finder)");
+    const dl = new Date(`${c.deadline} UTC`);
+    if (Number.isNaN(dl.getTime())) fail(`deadline "${c.deadline}" must look like "25 Jan 2027"`);
+    else if (dl.getTime() - new Date(`${post.date}T00:00:00Z`).getTime() < 14 * 864e5)
+      fail(`deadline ${c.deadline} is less than 14 days after the post date: pick another scholarship`);
+    break;
+  }
   default:
-    fail("content.type must be checklist | admit-guess | feature | versus | myth | word | parents");
+    fail("content.type must be checklist | admit-guess | feature | versus | myth | word | parents | mbbs | scholarship");
 }
 
 // ---------- caption ----------

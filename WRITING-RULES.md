@@ -71,3 +71,17 @@ Any other kind of post (celebrations such as visa or admit successes, announceme
 new design made for that occasion, never one of the weekly templates. Example: `src/celebrate/VisaSuccess.tsx`
 (festive crimson and gold, boarding pass, "VISA APPROVED" stamp), rendered with `tools/render-visa-success.mjs`.
 Never show a visa, passport or offer letter itself: only the name, countries and course the student agreed to share.
+
+## MBBS posts (Thursday MBBS Abroad, Sunday Parents' Corner MBBS)
+- NMC rules change. Only state a rule that is in `mbbs/nmc-facts.json`, read from the official NMC document, and cite it
+  with `claims[].fact`. Status `changing` = NMC has a draft change: only say a change is proposed. Status `never` = do not state.
+- `tools/nmc-watch.mjs` reads nmc.org.in "What's New". A new notice about foreign medical graduates, FMGL, NExT, screening,
+  internship or NEET holds every MBBS rule post until a human reviews it and updates `mbbs/nmc-facts.json` and
+  `mbbs/nmc-watch.json`. The weekly check reports it.
+- Only the countries the owner offers (`countries` in `mbbs/nmc-facts.json`). No fees, rankings, pass rates or
+  "NMC approved university" claims. NMC does not publish an approved list of foreign universities.
+- Every MBBS caption ends with the NMC source note and "Rules can change, so always check the latest NMC notice".
+
+## Scholarship of the Week (Saturday)
+- A real listing from Scholarship Finder, shown as listed there, with "always confirm on the official page".
+- Deadline at least 14 days after the post date; open to all nationalities or to Indian students.

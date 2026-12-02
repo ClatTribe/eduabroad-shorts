@@ -1,35 +1,63 @@
 {
   "date": "2026-12-10",
   "content": {
-    "type": "versus",
-    "title": "What to study next?",
-    "highlight": "MS vs MBA",
-    "left": "MS",
-    "right": "MBA",
-    "rows": [
+    "type": "mbbs",
+    "variant": "students",
+    "kicker": "Before you choose",
+    "title": "5 rules to check\nbefore MBBS abroad",
+    "subtitle": "Want to practise in India later? Your foreign degree must meet these NMC conditions.",
+    "points": [
       {
-        "label": "Focus",
-        "left": "Technical, one subject",
-        "right": "Business and management"
+        "title": "At least 54 months",
+        "detail": "The MBBS course itself must run for at least 54 months. Ask for the official course plan."
       },
       {
-        "label": "Work ex",
-        "left": "Often not required",
-        "right": "Often required"
+        "title": "12-month internship there",
+        "detail": "You must do at least 12 months of internship at the same foreign university."
       },
       {
-        "label": "Class",
-        "left": "Labs, projects, research",
-        "right": "Case studies, discussions"
+        "title": "Taught in English",
+        "detail": "NMC needs the medium of instruction to be English. Get it confirmed in writing."
       },
       {
-        "label": "Best for",
-        "left": "Becoming a specialist",
-        "right": "Running teams and business"
+        "title": "All NMC subjects",
+        "detail": "The course must cover the subjects NMC lists as mandatory. Match the syllabus first."
+      },
+      {
+        "title": "Registration there",
+        "detail": "You must be able to register as a doctor in that country.",
+        "tip": "NMC has proposed a change to this rule. Check the latest."
       }
     ],
-    "bottomLine": "Both are good. The real question is what work you want to do a few years from now."
+    "closing": "Check first, then apply.",
+    "checkedLine": "Based on NMC rules at nmc.org.in"
   },
-  "caption": "MS or MBA? This confusion is very common.\n\nWhich side are you on? Comment below 👇\n\n👉 app.goeduabroad.com\n\n#StudyAbroad #IndianStudents #StudyAbroadTips #EduAbroad #MastersAbroad",
-  "claims": []
+  "caption": "MBBS abroad? Check these 5 rules before you pick a university 🩺\n\nIf you want to practise in India after an MBBS abroad, the course has to meet NMC's conditions:\n\n1. Course of at least 54 months\n2. 12-month internship at the same university\n3. Taught in English\n4. All NMC mandatory subjects\n5. Registration as a doctor in that country (NMC has proposed a change to this rule, we'll keep you posted)\n\nSave this and share it with a friend who is planning MBBS abroad.\n\nQuestions about MBBS abroad? DM us or tap the link in bio.\n👉 app.goeduabroad.com\n\nSource: NMC rules at nmc.org.in. Rules can change, so always check the latest NMC notice before you apply.\n\n#MBBSAbroad #MedicalStudents #NEETAspirants #StudyAbroad #EduAbroad",
+  "claims": [
+    {
+      "fact": "course-54-months",
+      "text": "The foreign MBBS course must be at least 54 months long (NMC FMGL 2021, 4(a)(i)).",
+      "source": "NMC (Foreign Medical Graduate Licentiate) Regulations 2021, nmc.org.in, checked 2 Dec 2026"
+    },
+    {
+      "fact": "internship-12-months-abroad",
+      "text": "A 12-month internship at the same foreign university is required (NMC FMGL 2021, 4(a)(ii)).",
+      "source": "NMC (Foreign Medical Graduate Licentiate) Regulations 2021, nmc.org.in, checked 2 Dec 2026"
+    },
+    {
+      "fact": "english-medium",
+      "text": "The degree must be taught in English (NMC FMGL 2021, 4(a)(iii)).",
+      "source": "NMC (Foreign Medical Graduate Licentiate) Regulations 2021, nmc.org.in, checked 2 Dec 2026"
+    },
+    {
+      "fact": "mandatory-subjects",
+      "text": "The course must cover the mandatory subjects in Schedule I of NMC FMGL 2021.",
+      "source": "NMC (Foreign Medical Graduate Licentiate) Regulations 2021, nmc.org.in, checked 2 Dec 2026"
+    },
+    {
+      "fact": "registration-in-country",
+      "text": "Registration with the regulator in the country of study is required; NMC published a draft amendment to this rule in November 2026 (proposed change).",
+      "source": "NMC Draft FMGL (Amendment) Regulations 2026, Gazette 17 Nov 2026, nmc.org.in, checked 2 Dec 2026"
+    }
+  ]
 }

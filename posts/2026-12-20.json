@@ -1,25 +1,34 @@
 {
   "date": "2026-12-20",
   "content": {
-    "type": "parents",
-    "label": "Every parent asks",
-    "question": "What will the people there be like?",
-    "answers": [
+    "type": "mbbs",
+    "variant": "parents",
+    "kicker": "Parents ask",
+    "title": "\"Will my child manage\nthe language?\"",
+    "subtitle": "Classes and daily life are two different things. Here is how to think about both.",
+    "points": [
       {
-        "title": "Everyone is new",
-        "detail": "Your classmates are looking for friends too. Say the first hello."
+        "title": "Classes in English",
+        "detail": "NMC needs the MBBS to be taught in English. Ask the university to confirm it in writing."
       },
       {
-        "title": "Indian community",
-        "detail": "Find your university's Indian student groups and join them early."
+        "title": "Patients speak locally",
+        "detail": "Learning some of the local language helps with patients. Ask what the university offers."
       },
       {
-        "title": "Understand the culture",
-        "detail": "New ways may feel strange. Understand them before you judge."
+        "title": "Friends from India",
+        "detail": "Talk to Indian students already there about classes and daily life."
       }
     ],
-    "closing": "send them this."
+    "closing": "Ask before you decide.",
+    "checkedLine": "Based on NMC rules at nmc.org.in"
   },
-  "caption": "\"What will the people there be like?\" 💛\n\nNew country, new people. A little fear is normal. 3 simple answers to ease the tension.\n\nSend this post to Mum and Dad 👇\n\n👉 app.goeduabroad.com\n\n#StudyAbroad #IndianParents #StudyAbroadTips #EduAbroad",
-  "claims": []
+  "caption": "\"Will my child manage the language?\" 💛\n\nClasses must be in English for NMC, so check that in writing.\nFor patients and daily life, some local language helps. Ask the university what support it gives.\nAnd talk to Indian students who are already there.\n\nSend this to a parent who is worried.\n\nQuestions about MBBS abroad? DM us or tap the link in bio.\n👉 app.goeduabroad.com\n\nSource: NMC rules at nmc.org.in. Rules can change, so always check the latest NMC notice before you apply.\n\n#MBBSAbroad #IndianParents #FutureDoctor #StudyAbroad #EduAbroad",
+  "claims": [
+    {
+      "fact": "english-medium",
+      "text": "The degree must be taught in English (NMC FMGL 2021, 4(a)(iii)).",
+      "source": "NMC (Foreign Medical Graduate Licentiate) Regulations 2021, nmc.org.in, checked 2 Dec 2026"
+    }
+  ]
 }

@@ -1,35 +1,58 @@
 {
   "date": "2027-01-21",
   "content": {
-    "type": "versus",
-    "title": "On your shortlist?",
-    "highlight": "Dream vs Safe",
-    "left": "Dream",
-    "right": "Safe",
-    "rows": [
+    "type": "mbbs",
+    "variant": "students",
+    "kicker": "Ask before you pay",
+    "title": "5 questions for any\nMBBS university",
+    "subtitle": "Ask these in writing and compare the answers side by side.",
+    "points": [
       {
-        "label": "Chance",
-        "left": "Lower, but possible",
-        "right": "Higher"
+        "title": "How long is the course?",
+        "detail": "It must be at least 54 months, plus the internship. Ask for the official plan."
       },
       {
-        "label": "Why keep it",
-        "left": "So you have no regrets later",
-        "right": "So you hold at least one admit"
+        "title": "Where is the internship?",
+        "detail": "NMC needs 12 months of internship at the same university."
       },
       {
-        "label": "Mistake",
-        "left": "Applying only to dreams",
-        "right": "Stopping at safe ones"
+        "title": "Is it all in English?",
+        "detail": "Ask if every year of teaching is in English, not just the first years."
+      },
+      {
+        "title": "Can graduates register?",
+        "detail": "Ask how graduates register as doctors there.",
+        "tip": "NMC has proposed a change to this rule. Check the latest."
+      },
+      {
+        "title": "What does each year cost?",
+        "detail": "Ask for tuition, hostel and other fees for every year, in writing."
       }
     ],
-    "bottomLine": "Keep both, plus some targets. Look at profiles like yours on Admit Finder, then decide."
+    "closing": "Ask, note, compare.",
+    "checkedLine": "Based on NMC rules at nmc.org.in"
   },
-  "caption": "Dream university or safe option? Your shortlist has room for both.\n\nHow many dream universities are on your list? Comment below 👇\n\n👉 app.goeduabroad.com\n\n#StudyAbroad #IndianStudents #StudyAbroadTips #EduAbroad #Shortlisting",
+  "caption": "5 questions to ask any MBBS university before you pay ✍️\n\n1. How long is the course?\n2. Where is the internship done?\n3. Is every year taught in English?\n4. How do graduates register as doctors there?\n5. What does each year cost, in total?\n\nGet the answers in writing and compare them side by side.\n\nQuestions about MBBS abroad? DM us or tap the link in bio.\n👉 app.goeduabroad.com\n\nSource: NMC rules at nmc.org.in. Rules can change, so always check the latest NMC notice before you apply.\n\n#MBBSAbroad #MedicalStudents #NEETAspirants #StudyAbroad #EduAbroad",
   "claims": [
     {
-      "text": "Admit Finder has real profiles, both accepted and rejected",
-      "source": "Admit Finder cards show Accepted and Rejected results"
+      "fact": "course-54-months",
+      "text": "The foreign MBBS course must be at least 54 months long (NMC FMGL 2021, 4(a)(i)).",
+      "source": "NMC (Foreign Medical Graduate Licentiate) Regulations 2021, nmc.org.in, checked 2 Dec 2026"
+    },
+    {
+      "fact": "internship-12-months-abroad",
+      "text": "A 12-month internship at the same foreign university is required (NMC FMGL 2021, 4(a)(ii)).",
+      "source": "NMC (Foreign Medical Graduate Licentiate) Regulations 2021, nmc.org.in, checked 2 Dec 2026"
+    },
+    {
+      "fact": "english-medium",
+      "text": "The degree must be taught in English (NMC FMGL 2021, 4(a)(iii)).",
+      "source": "NMC (Foreign Medical Graduate Licentiate) Regulations 2021, nmc.org.in, checked 2 Dec 2026"
+    },
+    {
+      "fact": "registration-in-country",
+      "text": "Registration with the regulator in the country of study is required; NMC published a draft amendment to this rule in November 2026 (proposed change).",
+      "source": "NMC Draft FMGL (Amendment) Regulations 2026, Gazette 17 Nov 2026, nmc.org.in, checked 2 Dec 2026"
     }
   ]
 }

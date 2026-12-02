@@ -1,0 +1,41 @@
+{
+  "date": "2027-01-14",
+  "content": {
+    "type": "versus",
+    "title": "Preparing for IELTS?",
+    "highlight": "Self-study vs Coaching",
+    "left": "Self-study",
+    "right": "Coaching",
+    "rows": [
+      {
+        "label": "Cost",
+        "left": "Low or free",
+        "right": "You pay fees"
+      },
+      {
+        "label": "Discipline",
+        "left": "All on you",
+        "right": "You get a schedule"
+      },
+      {
+        "label": "Feedback",
+        "left": "From mock tests",
+        "right": "Straight from a teacher"
+      },
+      {
+        "label": "Speed",
+        "left": "Your own pace",
+        "right": "With the batch"
+      }
+    ],
+    "bottomLine": "Coaching or not, do take mock tests. The IELTS kit has free resources in one place."
+  },
+  "caption": "Self-study or coaching? People score well with both.\n\nHow are you preparing? Comment below 👇\n\n👉 app.goeduabroad.com\n\n#StudyAbroad #IndianStudents #StudyAbroadTips #EduAbroad #IELTS",
+  "claims": [
+    {
+      "text": "The IELTS kit has free resources",
+      "source": "IELTS kit page header: 'IELTS FREE LEARNING RESOURCES'"
+    }
+  ],
+  "_held": "Thursdays are MBBS Abroad since Dec 2026; reuse on a Friday later"
+}

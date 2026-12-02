@@ -1,16 +1,35 @@
 {
   "date": "2027-01-29",
   "content": {
-    "type": "myth",
-    "myth": "Rolling admission means no rush",
-    "fact": "With rolling, apply early",
-    "detail": "Applications are reviewed as they come in, and seats keep filling. The sooner, the better."
+    "type": "versus",
+    "title": "Who to live with?",
+    "highlight": "Flatmates vs Alone",
+    "left": "Flatmates",
+    "right": "Alone",
+    "rows": [
+      {
+        "label": "Cost",
+        "left": "Rent is shared",
+        "right": "Full rent yourself"
+      },
+      {
+        "label": "Privacy",
+        "left": "Less",
+        "right": "Full"
+      },
+      {
+        "label": "Company",
+        "left": "Less lonely",
+        "right": "Can feel lonely at first"
+      },
+      {
+        "label": "Rules",
+        "left": "Agree on cleaning, bills",
+        "right": "Your rules, your choice"
+      }
+    ],
+    "bottomLine": "Flatmates make the first year easier. Agree on bills and cleaning rules on day one."
   },
-  "caption": "Myth: Rolling admission means no rush ❌\n\nFact: with rolling, apply early. Rolling means apply early, not late.\n\nHeard more myths like this? Comment below 👇\n\n👉 app.goeduabroad.com\n\n#StudyAbroad #IndianStudents #StudyAbroadTips #EduAbroad #StudyAbroadMyths",
-  "claims": [
-    {
-      "text": "Rolling admission means no rush",
-      "source": "a common myth, shown as a myth"
-    }
-  ]
+  "caption": "With flatmates or alone? Each has its own fun and its own problems.\n\nWhat would you choose? Comment below 👇\n\n👉 app.goeduabroad.com\n\n#StudyAbroad #IndianStudents #StudyAbroadTips #EduAbroad #StudentLife",
+  "claims": []
 }

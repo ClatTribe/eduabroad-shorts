@@ -1,25 +1,28 @@
 {
   "date": "2027-01-10",
   "content": {
-    "type": "parents",
-    "label": "A question from the heart",
-    "question": "When can we come to visit?",
-    "answers": [
+    "type": "mbbs",
+    "variant": "parents",
+    "kicker": "Parents ask",
+    "title": "\"Will my child be\nsafe and well?\"",
+    "subtitle": "Three things to sort out before the flight, so everyone sleeps better.",
+    "points": [
       {
-        "title": "Plan around holidays",
-        "detail": "Look at the semester calendar together. Find out now when the long breaks are."
+        "title": "Hostel and food",
+        "detail": "Ask about hostel rooms, security and whether Indian food is available nearby."
       },
       {
-        "title": "Fix a video call time",
-        "detail": "Set one long call every week. Everyone together, no rush."
+        "title": "Health cover",
+        "detail": "Get health insurance and pack regular medicines with their prescriptions."
       },
       {
-        "title": "Share small things",
-        "detail": "Campus photos, a picture of your food, your friends' names. The distance feels smaller."
+        "title": "Stay connected",
+        "detail": "Save the Indian embassy's contacts and agree on a fixed weekly call time."
       }
     ],
-    "closing": "send them this."
+    "closing": "Small plans, big peace.",
+    "checkedLine": "Based on NMC rules at nmc.org.in"
   },
-  "caption": "\"When can we come to visit?\" 💛\n\nThis question can bring tears to anyone's eyes. 3 simple answers to ease the worry.\n\nSend this post to Mom and Dad 👇\n\n👉 app.goeduabroad.com\n\n#StudyAbroad #IndianParents #StudyAbroadTips #EduAbroad",
+  "caption": "\"Will my child be safe and well there?\" 💛\n\n1. Ask about the hostel, security and food nearby\n2. Get health insurance and pack regular medicines\n3. Save the Indian embassy's contacts and fix a weekly call\n\nSend this to a parent who is worried.\n\nQuestions about MBBS abroad? DM us or tap the link in bio.\n👉 app.goeduabroad.com\n\n#MBBSAbroad #IndianParents #FutureDoctor #StudyAbroad #EduAbroad",
   "claims": []
 }

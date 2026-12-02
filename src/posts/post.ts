@@ -65,11 +65,34 @@ export type PostContent =
       example: string;
     }
   | {
-      type: "parents"; // Sunday: Parents' Corner carousel
+      type: "parents"; // Parents' Corner carousel
       label: string;
       question: string;
       answers: Step[];
       closing: string;
+    }
+  | {
+      type: "mbbs"; // Thursday: MBBS Abroad / Sunday: Parents' Corner MBBS (cream and gold look)
+      variant: "students" | "parents";
+      kicker: string; // gold script line on the cover
+      title: string; // big condensed headline, may contain \n
+      subtitle: string;
+      points: Step[];
+      closing: string;
+      countries?: string; // defaults to the countries in mbbs/nmc-facts.json
+      checkedLine?: string; // e.g. "Rules checked on nmc.org.in, 2 Dec 2026"
+    }
+  | {
+      type: "scholarship"; // Saturday: Scholarship of the Week (a real Scholarship Finder listing)
+      portalId: number;
+      name: string;
+      provider: string;
+      country: string;
+      value: string;
+      deadline: string;
+      openTo: string;
+      field: string;
+      level: string;
     };
 
 export type Post = {
@@ -87,6 +110,8 @@ export const SERIES_LABEL: Record<PostContent["type"], string> = {
   myth: "Myth vs Fact",
   word: "IELTS Word",
   parents: "Parents' Corner",
+  mbbs: "MBBS Abroad",
+  scholarship: "Scholarship of the Week",
 };
 
 export const slideCount = (c: PostContent): number => {
@@ -99,6 +124,8 @@ export const slideCount = (c: PostContent): number => {
       return 5;
     case "parents":
       return c.answers.length + 2;
+    case "mbbs":
+      return c.points.length + 2;
     default:
       return 1;
   }

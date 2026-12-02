@@ -1,30 +1,38 @@
 {
   "date": "2026-12-27",
   "content": {
-    "type": "parents",
-    "label": "Every parent asks",
-    "question": "How do we know the college is good?",
-    "answers": [
+    "type": "mbbs",
+    "variant": "parents",
+    "kicker": "Parents ask",
+    "title": "\"How do we know the\nuniversity is genuine?\"",
+    "subtitle": "NMC's November 2026 advisory gives clear steps. Here are three to start with.",
+    "points": [
       {
-        "title": "Look at the modules",
-        "detail": "What is taught matters more than the name."
+        "title": "Check official approval",
+        "detail": "Verify approval with the official regulator, not only the brochure or website."
       },
       {
-        "title": "See real admits",
-        "detail": "Admit Finder has real students' profiles and results. Look at them together."
+        "title": "Pay only official accounts",
+        "detail": "Never pay admission fees into an agent's or anyone's personal account."
       },
       {
-        "title": "Talk to seniors",
-        "detail": "Ask students already there about classes, the city and costs."
+        "title": "Doubt? Verify directly",
+        "detail": "If a letter or certificate looks doubtful, check it with the regulator officially."
       }
     ],
-    "closing": "send them this."
+    "closing": "Check, then trust.",
+    "checkedLine": "Based on NMC rules at nmc.org.in"
   },
-  "caption": "\"How do we know the college is good?\" 💛\n\nEvery brochure looks good. 3 simple answers to ease the tension.\n\nSend this post to Mum and Dad 👇\n\n👉 app.goeduabroad.com\n\n#StudyAbroad #IndianParents #StudyAbroadTips #EduAbroad",
+  "caption": "\"How do we know the university is genuine?\" 💛\n\nNMC's November 2026 advisory says:\n1. Verify approval with the official regulator\n2. Never pay into personal bank accounts\n3. Check doubtful documents directly with the regulator\n\nAsk us for official documents for any university we suggest.\n\nQuestions about MBBS abroad? DM us or tap the link in bio.\n👉 app.goeduabroad.com\n\nSource: NMC rules at nmc.org.in. Rules can change, so always check the latest NMC notice before you apply.\n\n#MBBSAbroad #IndianParents #FutureDoctor #StudyAbroad #EduAbroad",
   "claims": [
     {
-      "text": "Real profiles on Admit Finder, accepted and rejected",
-      "source": "Admit Finder cards show Accepted and Rejected results"
+      "fact": "nmc-advisory-verify",
+      "text": "NMC advisory, November 2026: verify approval before admission or payment, do not rely only on ads, do not pay agents or personal accounts, beware extraordinary claims, report fakes.",
+      "source": "NMC Advisory dated 05 Nov 2026 on verifying medical colleges, nmc.org.in, checked 2 Dec 2026"
+    },
+    {
+      "text": "NMC advisory dated November 2026 (05 Nov 2026)",
+      "source": "NMC Advisory dated 05 Nov 2026 on verifying medical colleges, nmc.org.in, checked 2 Dec 2026"
     }
   ]
 }

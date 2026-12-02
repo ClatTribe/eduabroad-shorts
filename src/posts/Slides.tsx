@@ -3,6 +3,7 @@ import { Img, staticFile } from "remotion";
 import { fitSize } from "../text";
 import { theme } from "../theme";
 import { BOTTOM, Card, CheckDot, Frame, Headline, PAD, TOP } from "./Frame";
+import { MbbsSlide, ScholarshipSlide } from "./Premium";
 import { SERIES_LABEL, slideCount, type PostContent, type Step } from "./post";
 
 const body = (size = 44): React.CSSProperties => ({
@@ -783,6 +784,9 @@ export const toneFor = (c: PostContent, i: number): "light" | "pink" | "crimson"
 
 export const Slide: React.FC<{ content: PostContent; index: number }> = ({ content: c, index: i }) => {
   const total = slideCount(c);
+  // the MBBS and scholarship series have their own cream-and-gold look
+  if (c.type === "mbbs") return <MbbsSlide c={c} index={i} total={total} />;
+  if (c.type === "scholarship") return <ScholarshipSlide c={c} />;
   let inner: React.ReactNode = null;
   if (c.type === "checklist") inner = <Checklist c={c} i={i} />;
   if (c.type === "admit-guess") inner = <AdmitGuess c={c} i={i} />;

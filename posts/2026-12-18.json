@@ -1,16 +1,35 @@
 {
   "date": "2026-12-18",
   "content": {
-    "type": "myth",
-    "myth": "Copy an SOP template, it works",
-    "fact": "Your own story works",
-    "detail": "A template SOP reads the same everywhere. Write about your projects and your reasons, in your own words."
+    "type": "versus",
+    "title": "What to study next?",
+    "highlight": "MS vs MBA",
+    "left": "MS",
+    "right": "MBA",
+    "rows": [
+      {
+        "label": "Focus",
+        "left": "Technical, one subject",
+        "right": "Business and management"
+      },
+      {
+        "label": "Work ex",
+        "left": "Often not required",
+        "right": "Often required"
+      },
+      {
+        "label": "Class",
+        "left": "Labs, projects, research",
+        "right": "Case studies, discussions"
+      },
+      {
+        "label": "Best for",
+        "left": "Becoming a specialist",
+        "right": "Running teams and business"
+      }
+    ],
+    "bottomLine": "Both are good. The real question is what work you want to do a few years from now."
   },
-  "caption": "Myth: copy an SOP template, it works ❌\n\nFact: your own story works. Only you have your story, so write that.\n\nHeard more myths like this? Comment below 👇\n\n👉 app.goeduabroad.com\n\n#StudyAbroad #IndianStudents #StudyAbroadTips #EduAbroad #SOP",
-  "claims": [
-    {
-      "text": "Copy an SOP template, it works",
-      "source": "a common myth, shown as a myth"
-    }
-  ]
+  "caption": "MS or MBA? This confusion is very common.\n\nWhich side are you on? Comment below 👇\n\n👉 app.goeduabroad.com\n\n#StudyAbroad #IndianStudents #StudyAbroadTips #EduAbroad #MastersAbroad",
+  "claims": []
 }

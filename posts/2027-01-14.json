@@ -1,40 +1,58 @@
 {
   "date": "2027-01-14",
   "content": {
-    "type": "versus",
-    "title": "Preparing for IELTS?",
-    "highlight": "Self-study vs Coaching",
-    "left": "Self-study",
-    "right": "Coaching",
-    "rows": [
+    "type": "mbbs",
+    "variant": "students",
+    "kicker": "Myth vs fact",
+    "title": "4 MBBS abroad myths\nto stop believing",
+    "subtitle": "What NMC's rules actually say, in plain words.",
+    "points": [
       {
-        "label": "Cost",
-        "left": "Low or free",
-        "right": "You pay fees"
+        "title": "Myth: any degree works",
+        "detail": "Fact: only a degree that meets NMC's rules, plus internship and the licensing exam."
       },
       {
-        "label": "Discipline",
-        "left": "All on you",
-        "right": "You get a schedule"
+        "title": "Myth: intern anywhere",
+        "detail": "Fact: NMC needs 12 months of internship at the same university abroad."
       },
       {
-        "label": "Feedback",
-        "left": "From mock tests",
-        "right": "Straight from a teacher"
+        "title": "Myth: language is minor",
+        "detail": "Fact: NMC needs the medical degree to be taught in English."
       },
       {
-        "label": "Speed",
-        "left": "Your own pace",
-        "right": "With the batch"
+        "title": "Myth: no time limit",
+        "detail": "Fact: NMC says finish the course within 10 years of joining."
       }
     ],
-    "bottomLine": "Coaching or not, do take mock tests. The IELTS kit has free resources in one place."
+    "closing": "Know the rules, not rumours.",
+    "checkedLine": "Based on NMC rules at nmc.org.in"
   },
-  "caption": "Self-study or coaching? People score well with both.\n\nHow are you preparing? Comment below 👇\n\n👉 app.goeduabroad.com\n\n#StudyAbroad #IndianStudents #StudyAbroadTips #EduAbroad #IELTS",
+  "caption": "4 MBBS abroad myths, busted 🚫\n\n❌ Any foreign MBBS degree works in India\n✅ Only one that meets NMC's rules, then internship in India and the licensing exam\n\n❌ You can do the internship anywhere\n✅ 12 months at the same university abroad\n\n❌ The course language doesn't matter\n✅ It must be taught in English\n\n❌ There's no time limit\n✅ Finish within 10 years of joining\n\nQuestions about MBBS abroad? DM us or tap the link in bio.\n👉 app.goeduabroad.com\n\nSource: NMC rules at nmc.org.in. Rules can change, so always check the latest NMC notice before you apply.\n\n#MBBSAbroad #MedicalStudents #NEETAspirants #StudyAbroad #EduAbroad",
   "claims": [
     {
-      "text": "The IELTS kit has free resources",
-      "source": "IELTS kit page header: 'IELTS FREE LEARNING RESOURCES'"
+      "fact": "internship-12-months-abroad",
+      "text": "A 12-month internship at the same foreign university is required (NMC FMGL 2021, 4(a)(ii)).",
+      "source": "NMC (Foreign Medical Graduate Licentiate) Regulations 2021, nmc.org.in, checked 2 Dec 2026"
+    },
+    {
+      "fact": "english-medium",
+      "text": "The degree must be taught in English (NMC FMGL 2021, 4(a)(iii)).",
+      "source": "NMC (Foreign Medical Graduate Licentiate) Regulations 2021, nmc.org.in, checked 2 Dec 2026"
+    },
+    {
+      "fact": "ten-years",
+      "text": "The foreign medical course must be completed within 10 years from joining.",
+      "source": "NMC FAQ on FMGL, 08 June 2026 (Q12), nmc.org.in, checked 2 Dec 2026"
+    },
+    {
+      "fact": "internship-12-months-india",
+      "text": "A supervised internship in India of at least 12 months is required after applying to NMC (NMC FMGL 2021, 4(c)).",
+      "source": "NMC (Foreign Medical Graduate Licentiate) Regulations 2021, nmc.org.in, checked 2 Dec 2026"
+    },
+    {
+      "fact": "licensing-exam",
+      "text": "A foreign medical graduate must clear the licensing exam NMC mandates (NExT or other mandated test).",
+      "source": "NMC FMGL Regulations 2021 clause 4(d); NMC notice 13 July 2023 deferring NExT; checked 2 Dec 2026"
     }
   ]
 }

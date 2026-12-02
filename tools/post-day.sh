@@ -8,7 +8,8 @@
 #  4. render the slides (out/posts/<date>/slide-*.png)
 #  5. post to Instagram at 13:00 IST (prepares early, then waits)
 #
-# Exit codes: 0 posted (or rendered with --no-upload), 3 no post for this day, 1 failure.
+# Exit codes: 0 posted (or rendered with --no-upload), 3 no post for this day, 1 failure,
+#             4 held: an MBBS post states NMC rules and there is a new NMC notice nobody has reviewed yet.
 set -uo pipefail
 # Node's fetch only uses the cloud session's outbound proxy when this is set
 export NODE_USE_ENV_PROXY=1 NODE_NO_WARNINGS=1
@@ -25,6 +26,14 @@ if command -v ffmpeg >/dev/null; then FF=ffmpeg; else FF="npx remotion ffmpeg"; 
 if [ ! -f "$POST" ]; then
   log "NO_POST: $POST does not exist"
   exit 3
+fi
+
+# 1b. MBBS posts that state NMC rules: check nmc.org.in for new notices first (never post an outdated rule)
+if node -e "const p=require('./$POST');process.exit(p.content.type==='mbbs'&&(p.claims||[]).some(x=>x.fact)?0:1)"; then
+  if ! node tools/nmc-watch.mjs; then
+    log "HELD: new NMC notice(s) about foreign medical graduates need a human review before this MBBS post can go out"
+    exit 4
+  fi
 fi
 
 # 2. live screenshot for feature posts, cut from a fresh portal recording

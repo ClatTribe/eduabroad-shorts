@@ -1,35 +1,34 @@
 {
   "date": "2026-12-17",
   "content": {
-    "type": "versus",
-    "title": "What about food?",
-    "highlight": "Meal plan vs Cooking",
-    "left": "Meal plan",
-    "right": "Cook yourself",
-    "rows": [
+    "type": "mbbs",
+    "variant": "students",
+    "kicker": "Plan your timeline",
+    "title": "Finish MBBS abroad\nwithin 10 years",
+    "subtitle": "NMC says the foreign medical course must be completed within 10 years of joining.",
+    "points": [
       {
-        "label": "Time",
-        "left": "Saves time",
-        "right": "Takes a little daily"
+        "title": "Counted from joining",
+        "detail": "The 10 years are counted from the date you join the course, not from your final year."
       },
       {
-        "label": "Cost",
-        "left": "Often fixed",
-        "right": "Lower with planning"
+        "title": "Repeats use up time",
+        "detail": "Repeating a year eats into the same 10 years. Aim to clear every exam on time."
       },
       {
-        "label": "Taste",
-        "left": "Whatever is served",
-        "right": "Like home, your choice"
-      },
-      {
-        "label": "Skill",
-        "left": "Nothing new",
-        "right": "Becomes a life skill"
+        "title": "Know your buffer",
+        "detail": "Ask how long the course and internship take, so you know how much spare time you have."
       }
     ],
-    "bottomLine": "A meal plan is easier at first. But learn to make dal chawal before you go."
+    "closing": "Plan your years early.",
+    "checkedLine": "Based on NMC rules at nmc.org.in"
   },
-  "caption": "Mess food or your own kitchen?\n\nWhat would you choose? Comment below 👇\n\n👉 app.goeduabroad.com\n\n#StudyAbroad #IndianStudents #StudyAbroadTips #EduAbroad #StudentLife",
-  "claims": []
+  "caption": "The 10-year rule every MBBS abroad student should know ⏳\n\nNMC says the foreign medical course must be completed within 10 years from the date of joining.\n\nSo plan your timeline from day one, and treat every exam as important.\n\nShare this with someone starting MBBS abroad this year.\n\nQuestions about MBBS abroad? DM us or tap the link in bio.\n👉 app.goeduabroad.com\n\nSource: NMC rules at nmc.org.in. Rules can change, so always check the latest NMC notice before you apply.\n\n#MBBSAbroad #MedicalStudents #NEETAspirants #StudyAbroad #EduAbroad",
+  "claims": [
+    {
+      "fact": "ten-years",
+      "text": "The foreign medical course must be completed within 10 years from joining.",
+      "source": "NMC FAQ on FMGL, 08 June 2026 (Q12), nmc.org.in, checked 2 Dec 2026"
+    }
+  ]
 }

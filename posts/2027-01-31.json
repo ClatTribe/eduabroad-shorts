@@ -1,25 +1,44 @@
 {
   "date": "2027-01-31",
   "content": {
-    "type": "parents",
-    "label": "Dad's big question",
-    "question": "Good colleges are here too, why go there?",
-    "answers": [
+    "type": "mbbs",
+    "variant": "parents",
+    "kicker": "Parents ask",
+    "title": "\"Good colleges are here\ntoo. Why go abroad?\"",
+    "subtitle": "A fair question. Here is how to think about it calmly.",
+    "points": [
       {
-        "title": "Share your reason",
-        "detail": "Course, exposure or career. Say honestly what your real reason is."
+        "title": "More choice",
+        "detail": "Many students look abroad when they don't get the seat they want in India."
       },
       {
-        "title": "Research together",
-        "detail": "Look at universities, costs and options together. Make the decision together too."
+        "title": "Same final step",
+        "detail": "Graduates of courses that meet NMC rules then do the Indian internship and licensing exam."
       },
       {
-        "title": "Keep both open",
-        "detail": "Plan for both, here and abroad. Compare, then choose."
+        "title": "Choose carefully",
+        "detail": "Pick the university by NMC rules, teaching and support, not by price alone."
       }
     ],
-    "closing": "send them this."
+    "closing": "Decide with facts.",
+    "checkedLine": "Based on NMC rules at nmc.org.in"
   },
-  "caption": "\"Good colleges are here too, why go there?\" 💛\n\nThis will come up some day for sure. 3 simple answers to ease the worry.\n\nSend this post to Mom and Dad 👇\n\n👉 app.goeduabroad.com\n\n#StudyAbroad #IndianParents #StudyAbroadTips #EduAbroad",
-  "claims": []
+  "caption": "\"Good colleges are here too. Why go abroad?\" 💛\n\nA fair question.\n1. Abroad gives more choice of seats\n2. If the course meets NMC's rules, the final steps are the internship in India and the licensing exam\n3. Choose by rules, teaching and support, not price alone\n\nTalk to us, and decide with facts.\n\nQuestions about MBBS abroad? DM us or tap the link in bio.\n👉 app.goeduabroad.com\n\nSource: NMC rules at nmc.org.in. Rules can change, so always check the latest NMC notice before you apply.\n\n#MBBSAbroad #IndianParents #FutureDoctor #StudyAbroad #EduAbroad",
+  "claims": [
+    {
+      "fact": "internship-12-months-india",
+      "text": "A supervised internship in India of at least 12 months is required after applying to NMC (NMC FMGL 2021, 4(c)).",
+      "source": "NMC (Foreign Medical Graduate Licentiate) Regulations 2021, nmc.org.in, checked 2 Dec 2026"
+    },
+    {
+      "fact": "licensing-exam",
+      "text": "A foreign medical graduate must clear the licensing exam NMC mandates (NExT or other mandated test).",
+      "source": "NMC FMGL Regulations 2021 clause 4(d); NMC notice 13 July 2023 deferring NExT; checked 2 Dec 2026"
+    },
+    {
+      "fact": "course-54-months",
+      "text": "The foreign MBBS course must be at least 54 months long (NMC FMGL 2021, 4(a)(i)).",
+      "source": "NMC (Foreign Medical Graduate Licentiate) Regulations 2021, nmc.org.in, checked 2 Dec 2026"
+    }
+  ]
 }
