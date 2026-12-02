@@ -9,24 +9,29 @@
     "points": [
       {
         "title": "At least 54 months",
-        "detail": "The MBBS course itself must run for at least 54 months. Ask for the official course plan."
+        "detail": "The MBBS course itself must run for at least 54 months. Ask for the official course plan.",
+        "source": "NMC FMGL Regulations 2021"
       },
       {
         "title": "12-month internship there",
-        "detail": "You must do at least 12 months of internship at the same foreign university."
+        "detail": "You must do at least 12 months of internship at the same foreign university.",
+        "source": "NMC FMGL Regulations 2021"
       },
       {
         "title": "Taught in English",
-        "detail": "NMC needs the medium of instruction to be English. Get it confirmed in writing."
+        "detail": "NMC needs the medium of instruction to be English. Get it confirmed in writing.",
+        "source": "NMC FMGL Regulations 2021"
       },
       {
         "title": "All NMC subjects",
-        "detail": "The course must cover the subjects NMC lists as mandatory. Match the syllabus first."
+        "detail": "The course must cover the subjects NMC lists as mandatory. Match the syllabus first.",
+        "source": "NMC FMGL Regulations 2021"
       },
       {
         "title": "Registration there",
         "detail": "You must be able to register as a doctor in that country.",
-        "tip": "NMC has proposed a change to this rule. Check the latest."
+        "tip": "NMC has proposed a change to this rule. Check the latest.",
+        "source": "NMC draft amendment, Nov 2026"
       }
     ],
     "closing": "Check first, then apply.",
@@ -56,7 +61,7 @@
     },
     {
       "fact": "registration-in-country",
-      "text": "Registration with the regulator in the country of study is required; NMC published a draft amendment to this rule in November 2026 (proposed change).",
+      "text": "Registration with the regulator in the country of study is required; NMC published a draft amendment to this rule in November 2026 (proposed change). (Nov 2026)",
       "source": "NMC Draft FMGL (Amendment) Regulations 2026, Gazette 17 Nov 2026, nmc.org.in, checked 2 Dec 2026"
     }
   ]

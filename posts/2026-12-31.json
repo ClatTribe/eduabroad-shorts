@@ -9,23 +9,28 @@
     "points": [
       {
         "title": "Verify the college",
-        "detail": "Check the college's approval with the official regulator, not just its brochure."
+        "detail": "Check the college's approval with the official regulator, not just its brochure.",
+        "source": "NMC advisory, 5 Nov 2026"
       },
       {
         "title": "Ads are not proof",
-        "detail": "Websites, social media posts and glossy brochures do not prove approval."
+        "detail": "Websites, social media posts and glossy brochures do not prove approval.",
+        "source": "NMC advisory, 5 Nov 2026"
       },
       {
         "title": "Pay the right account",
-        "detail": "Never pay admission fees into an agent's or anyone's personal bank account."
+        "detail": "Never pay admission fees into an agent's or anyone's personal bank account.",
+        "source": "NMC advisory, 5 Nov 2026"
       },
       {
         "title": "Too good to be true?",
-        "detail": "Be careful with extraordinary promises about seats, hospitals or training."
+        "detail": "Be careful with extraordinary promises about seats, hospitals or training.",
+        "source": "NMC advisory, 5 Nov 2026"
       },
       {
         "title": "Report fakes",
-        "detail": "Report a suspected fake college or offer to NMC, and keep every receipt."
+        "detail": "Report a suspected fake college or offer to NMC, and keep every receipt.",
+        "source": "NMC advisory, 5 Nov 2026"
       }
     ],
     "closing": "Verify first, pay later.",
@@ -35,7 +40,7 @@
   "claims": [
     {
       "fact": "nmc-advisory-verify",
-      "text": "NMC advisory, November 2026: verify approval before admission or payment, do not rely only on ads, do not pay agents or personal accounts, beware extraordinary claims, report fakes.",
+      "text": "NMC advisory, November 2026: verify approval before admission or payment, do not rely only on ads, do not pay agents or personal accounts, beware extraordinary claims, report fakes. (5 Nov 2026)",
       "source": "NMC Advisory dated 05 Nov 2026 on verifying medical colleges, nmc.org.in, checked 2 Dec 2026"
     },
     {

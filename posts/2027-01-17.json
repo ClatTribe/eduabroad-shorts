@@ -9,11 +9,13 @@
     "points": [
       {
         "title": "NMC posts every change",
-        "detail": "Rules and notices are published on nmc.org.in. Check before every big step."
+        "detail": "Rules and notices are published on nmc.org.in. Check before every big step.",
+        "source": "nmc.org.in"
       },
       {
         "title": "Drafts come first",
-        "detail": "NMC publishes draft changes for comments first, like its November 2026 draft."
+        "detail": "NMC publishes draft changes for comments first, like its November 2026 draft.",
+        "source": "NMC draft amendment, Nov 2026"
       },
       {
         "title": "We track it for you",
@@ -27,7 +29,7 @@
   "claims": [
     {
       "fact": "registration-in-country",
-      "text": "Registration with the regulator in the country of study is required; NMC published a draft amendment to this rule in November 2026 (proposed change).",
+      "text": "Registration with the regulator in the country of study is required; NMC published a draft amendment to this rule in November 2026 (proposed change). (Nov 2026)",
       "source": "NMC Draft FMGL (Amendment) Regulations 2026, Gazette 17 Nov 2026, nmc.org.in, checked 2 Dec 2026"
     },
     {

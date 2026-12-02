@@ -9,20 +9,24 @@
     "points": [
       {
         "title": "How long is the course?",
-        "detail": "It must be at least 54 months, plus the internship. Ask for the official plan."
+        "detail": "It must be at least 54 months, plus the internship. Ask for the official plan.",
+        "source": "NMC FMGL Regulations 2021"
       },
       {
         "title": "Where is the internship?",
-        "detail": "NMC needs 12 months of internship at the same university."
+        "detail": "NMC needs 12 months of internship at the same university.",
+        "source": "NMC FMGL Regulations 2021"
       },
       {
         "title": "Is it all in English?",
-        "detail": "Ask if every year of teaching is in English, not just the first years."
+        "detail": "Ask if every year of teaching is in English, not just the first years.",
+        "source": "NMC FMGL Regulations 2021"
       },
       {
         "title": "Can graduates register?",
         "detail": "Ask how graduates register as doctors there.",
-        "tip": "NMC has proposed a change to this rule. Check the latest."
+        "tip": "NMC has proposed a change to this rule. Check the latest.",
+        "source": "NMC draft amendment, Nov 2026"
       },
       {
         "title": "What does each year cost?",
@@ -51,7 +55,7 @@
     },
     {
       "fact": "registration-in-country",
-      "text": "Registration with the regulator in the country of study is required; NMC published a draft amendment to this rule in November 2026 (proposed change).",
+      "text": "Registration with the regulator in the country of study is required; NMC published a draft amendment to this rule in November 2026 (proposed change). (Nov 2026)",
       "source": "NMC Draft FMGL (Amendment) Regulations 2026, Gazette 17 Nov 2026, nmc.org.in, checked 2 Dec 2026"
     }
   ]

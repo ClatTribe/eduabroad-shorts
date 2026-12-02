@@ -9,15 +9,18 @@
     "points": [
       {
         "title": "The course meets NMC rules",
-        "detail": "At least 54 months, taught in English, with a 12-month internship at the same university."
+        "detail": "At least 54 months, taught in English, with a 12-month internship at the same university.",
+        "source": "NMC FMGL Regulations 2021"
       },
       {
         "title": "An internship in India",
-        "detail": "After returning, your child does a supervised internship in India for at least 12 months."
+        "detail": "After returning, your child does a supervised internship in India for at least 12 months.",
+        "source": "NMC FMGL Regulations 2021"
       },
       {
         "title": "The licensing exam",
-        "detail": "Your child must clear the licensing exam NMC requires to practise in India."
+        "detail": "Your child must clear the licensing exam NMC requires to practise in India.",
+        "source": "NMC FMGL Regulations 2021"
       }
     ],
     "closing": "Ask us to check a university.",

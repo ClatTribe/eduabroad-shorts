@@ -9,15 +9,18 @@
     "points": [
       {
         "title": "Counted from joining",
-        "detail": "The 10 years are counted from the date you join the course, not from your final year."
+        "detail": "The 10 years are counted from the date you join the course, not from your final year.",
+        "source": "NMC FAQ on FMGL, June 2026"
       },
       {
         "title": "Repeats use up time",
-        "detail": "Repeating a year eats into the same 10 years. Aim to clear every exam on time."
+        "detail": "Repeating a year eats into the same 10 years. Aim to clear every exam on time.",
+        "source": "NMC FAQ on FMGL, June 2026"
       },
       {
         "title": "Know your buffer",
-        "detail": "Ask how long the course and internship take, so you know how much spare time you have."
+        "detail": "Ask how long the course and internship take, so you know how much spare time you have.",
+        "source": "NMC FAQ on FMGL, June 2026"
       }
     ],
     "closing": "Plan your years early.",
@@ -27,7 +30,7 @@
   "claims": [
     {
       "fact": "ten-years",
-      "text": "The foreign medical course must be completed within 10 years from joining.",
+      "text": "The foreign medical course must be completed within 10 years from joining. (NMC FAQ, June 2026)",
       "source": "NMC FAQ on FMGL, 08 June 2026 (Q12), nmc.org.in, checked 2 Dec 2026"
     }
   ]

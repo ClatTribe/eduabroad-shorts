@@ -9,19 +9,23 @@
     "points": [
       {
         "title": "Myth: any degree works",
-        "detail": "Fact: only a degree that meets NMC's rules, plus internship and the licensing exam."
+        "detail": "Fact: only a degree that meets NMC's rules, plus internship and the licensing exam.",
+        "source": "NMC FMGL Regulations 2021"
       },
       {
         "title": "Myth: intern anywhere",
-        "detail": "Fact: NMC needs 12 months of internship at the same university abroad."
+        "detail": "Fact: NMC needs 12 months of internship at the same university abroad.",
+        "source": "NMC FMGL Regulations 2021"
       },
       {
         "title": "Myth: language is minor",
-        "detail": "Fact: NMC needs the medical degree to be taught in English."
+        "detail": "Fact: NMC needs the medical degree to be taught in English.",
+        "source": "NMC FMGL Regulations 2021"
       },
       {
         "title": "Myth: no time limit",
-        "detail": "Fact: NMC says finish the course within 10 years of joining."
+        "detail": "Fact: NMC says finish the course within 10 years of joining.",
+        "source": "NMC FAQ on FMGL, June 2026"
       }
     ],
     "closing": "Know the rules, not rumours.",
@@ -41,7 +45,7 @@
     },
     {
       "fact": "ten-years",
-      "text": "The foreign medical course must be completed within 10 years from joining.",
+      "text": "The foreign medical course must be completed within 10 years from joining. (NMC FAQ, June 2026)",
       "source": "NMC FAQ on FMGL, 08 June 2026 (Q12), nmc.org.in, checked 2 Dec 2026"
     },
     {

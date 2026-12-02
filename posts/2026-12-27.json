@@ -9,15 +9,18 @@
     "points": [
       {
         "title": "Check official approval",
-        "detail": "Verify approval with the official regulator, not only the brochure or website."
+        "detail": "Verify approval with the official regulator, not only the brochure or website.",
+        "source": "NMC advisory, 5 Nov 2026"
       },
       {
         "title": "Pay only official accounts",
-        "detail": "Never pay admission fees into an agent's or anyone's personal account."
+        "detail": "Never pay admission fees into an agent's or anyone's personal account.",
+        "source": "NMC advisory, 5 Nov 2026"
       },
       {
         "title": "Doubt? Verify directly",
-        "detail": "If a letter or certificate looks doubtful, check it with the regulator officially."
+        "detail": "If a letter or certificate looks doubtful, check it with the regulator officially.",
+        "source": "NMC advisory, 5 Nov 2026"
       }
     ],
     "closing": "Check, then trust.",
@@ -27,7 +30,7 @@
   "claims": [
     {
       "fact": "nmc-advisory-verify",
-      "text": "NMC advisory, November 2026: verify approval before admission or payment, do not rely only on ads, do not pay agents or personal accounts, beware extraordinary claims, report fakes.",
+      "text": "NMC advisory, November 2026: verify approval before admission or payment, do not rely only on ads, do not pay agents or personal accounts, beware extraordinary claims, report fakes. (5 Nov 2026)",
       "source": "NMC Advisory dated 05 Nov 2026 on verifying medical colleges, nmc.org.in, checked 2 Dec 2026"
     },
     {

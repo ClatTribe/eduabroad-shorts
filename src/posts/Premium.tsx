@@ -1,345 +1,462 @@
 import React from "react";
-import { AbsoluteFill, Img, staticFile } from "remotion";
+import { fitSize } from "../text";
 import { theme } from "../theme";
+import { BOTTOM, Card, CheckDot, Frame, Headline, PAD, TOP } from "./Frame";
 import type { PostContent, Step } from "./post";
 
 /**
- * The cream-and-gold look for the MBBS Abroad, Parents' Corner MBBS and Scholarship of the Week series
- * (the style the owner chose for the first MBBS visa post). Condensed crimson headlines (Oswald),
- * a gold script line (Great Vibes), soft sunrise glow, gold confetti, and one series artwork made once.
+ * MBBS Abroad, Parents' Corner MBBS and Scholarship of the Week, in the house theme (grid paper, crimson,
+ * Montserrat / Lato, same header and footer as every post) but each with a layout of its own:
+ *  - MBBS Abroad: "rule cards", each with a source strip naming the official NMC document
+ *  - Parents' Corner MBBS: a chat between a parent (pink bubble) and EduAbroad (white bubble)
+ *  - Scholarship of the Week: a ticket with the value in big crimson type and a tear-off info stub
  */
-const CRIMSON = "#A61B29";
-const CRIMSON_DEEP = "#7E1220";
-const GOLD = "#C9971C";
-const GOLD_SOFT = "#E3C27A";
-const INK = "#2B1A14";
-const BODY = "#4A3A33";
-const CREAM = { mbbs: "#F7EAD6", scholarship: "#FEF7E9" } as const;
-const ART = { mbbs: "series/mbbs-art.png", scholarship: "series/scholarship-art.png" } as const;
-type Look = keyof typeof CREAM;
-
-const DISPLAY = "Oswald, 'Montserrat', sans-serif";
-const SCRIPT = "'Great Vibes', cursive";
-const SANS = "Lato, sans-serif";
+const C = theme.color;
+const H = theme.font.heading;
+const B = theme.font.body;
 const W = 1080;
-const PAD = 84;
+const INNER = W - 2 * PAD;
 
-// Oswald 700 uppercase is about 0.47em per character on average; keep a margin.
-const fitDisplay = (text: string, max: number, width = W - 2 * PAD) =>
-  Math.min(max, Math.floor(width / (Math.max(...text.split("\n").map((l) => l.length)) * 0.56)));
+const DEFAULT_COUNTRIES = ["Kyrgyzstan", "Georgia", "Italy", "Uzbekistan", "Germany", "Kazakhstan"];
 
-// deterministic confetti, kept to the edges
-const rand = (s: number) => {
-  const x = Math.sin(s * 12.9898 + 78.233) * 43758.5453;
-  return x - Math.floor(x);
-};
-const CONFETTI = Array.from({ length: 34 }, (_, i) => {
-  const side = rand(i + 1) < 0.5;
-  return {
-    x: side ? rand(i + 3) * 120 + 10 : 950 + rand(i + 3) * 110,
-    y: 150 + rand(i + 5) * 1050,
-    w: 6 + rand(i + 7) * 10,
-    h: 4 + rand(i + 9) * 6,
-    r: rand(i + 11) * 360,
-    o: 0.35 + rand(i + 13) * 0.5,
-  };
-});
+// ------------------------------------------------------------------ small pieces
 
-const Backdrop: React.FC<{ look: Look }> = ({ look }) => (
-  <AbsoluteFill style={{ backgroundColor: CREAM[look] }}>
-    <AbsoluteFill
-      style={{ background: "radial-gradient(ellipse 70% 45% at 85% 8%, rgba(255,214,140,0.55), transparent 70%)" }}
-    />
-    <AbsoluteFill
-      style={{ background: "radial-gradient(ellipse 60% 40% at 10% 100%, rgba(255,226,170,0.45), transparent 70%)" }}
-    />
-    {CONFETTI.map((p, i) => (
-      <div
-        key={i}
-        style={{
-          position: "absolute",
-          left: p.x,
-          top: p.y,
-          width: p.w,
-          height: p.h,
-          borderRadius: 2,
-          background: GOLD_SOFT,
-          opacity: p.o,
-          transform: `rotate(${p.r}deg)`,
-        }}
-      />
-    ))}
-  </AbsoluteFill>
-);
-
-/** Header (real logo + gold-ringed series pill) and footer (site + swipe dots). */
-const Shell: React.FC<{ look: Look; series: string; index: number; total: number; children: React.ReactNode }> = ({
-  look,
-  series,
-  index,
-  total,
-  children,
+/** Line icon of a stethoscope (drawn, so no artwork is needed). */
+const Stethoscope: React.FC<{ size: number; color: string; opacity?: number; style?: React.CSSProperties }> = ({
+  size,
+  color,
+  opacity = 1,
+  style,
 }) => (
-  <AbsoluteFill style={{ fontFamily: SANS }}>
-    <Backdrop look={look} />
-    <div
-      style={{
-        position: "absolute",
-        top: 54,
-        left: PAD,
-        right: PAD,
-        display: "flex",
-        alignItems: "center",
-        justifyContent: "space-between",
-      }}
-    >
-      <Img src={staticFile("brand/edulogo-clean.png")} style={{ height: 64 }} />
-      <div
-        style={{
-          padding: "11px 24px",
-          borderRadius: 999,
-          border: `2.5px solid ${GOLD}`,
-          background: "rgba(255,255,255,0.6)",
-          color: CRIMSON,
-          fontFamily: DISPLAY,
-          fontWeight: 600,
-          fontSize: 25,
-          letterSpacing: 3,
-          textTransform: "uppercase",
-        }}
-      >
-        {series}
-      </div>
-    </div>
-    {children}
-    <div
-      style={{
-        position: "absolute",
-        bottom: 48,
-        left: PAD,
-        right: PAD,
-        display: "flex",
-        alignItems: "center",
-        justifyContent: "space-between",
-        fontFamily: SANS,
-        fontWeight: 700,
-        fontSize: 25,
-        color: BODY,
-      }}
-    >
-      <span>app.goeduabroad.com</span>
-      {total > 1 ? (
-        <span style={{ display: "flex", alignItems: "center", gap: 10 }}>
-          {Array.from({ length: total }).map((_, i) => (
-            <span
-              key={i}
-              style={{
-                width: i === index ? 32 : 11,
-                height: 11,
-                borderRadius: 6,
-                background: i === index ? CRIMSON : GOLD_SOFT,
-              }}
-            />
-          ))}
-          {index < total - 1 ? <span style={{ marginLeft: 8, color: CRIMSON }}>Swipe →</span> : null}
-        </span>
-      ) : null}
-    </div>
-  </AbsoluteFill>
+  <svg width={size} height={size} viewBox="0 0 120 120" fill="none" style={{ opacity, ...style }}>
+    <path d="M30 14v26c0 16 12 28 26 28s26-12 26-28V14" stroke={color} strokeWidth="7" strokeLinecap="round" />
+    <path d="M22 14h16M74 14h16" stroke={color} strokeWidth="7" strokeLinecap="round" />
+    <path d="M56 68v14c0 14 10 24 24 24s20-10 20-22V74" stroke={color} strokeWidth="7" strokeLinecap="round" />
+    <circle cx="100" cy="64" r="11" stroke={color} strokeWidth="7" />
+  </svg>
 );
 
-const Script: React.FC<{ children: React.ReactNode; size?: number; color?: string }> = ({ children, size = 76, color = GOLD }) => (
-  <div style={{ fontFamily: SCRIPT, fontSize: size, color, lineHeight: 1.1 }}>{children}</div>
+const Shield: React.FC<{ size?: number; color?: string }> = ({ size = 30, color = C.crimson }) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" fill="none">
+    <path d="M12 2.5l8 3v6c0 5-3.5 8.6-8 10-4.5-1.4-8-5-8-10v-6l8-3z" stroke={color} strokeWidth="2" strokeLinejoin="round" />
+    <path d="M8.5 12l2.5 2.5 4.5-5" stroke={color} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+  </svg>
 );
 
-const Display: React.FC<{ text: string; max: number; color?: string; width?: number }> = ({ text, max, color = CRIMSON, width }) => (
+const Pill: React.FC<{ children: React.ReactNode; onDark?: boolean; style?: React.CSSProperties }> = ({
+  children,
+  onDark,
+  style,
+}) => (
   <div
     style={{
-      fontFamily: DISPLAY,
-      fontWeight: 700,
-      fontSize: fitDisplay(text.toUpperCase(), max, width),
-      lineHeight: 1.02,
-      letterSpacing: 0.5,
-      color,
+      alignSelf: "flex-start",
+      padding: "12px 26px",
+      borderRadius: 999,
+      border: `2.5px solid ${onDark ? "rgba(255,255,255,0.55)" : C.pinkBorder}`,
+      background: onDark ? "rgba(255,255,255,0.1)" : C.white,
+      color: onDark ? C.white : C.crimson,
+      fontFamily: H,
+      fontWeight: 800,
+      fontSize: 26,
+      letterSpacing: 2,
       textTransform: "uppercase",
-      whiteSpace: "pre-line",
-    }}
-  >
-    {text}
-  </div>
-);
-
-const GoldRule: React.FC<{ width?: number }> = ({ width = 360 }) => (
-  <div style={{ display: "flex", alignItems: "center", gap: 12, width }}>
-    <div style={{ flex: 1, height: 2, background: GOLD_SOFT }} />
-    <div style={{ width: 10, height: 10, transform: "rotate(45deg)", background: GOLD }} />
-    <div style={{ flex: 1, height: 2, background: GOLD_SOFT }} />
-  </div>
-);
-
-/** The series artwork, faded into the cream at its edges. */
-const Art: React.FC<{ look: Look; size: number; style?: React.CSSProperties }> = ({ look, size, style }) => (
-  <Img
-    src={staticFile(ART[look])}
-    style={{
-      position: "absolute",
-      width: size,
-      height: size,
-      WebkitMaskImage: "radial-gradient(circle at 50% 50%, black 52%, transparent 71%)",
-      maskImage: "radial-gradient(circle at 50% 50%, black 52%, transparent 71%)",
       ...style,
     }}
-  />
+  >
+    {children}
+  </div>
 );
 
-// ---------------------------------------------------------------- MBBS (students and parents)
+const Area: React.FC<{ children: React.ReactNode; style?: React.CSSProperties }> = ({ children, style }) => (
+  <div
+    style={{
+      position: "absolute",
+      top: TOP,
+      bottom: 1350 - BOTTOM,
+      left: PAD,
+      right: PAD,
+      display: "flex",
+      flexDirection: "column",
+      justifyContent: "center",
+      gap: 36,
+      ...style,
+    }}
+  >
+    {children}
+  </div>
+);
+
+const headSize = (text: string, max: number) =>
+  Math.min(max, fitSize(text.split("\n"), max, INNER, () => 0, 56));
+
+// ------------------------------------------------------------------ MBBS Abroad (students): rule cards
 
 type Mbbs = Extract<PostContent, { type: "mbbs" }>;
 
-const MbbsCover: React.FC<{ c: Mbbs }> = ({ c }) => (
-  <>
-    <Art look="mbbs" size={620} style={{ right: 10, bottom: 50 }} />
-    <div style={{ position: "absolute", top: 190, left: PAD, right: PAD, display: "flex", flexDirection: "column", gap: 18 }}>
-      <Script>{c.kicker}</Script>
-      <Display text={c.title} max={150} />
-      <div style={{ fontFamily: SANS, fontWeight: 700, fontSize: 38, lineHeight: 1.35, color: BODY, maxWidth: 820, marginTop: 6 }}>
-        {c.subtitle}
-      </div>
-      <GoldRule />
-      <div style={{ fontFamily: DISPLAY, fontWeight: 600, fontSize: 34, letterSpacing: 2, color: CRIMSON_DEEP, textTransform: "uppercase" }}>
-        {c.points.length} {c.variant === "parents" ? "honest answers" : "things to know"} →
-      </div>
-    </div>
-  </>
-);
-
-const MbbsPoint: React.FC<{ p: Step; n: number; c: Mbbs }> = ({ p, n, c }) => (
-  <>
-    <Art look="mbbs" size={500} style={{ right: -40, bottom: 40, opacity: 0.95 }} />
-    <div style={{ position: "absolute", top: 210, left: PAD, right: PAD, display: "flex", flexDirection: "column", gap: 26 }}>
-      <div style={{ display: "flex", alignItems: "baseline", gap: 22 }}>
-        <div style={{ fontFamily: DISPLAY, fontWeight: 700, fontSize: 190, lineHeight: 0.9, color: GOLD }}>{String(n).padStart(2, "0")}</div>
-        <Script size={58} color={CRIMSON}>
-          {c.variant === "parents" ? "for parents" : "MBBS abroad"}
-        </Script>
-      </div>
-      <Display text={p.title} max={104} color={INK} />
-      <GoldRule width={300} />
-      <div style={{ fontFamily: SANS, fontWeight: 700, fontSize: 46, lineHeight: 1.42, color: BODY, maxWidth: 860 }}>{p.detail}</div>
-      {p.tip ? (
-        <div
-          style={{
-            alignSelf: "flex-start",
-            marginTop: 8,
-            padding: "14px 24px",
-            borderRadius: 18,
-            border: `2px solid ${GOLD_SOFT}`,
-            background: "rgba(255,255,255,0.65)",
-            fontFamily: SANS,
-            fontWeight: 700,
-            fontSize: 30,
-            color: CRIMSON_DEEP,
-            maxWidth: 640,
-          }}
-        >
-          {p.tip}
-        </div>
-      ) : null}
-    </div>
-  </>
-);
-
-const MbbsClosing: React.FC<{ c: Mbbs }> = ({ c }) => (
-  <>
-    <Art look="mbbs" size={620} style={{ left: 230, bottom: 60 }} />
-    <div style={{ position: "absolute", top: 200, left: PAD, right: PAD, display: "flex", flexDirection: "column", alignItems: "center", gap: 20, textAlign: "center" }}>
-      <Script>{c.variant === "parents" ? "Send this to your family" : "Save this for later"}</Script>
-      <Display text={c.closing} max={110} />
-      <div style={{ fontFamily: SANS, fontWeight: 700, fontSize: 36, color: BODY, lineHeight: 1.4, maxWidth: 820 }}>
-        MBBS with EduAbroad: {c.countries ?? "Kyrgyzstan, Georgia, Italy, Uzbekistan, Germany, Kazakhstan"}
-      </div>
-      {c.checkedLine ? (
-        <div
-          style={{
-            marginTop: 6,
-            padding: "12px 22px",
-            borderRadius: 999,
-            border: `2px solid ${GOLD}`,
-            background: "rgba(255,255,255,0.7)",
-            fontFamily: SANS,
-            fontWeight: 700,
-            fontSize: 26,
-            color: CRIMSON_DEEP,
-          }}
-        >
-          {c.checkedLine}
-        </div>
-      ) : null}
-    </div>
-  </>
-);
-
-export const MbbsSlide: React.FC<{ c: Mbbs; index: number; total: number }> = ({ c, index, total }) => {
-  const series = c.variant === "parents" ? "Parents' Corner · MBBS" : "MBBS Abroad";
-  let inner: React.ReactNode;
-  if (index === 0) inner = <MbbsCover c={c} />;
-  else if (index === total - 1) inner = <MbbsClosing c={c} />;
-  else inner = <MbbsPoint p={c.points[index - 1]} n={index} c={c} />;
+const StudentsCover: React.FC<{ c: Mbbs }> = ({ c }) => {
+  const lines = c.title.split("\n");
+  const size = headSize(c.title, 104);
   return (
-    <Shell look="mbbs" series={series} index={index} total={total}>
-      {inner}
-    </Shell>
+    <>
+      <Stethoscope size={520} color={C.white} opacity={0.1} style={{ position: "absolute", right: -60, bottom: 120 }} />
+      <Area style={{ justifyContent: "center", gap: 34 }}>
+        <Pill onDark>{c.kicker}</Pill>
+        <div style={{ fontFamily: H, fontWeight: 900, fontSize: size, lineHeight: 1.05, letterSpacing: -2, color: C.white }}>
+          {lines.map((l, i) => (
+            <div key={i} style={{ color: i === lines.length - 1 ? C.pinkBorder : C.white }}>
+              {l}
+            </div>
+          ))}
+        </div>
+        <div style={{ fontFamily: B, fontWeight: 700, fontSize: 42, lineHeight: 1.4, color: "rgba(255,255,255,0.9)", maxWidth: 860 }}>
+          {c.subtitle}
+        </div>
+        <div style={{ display: "flex", alignItems: "center", gap: 18, marginTop: 10 }}>
+          <div
+            style={{
+              padding: "16px 30px",
+              borderRadius: theme.radius.button,
+              background: C.white,
+              color: C.crimson,
+              fontFamily: H,
+              fontWeight: 900,
+              fontSize: 34,
+            }}
+          >
+            {c.points.length} {c.points.every((x) => x.source) ? "rule cards" : c.points.some((x) => x.source) ? "cards" : "tips"} →
+          </div>
+          <div style={{ fontFamily: B, fontWeight: 700, fontSize: 30, color: "rgba(255,255,255,0.8)" }}>Swipe and save</div>
+        </div>
+      </Area>
+    </>
   );
 };
 
-// ---------------------------------------------------------------- Scholarship of the Week
+const RuleCard: React.FC<{ p: Step & { source?: string }; n: number; total: number; label: string }> = ({ p, n, total, label }) => (
+  <Area style={{ gap: 0 }}>
+    {/* folder tab */}
+    <div style={{ display: "flex" }}>
+      <div
+        style={{
+          padding: "16px 34px 26px",
+          borderRadius: "28px 28px 0 0",
+          background: theme.gradient.button,
+          color: C.white,
+          fontFamily: H,
+          fontWeight: 900,
+          fontSize: 30,
+          letterSpacing: 2,
+          textTransform: "uppercase",
+          marginBottom: -14,
+        }}
+      >
+        {label} {String(n).padStart(2, "0")} / {String(total).padStart(2, "0")}
+      </div>
+    </div>
+    <Card style={{ padding: "64px 56px 0", borderRadius: "0 36px 36px 36px", overflow: "hidden" }}>
+      <div style={{ display: "flex", gap: 30, alignItems: "flex-start" }}>
+        <CheckDot size={84} />
+        <div
+          style={{
+            fontFamily: H,
+            fontWeight: 900,
+            fontSize: Math.min(74, fitSize([p.title], 74, INNER - 230, () => 0, 50)),
+            lineHeight: 1.08,
+            letterSpacing: -1.5,
+            color: C.ink,
+          }}
+        >
+          {p.title}
+        </div>
+      </div>
+      <div style={{ fontFamily: B, fontWeight: 700, fontSize: 46, lineHeight: 1.45, color: C.body, marginTop: 34 }}>{p.detail}</div>
+      {p.tip ? (
+        <div
+          style={{
+            marginTop: 30,
+            padding: "20px 26px",
+            borderRadius: 22,
+            background: C.pinkBg,
+            border: `2px solid ${C.pinkBorder}`,
+            fontFamily: B,
+            fontWeight: 900,
+            fontSize: 34,
+            lineHeight: 1.35,
+            color: C.crimson,
+          }}
+        >
+          ⚠ {p.tip}
+        </div>
+      ) : null}
+      <div
+        style={{
+          margin: "48px -56px 0",
+          padding: "22px 56px",
+          background: C.pinkBg,
+          borderTop: `2px dashed ${C.pinkBorder}`,
+          display: "flex",
+          alignItems: "center",
+          gap: 16,
+          fontFamily: B,
+          fontWeight: 700,
+          fontSize: 28,
+          color: C.crimsonDeep,
+          minHeight: 40,
+        }}
+      >
+        {p.source ? (
+          <>
+            <Shield />
+            <span>Source: {p.source}</span>
+          </>
+        ) : (
+          <span style={{ color: C.muted }}>Good practice from the EduAbroad team</span>
+        )}
+      </div>
+    </Card>
+  </Area>
+);
+
+const Closing: React.FC<{ c: Mbbs; parents: boolean }> = ({ c, parents }) => {
+  const countries = c.countries ? c.countries.split(/,\s*/) : DEFAULT_COUNTRIES;
+  return (
+    <>
+      <Stethoscope size={440} color={C.white} opacity={0.08} style={{ position: "absolute", left: -80, bottom: 140 }} />
+      <Area style={{ alignItems: "center", textAlign: "center", gap: 34 }}>
+        <Pill onDark style={{ alignSelf: "center" }}>
+          {parents ? "Send this to your family" : "Save this for later"}
+        </Pill>
+        <Headline line1={c.closing} size={headSize(c.closing, 84)} onDark align="center" />
+        <div style={{ fontFamily: H, fontWeight: 800, fontSize: 30, letterSpacing: 2, color: "rgba(255,255,255,0.8)", textTransform: "uppercase", marginTop: 10 }}>
+          MBBS with EduAbroad in
+        </div>
+        <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: 14, maxWidth: 900 }}>
+          {countries.map((k) => (
+            <div
+              key={k}
+              style={{
+                padding: "12px 24px",
+                borderRadius: 999,
+                border: "2.5px solid rgba(255,255,255,0.55)",
+                color: C.white,
+                fontFamily: H,
+                fontWeight: 800,
+                fontSize: 30,
+              }}
+            >
+              {k}
+            </div>
+          ))}
+        </div>
+        {c.checkedLine ? (
+          <div style={{ display: "flex", alignItems: "center", gap: 12, fontFamily: B, fontWeight: 700, fontSize: 28, color: "rgba(255,255,255,0.85)", marginTop: 12 }}>
+            <Shield color={C.white} />
+            {c.checkedLine}
+          </div>
+        ) : null}
+      </Area>
+    </>
+  );
+};
+
+// ------------------------------------------------------------------ Parents' Corner MBBS: a chat
+
+const Bubble: React.FC<{ from: "parent" | "us"; children: React.ReactNode; style?: React.CSSProperties }> = ({ from, children, style }) => {
+  const parent = from === "parent";
+  return (
+    <div style={{ display: "flex", flexDirection: "column", alignItems: parent ? "flex-start" : "flex-end", gap: 12, ...style }}>
+      <div style={{ fontFamily: H, fontWeight: 800, fontSize: 24, letterSpacing: 2, color: parent ? C.crimson : C.muted, textTransform: "uppercase" }}>
+        {parent ? "A parent asks" : "EduAbroad"}
+      </div>
+      <div
+        style={{
+          maxWidth: 830,
+          padding: "34px 40px",
+          borderRadius: parent ? "8px 44px 44px 44px" : "44px 8px 44px 44px",
+          background: parent ? theme.gradient.button : C.white,
+          border: parent ? "none" : `3px solid ${C.pinkBorder}`,
+          boxShadow: parent ? theme.shadow.crimsonButton : theme.shadow.card,
+          color: parent ? C.white : C.ink,
+        }}
+      >
+        {children}
+      </div>
+    </div>
+  );
+};
+
+const ParentsCover: React.FC<{ c: Mbbs }> = ({ c }) => {
+  const q = c.title.replace(/\n/g, " ");
+  return (
+    <Area style={{ gap: 44 }}>
+      <Bubble from="parent">
+        <div style={{ fontFamily: H, fontWeight: 900, fontSize: Math.min(76, fitSize(q.split(" ").reduce<string[]>((a, w) => {
+          const last = a[a.length - 1];
+          if (last && (last + " " + w).length <= 18) a[a.length - 1] = last + " " + w;
+          else a.push(w);
+          return a;
+        }, []), 76, 750, () => 0, 52)), lineHeight: 1.12, letterSpacing: -1 }}>{q}</div>
+      </Bubble>
+      <Bubble from="us">
+        <div style={{ fontFamily: B, fontWeight: 700, fontSize: 40, lineHeight: 1.42, color: C.body }}>{c.subtitle}</div>
+        <div style={{ fontFamily: H, fontWeight: 900, fontSize: 32, color: C.crimson, marginTop: 18 }}>
+          {c.points.length} honest answers →
+        </div>
+      </Bubble>
+    </Area>
+  );
+};
+
+const ParentsAnswer: React.FC<{ c: Mbbs; p: Step & { source?: string }; n: number }> = ({ c, p, n }) => (
+  <Area style={{ gap: 36 }}>
+    <Bubble from="parent" style={{ opacity: 0.55 }}>
+      <div style={{ fontFamily: H, fontWeight: 900, fontSize: 36, lineHeight: 1.2 }}>{c.title.replace(/\n/g, " ")}</div>
+    </Bubble>
+    <Bubble from="us">
+      <div style={{ display: "flex", alignItems: "center", gap: 22 }}>
+        <div
+          style={{
+            flexShrink: 0,
+            width: 78,
+            height: 78,
+            borderRadius: 999,
+            background: theme.gradient.button,
+            color: C.white,
+            fontFamily: H,
+            fontWeight: 900,
+            fontSize: 40,
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "center",
+          }}
+        >
+          {n}
+        </div>
+        <div style={{ fontFamily: H, fontWeight: 900, fontSize: Math.min(60, fitSize([p.title], 60, 640, () => 0, 44)), lineHeight: 1.1, color: C.crimson }}>
+          {p.title}
+        </div>
+      </div>
+      <div style={{ fontFamily: B, fontWeight: 700, fontSize: 44, lineHeight: 1.45, color: C.body, marginTop: 24 }}>{p.detail}</div>
+      {p.tip ? (
+        <div style={{ fontFamily: B, fontWeight: 900, fontSize: 34, color: C.crimson, marginTop: 20 }}>{p.tip}</div>
+      ) : null}
+      {p.source ? (
+        <div style={{ display: "flex", alignItems: "center", gap: 12, marginTop: 24, fontFamily: B, fontWeight: 700, fontSize: 26, color: C.crimsonDeep }}>
+          <Shield size={26} />
+          Source: {p.source}
+        </div>
+      ) : null}
+    </Bubble>
+  </Area>
+);
+
+export const MbbsSlide: React.FC<{ c: Mbbs; index: number; total: number }> = ({ c, index, total }) => {
+  const parents = c.variant === "parents";
+  const last = index === total - 1;
+  const tone = index === 0 ? (parents ? "pink" : "crimson") : last ? "crimson" : parents ? "pink" : "light";
+  let inner: React.ReactNode;
+  if (last) inner = <Closing c={c} parents={parents} />;
+  else if (index === 0) inner = parents ? <ParentsCover c={c} /> : <StudentsCover c={c} />;
+  else if (parents) inner = <ParentsAnswer c={c} p={c.points[index - 1]} n={index} />;
+  else {
+    const p = c.points[index - 1];
+    const label = /^myth:/i.test(p.title) ? "Myth" : p.source ? "Rule" : "Tip";
+    inner = <RuleCard p={p} n={index} total={c.points.length} label={label} />;
+  }
+  return (
+    <Frame series={parents ? "Parents' Corner · MBBS" : "MBBS Abroad"} index={index} total={total} tone={tone}>
+      {inner}
+    </Frame>
+  );
+};
+
+// ------------------------------------------------------------------ Scholarship of the Week: a ticket
 
 type Sch = Extract<PostContent, { type: "scholarship" }>;
 
-const Chip: React.FC<{ label: string; value: string }> = ({ label, value }) => (
-  <div
-    style={{
-      padding: "12px 22px",
-      borderRadius: 20,
-      background: "rgba(255,255,255,0.75)",
-      border: `2px solid ${GOLD_SOFT}`,
-      display: "flex",
-      flexDirection: "column",
-      gap: 4,
-      minWidth: 0,
-    }}
-  >
-    <div style={{ fontFamily: DISPLAY, fontWeight: 600, fontSize: 22, letterSpacing: 2.5, color: GOLD, textTransform: "uppercase" }}>{label}</div>
-    <div style={{ fontFamily: SANS, fontWeight: 900, fontSize: 32, color: INK, lineHeight: 1.2 }}>{value}</div>
+const Globe: React.FC<{ size?: number; color?: string }> = ({ size = 34, color = C.white }) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" fill="none">
+    <circle cx="12" cy="12" r="9" stroke={color} strokeWidth="2" />
+    <path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18" stroke={color} strokeWidth="2" />
+  </svg>
+);
+
+const Cell: React.FC<{ label: string; value: string }> = ({ label, value }) => (
+  <div style={{ display: "flex", flexDirection: "column", gap: 6, minWidth: 0 }}>
+    <div style={{ fontFamily: H, fontWeight: 800, fontSize: 22, letterSpacing: 2, color: C.crimson, textTransform: "uppercase" }}>{label}</div>
+    <div style={{ fontFamily: H, fontWeight: 900, fontSize: 34, color: C.ink, lineHeight: 1.15 }}>{value}</div>
   </div>
 );
 
-export const ScholarshipSlide: React.FC<{ c: Sch }> = ({ c }) => (
-  <Shell look="scholarship" series="Scholarship of the Week" index={0} total={1}>
-    <Art look="scholarship" size={430} style={{ right: 10, top: 118 }} />
-    <div style={{ position: "absolute", top: 190, left: PAD, width: 600, display: "flex", flexDirection: "column", gap: 10 }}>
-      <Script size={70}>This week's pick</Script>
-      <div style={{ fontFamily: DISPLAY, fontWeight: 600, fontSize: 30, letterSpacing: 3, color: CRIMSON_DEEP, textTransform: "uppercase" }}>
-        {c.country}
-      </div>
-    </div>
-    <div style={{ position: "absolute", top: 545, left: PAD, right: PAD, display: "flex", flexDirection: "column", gap: 18 }}>
-      <Display text={c.name} max={88} />
-      <div style={{ fontFamily: SANS, fontWeight: 700, fontSize: 38, color: BODY }}>{c.provider}</div>
-      <GoldRule />
-      <div style={{ display: "flex", alignItems: "baseline", gap: 18, marginTop: 4 }}>
-        <div style={{ fontFamily: DISPLAY, fontWeight: 600, fontSize: 30, letterSpacing: 2.5, color: GOLD, textTransform: "uppercase" }}>Worth</div>
-        <div style={{ fontFamily: DISPLAY, fontWeight: 700, fontSize: fitDisplay(c.value, 92, 760), color: INK, lineHeight: 1 }}>{c.value}</div>
-      </div>
-      <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 16, marginTop: 6 }}>
-        <Chip label="Deadline" value={c.deadline} />
-        <Chip label="Open to" value={c.openTo} />
-        <Chip label="Field of study" value={c.field} />
-        <Chip label="For" value={c.level} />
-      </div>
-      <div style={{ fontFamily: SANS, fontWeight: 700, fontSize: 27, color: BODY, lineHeight: 1.35, marginTop: 4 }}>
-        Find it on <span style={{ color: CRIMSON }}>EduAbroad Scholarship Finder</span>. Details as listed there; always confirm on the official page before applying.
-      </div>
-    </div>
-  </Shell>
-);
+export const ScholarshipSlide: React.FC<{ c: Sch }> = ({ c }) => {
+  const nameSize = Math.min(66, fitSize([c.name], 66, INNER - 112, () => 0, 44) * (c.name.length > 26 ? 1 : 1));
+  const valueSize = Math.min(124, fitSize([c.value], 124, INNER - 112, () => 0, 64));
+  return (
+    <Frame series="Scholarship of the Week" index={0} total={1} tone="light">
+      <Area style={{ gap: 30, justifyContent: "flex-start", top: TOP + 10 }}>
+        <div style={{ borderRadius: 40, boxShadow: theme.shadow.card, background: C.white, border: `3px solid ${C.pinkBorder}`, overflow: "hidden", position: "relative" }}>
+          {/* band */}
+          <div style={{ background: theme.gradient.darkPanel, padding: "28px 56px", display: "flex", alignItems: "center", justifyContent: "space-between" }}>
+            <div style={{ display: "flex", alignItems: "center", gap: 14, fontFamily: H, fontWeight: 900, fontSize: 30, letterSpacing: 2, color: C.white, textTransform: "uppercase" }}>
+              <Globe /> {c.country}
+            </div>
+            <div style={{ fontFamily: H, fontWeight: 800, fontSize: 24, letterSpacing: 2, color: C.pinkBorder, textTransform: "uppercase" }}>This week's pick</div>
+          </div>
+          {/* main */}
+          <div style={{ padding: "40px 56px 34px", display: "flex", flexDirection: "column", gap: 12 }}>
+            <div style={{ fontFamily: H, fontWeight: 900, fontSize: nameSize, lineHeight: 1.1, letterSpacing: -1, color: C.ink }}>{c.name}</div>
+            <div style={{ fontFamily: B, fontWeight: 700, fontSize: 36, color: C.body }}>{c.provider}</div>
+            <div style={{ fontFamily: H, fontWeight: 800, fontSize: 26, letterSpacing: 3, color: C.muted, textTransform: "uppercase", marginTop: 22 }}>Worth</div>
+            <div
+              style={{
+                fontFamily: H,
+                fontWeight: 900,
+                fontSize: valueSize,
+                lineHeight: 1.02,
+                letterSpacing: -3,
+                backgroundImage: theme.gradient.headlineText,
+                WebkitBackgroundClip: "text",
+                WebkitTextFillColor: "transparent",
+                paddingBottom: 8,
+              }}
+            >
+              {c.value}
+            </div>
+          </div>
+          {/* perforation */}
+          <div style={{ position: "relative", height: 0, borderTop: `4px dashed ${C.pinkBorder}`, margin: "0 40px" }} />
+          <div style={{ position: "absolute", left: -26, bottom: 236, width: 52, height: 52, borderRadius: 999, background: C.white, border: `3px solid ${C.pinkBorder}` }} />
+          <div style={{ position: "absolute", right: -26, bottom: 236, width: 52, height: 52, borderRadius: 999, background: C.white, border: `3px solid ${C.pinkBorder}` }} />
+          {/* stub */}
+          <div style={{ padding: "34px 56px 40px", background: C.pinkBg, display: "grid", gridTemplateColumns: "1fr 1fr", rowGap: 28, columnGap: 30, height: 236, boxSizing: "border-box" }}>
+            <Cell label="Deadline" value={c.deadline} />
+            <Cell label="Open to" value={c.openTo} />
+            <Cell label="Field" value={c.field} />
+            <Cell label="For" value={c.level} />
+          </div>
+        </div>
+        <div style={{ display: "flex", alignItems: "center", gap: 22, marginTop: 6 }}>
+          <div
+            style={{
+              padding: "20px 34px",
+              borderRadius: theme.radius.button,
+              background: theme.gradient.button,
+              boxShadow: theme.shadow.crimsonButton,
+              color: C.white,
+              fontFamily: H,
+              fontWeight: 900,
+              fontSize: 32,
+              whiteSpace: "nowrap",
+            }}
+          >
+            Find it on Scholarship Finder
+          </div>
+          <div style={{ fontFamily: B, fontWeight: 700, fontSize: 25, lineHeight: 1.35, color: C.muted }}>
+            As listed there. Always confirm on the official page.
+          </div>
+        </div>
+      </Area>
+    </Frame>
+  );
+};

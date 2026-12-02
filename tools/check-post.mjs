@@ -55,6 +55,7 @@ const steps = (label, list, min, max) => {
     add(`${label}[${i}].title`, s.title, L.stepTitle);
     add(`${label}[${i}].detail`, s.detail, L.stepDetail);
     if (s.tip !== undefined) add(`${label}[${i}].tip`, s.tip, L.tip);
+    if (s.source !== undefined) add(`${label}[${i}].source`, s.source, 40);
   });
 };
 

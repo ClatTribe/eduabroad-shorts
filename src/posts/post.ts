@@ -4,7 +4,7 @@
  * Same writing and claims rules as the Shorts (WRITING-RULES.md).
  */
 
-export type Step = { title: string; detail: string; tip?: string };
+export type Step = { title: string; detail: string; tip?: string; source?: string }; // source: shown on MBBS rule cards
 
 export type PostContent =
   | {
@@ -72,7 +72,7 @@ export type PostContent =
       closing: string;
     }
   | {
-      type: "mbbs"; // Thursday: MBBS Abroad / Sunday: Parents' Corner MBBS (cream and gold look)
+      type: "mbbs"; // Thursday: MBBS Abroad (rule cards) / Sunday: Parents' Corner MBBS (chat)
       variant: "students" | "parents";
       kicker: string; // gold script line on the cover
       title: string; // big condensed headline, may contain \n
